@@ -202,7 +202,8 @@ export async function buildContent() {
       body: raw.content,
     });
   }
-  notes.sort((a, b) => new Date(a.created) - new Date(b.created));
+  const isHistory = (n) => (n.tags.some((t) => t === 'lich-su' || t.startsWith('lich-su/')) ? 1 : 0);
+  notes.sort((a, b) => isHistory(a) - isHistory(b) || new Date(a.created) - new Date(b.created));
 
   const lookup = new Map();
   for (const n of notes) {
