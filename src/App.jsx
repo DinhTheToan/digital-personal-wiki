@@ -45,6 +45,7 @@ function useStore() {
 }
 
 let fromRect = null; // rect của card được bấm, dùng cho hiệu ứng morph
+const htmlCache = new Map();
 const pad3 = (n) => String(n).padStart(3, '0');
 const noteFromPath = () => (location.pathname.startsWith('/n/') ? decodeURIComponent(location.pathname.slice(3)) : null);
 // /topics -> {tag:null}; /topics/<tag> -> {tag}; còn lại null
@@ -189,6 +190,8 @@ const prettify = (seg) => {
 function Gallery({ notes, tag, onTag, onOpen, labels, activity }) {
   const label = (seg) => labels[seg] || labels[seg.toLowerCase()] || prettify(seg);
   const base = tag || '';
+  const [limit, setLimit] = useState(48);
+  useEffect(() => { setLimit(48); }, [tag]);
 
   // thư mục con trực tiếp + note nằm đúng tại tag này (tách note MOC được ghim)
   const { folders, pinned, direct } = useMemo(() => {
@@ -286,10 +289,15 @@ function Gallery({ notes, tag, onTag, onOpen, labels, activity }) {
           <>
             {folders.length > 0 && <div className="meta gal-sub">NOTES ({pad3(direct.length)})</div>}
             <div className="gal-grid">
-              {direct.map((n) => (
+              {direct.slice(0, limit).map((n) => (
                 <Card key={n.id} n={n} onOpen={onOpen} flat />
               ))}
             </div>
+            {direct.length > limit && (
+              <button className="load-more" onClick={() => setLimit((l) => l + 48)}>
+                Xem thêm ({direct.length - limit} note còn lại)
+              </button>
+            )}
           </>
         )}
       </div>
@@ -330,10 +338,11 @@ function Heatmap({ activity }) {
 function Canvas({ notes, matches, onOpen, dim, query, quotes }) {
   const viewport = useRef(null);
   const world = useRef(null);
-  const cardEls = useRef([]);
+  const cardEls = useRef({});
   const cam = useRef({ x: 0, y: 0, z: 0, tx: 0, ty: 0, tz: 0 });
-  const live = useRef({ matches, dim });
-  live.current = { matches, dim };
+  const [camBucket, setCamBucket] = useState(0);
+  const [phoneLimit, setPhoneLimit] = useState(48);
+  useEffect(() => { setPhoneLimit(48); }, [query]);
   const [qIdx, setQIdx] = useState(() => (quotes?.length ? Math.floor(Math.random() * quotes.length) : 0));
   const activeQuote = quotes?.length ? quotes[qIdx % quotes.length] : {
     text: '“Chúng ta giờ đây được kết nối bằng Internet, như các nơ-ron trong một bộ não khổng lồ.”',
@@ -351,6 +360,24 @@ function Canvas({ notes, matches, onOpen, dim, query, quotes }) {
   }, [notes]);
   const pos = useRef([]);
   const maxZ = (notes.length - 1) * SPACING;
+
+  // Chỉ mount các card nằm gần camera (và các card khớp tìm kiếm) để giữ 60fps dù có 1000+ note
+  const visibleIdxs = useMemo(() => {
+    const out = [];
+    const hitCap = 36;
+    let hitCount = 0;
+    for (let i = 0; i < notes.length; i++) {
+      const rel0 = base[i].z + camBucket;
+      const nearCam = rel0 > -3200 && rel0 < 1200;
+      const isHit = matches && matches.has(notes[i].id) && hitCount < hitCap;
+      if (isHit) hitCount++;
+      if (nearCam || isHit) out.push(i);
+    }
+    return out;
+  }, [notes, base, camBucket, matches]);
+
+  const live = useRef({ matches, dim, visibleIdxs });
+  live.current = { matches, dim, visibleIdxs };
 
   const [narrow, setNarrow] = useState(innerWidth < 600);
   useEffect(() => {
@@ -412,21 +439,27 @@ function Canvas({ notes, matches, onOpen, dim, query, quotes }) {
     addEventListener('cam-reset', reset);
     addEventListener('cam-random', flyRandom);
 
+    let lastBucket = 0;
     const frame = () => {
-      const { matches: m } = live.current;
+      const { matches: m, visibleIdxs: vis } = live.current;
       c.x += (c.tx - c.x) * 0.09;
       c.y += (c.ty - c.y) * 0.09;
       c.z += (c.tz - c.z) * 0.09;
+      if (Math.abs(c.z - lastBucket) > 400) {
+        lastBucket = Math.round(c.z / 400) * 400;
+        setCamBucket(lastBucket);
+      }
       if (!world.current) return;
       world.current.style.transform = `translate3d(${-c.x}px, ${-c.y}px, ${c.z}px)`;
 
-      // ring layout cho các card khớp
-      const hits = m ? notes.map((n, i) => (m.has(n.id) ? i : -1)).filter((i) => i >= 0) : [];
+      // ring layout cho các card khớp (giới hạn vòng tròn tối đa 36 card cho gọn)
+      const hits = m ? vis.filter((i) => m.has(notes[i].id)).slice(0, 36) : [];
       const rx = Math.min(innerWidth * 0.36, 460), ry = Math.min(innerHeight * 0.3, 270);
 
-      notes.forEach((n, i) => {
-        const el = cardEls.current[i];
-        if (!el) return;
+      for (const i of vis) {
+        const n = notes[i];
+        const el = cardEls.current[n.id];
+        if (!el) continue;
         let tgt = base[i];
         let isHit = false;
         const h = hits.indexOf(i);
@@ -452,7 +485,7 @@ function Canvas({ notes, matches, onOpen, dim, query, quotes }) {
         el.style.filter = gray ? `grayscale(${gray})` : 'none';
         el.style.pointerEvents = op > 0.5 && tier === 'near' ? 'auto' : 'none';
         el.style.visibility = op < 0.005 ? 'hidden' : 'visible';
-      });
+      }
       raf = requestAnimationFrame(frame);
     };
     raf = requestAnimationFrame(frame);
@@ -475,10 +508,15 @@ function Canvas({ notes, matches, onOpen, dim, query, quotes }) {
     return (
       <div className="phone">
         <div className="phone-grid">
-          {list.map((n) => (
+          {list.slice(0, phoneLimit).map((n) => (
             <Card key={n.id} n={n} onOpen={onOpen} flat />
           ))}
         </div>
+        {list.length > phoneLimit && (
+          <button className="load-more" onClick={() => setPhoneLimit((l) => l + 48)}>
+            Xem thêm ({list.length - phoneLimit} note còn lại)
+          </button>
+        )}
       </div>
     );
   }
@@ -500,9 +538,10 @@ function Canvas({ notes, matches, onOpen, dim, query, quotes }) {
       </div>
       <div className="persp">
         <div className="world" ref={world}>
-          {notes.map((n, i) => (
-            <Card key={n.id} n={n} onOpen={onOpen} elRef={(el) => (cardEls.current[i] = el)} />
-          ))}
+          {visibleIdxs.map((i) => {
+            const n = notes[i];
+            return <Card key={n.id} n={n} onOpen={onOpen} elRef={(el) => { if (el) cardEls.current[n.id] = el; else delete cardEls.current[n.id]; }} />;
+          })}
         </div>
       </div>
     </div>
@@ -530,20 +569,36 @@ function Reader({ note, notes, onClose, onOpen, theme }) {
   const body = useRef(null);
   const [copied, setCopied] = useState(false);
   const [, forceRender] = useState(0);
+  const [html, setHtml] = useState(() => note.html ?? htmlCache.get(note.slug) ?? null);
   const bigRef = useRef(null);
   const first = useRef(true);
+
+  useEffect(() => {
+    if (note.html) { setHtml(note.html); return; }
+    if (htmlCache.has(note.slug)) { setHtml(htmlCache.get(note.slug)); return; }
+    let alive = true;
+    setHtml(null);
+    fetch(`/data/${encodeURIComponent(note.slug)}.json`)
+      .then((r) => r.json())
+      .then((d) => {
+        htmlCache.set(note.slug, d.html || '');
+        if (alive) setHtml(d.html || '');
+      })
+      .catch(() => { if (alive) setHtml('<p>Không tải được nội dung note.</p>'); });
+    return () => { alive = false; };
+  }, [note.slug, note.html]);
 
   // Lazy-load Mermaid chỉ khi note có sơ đồ ```mermaid
   useEffect(() => {
     const root = body.current;
-    if (!root) return;
+    if (!root || !html) return;
     const nodes = root.querySelectorAll('.mermaid');
     if (!nodes.length) return;
     import('mermaid').then(({ default: mermaid }) => {
       mermaid.initialize({ startOnLoad: false, theme: theme === 'dark' ? 'dark' : 'neutral' });
       mermaid.run({ nodes });
     }).catch(() => {});
-  }, [note.slug, note.html, theme]);
+  }, [note.slug, html, theme]);
 
   // FLIP: ảnh bay từ card trên canvas vào cột trái
   useEffect(() => {
@@ -605,7 +660,7 @@ function Reader({ note, notes, onClose, onOpen, theme }) {
           </div>
           <h1>{note.title}</h1>
           <div className="tags">{note.tags.map((t) => <span key={t}>#{t}</span>)}</div>
-          <div className="prose" onClick={onBodyClick} dangerouslySetInnerHTML={{ __html: note.html }} />
+          <div className="prose" onClick={onBodyClick} dangerouslySetInnerHTML={{ __html: html || '<p>Đang tải…</p>' }} />
           <LocalGraph note={note} notes={notes} onOpen={onOpen} />
           {backlinks.length > 0 && (
             <div className="backlinks">

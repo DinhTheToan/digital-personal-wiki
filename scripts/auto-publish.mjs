@@ -1,4 +1,4 @@
-// Theo dõi ./DTT Digital Garden và ./covers -> sau 30s không đổi sẽ tự commit & push lên GitHub (Vercel tự deploy)
+// Theo dõi ./DTT Digital Garden và ./covers -> tự commit & push lên GitHub (Vercel tự deploy)
 import fs from 'node:fs';
 import path from 'node:path';
 import { execSync } from 'node:child_process';
@@ -28,12 +28,14 @@ function syncToGit() {
   }
 }
 
+process.on('uncaughtException', (e) => console.error('uncaught:', e.message));
 syncToGit();
 const onChange = (_, file) => {
   if (!file || file.startsWith('.obsidian') || file.includes(`${path.sep}.obsidian`)) return;
   clearTimeout(timer);
-  timer = setTimeout(syncToGit, 30_000);
+  timer = setTimeout(syncToGit, 20_000);
 };
 fs.watch(VAULT, { recursive: true }, onChange);
 fs.watch(COVERS, onChange);
+setInterval(syncToGit, 120_000); // dự phòng kiểm tra mỗi 2 phút nếu fs.watch bỏ sót
 console.log('👀 Auto-publish đang chạy ngầm cho:', VAULT, 'và', COVERS);

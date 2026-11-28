@@ -13,6 +13,7 @@ const COVERS_DIR = path.resolve('./covers');
 const OUT = path.resolve('public');
 const IMG_DIR = path.join(OUT, 'img');
 const MD_OUT = path.join(OUT, 'n');
+const DATA_OUT = path.join(OUT, 'data');
 const IMG_EXT = /\.(png|jpe?g|webp|gif|avif|svg)$/i;
 const SKIP_DIRS = new Set(['template', 'templates']);
 
@@ -138,6 +139,8 @@ export async function buildContent() {
   fs.mkdirSync(IMG_DIR, { recursive: true });
   fs.rmSync(MD_OUT, { recursive: true, force: true });
   fs.mkdirSync(MD_OUT, { recursive: true });
+  fs.rmSync(DATA_OUT, { recursive: true, force: true });
+  fs.mkdirSync(DATA_OUT, { recursive: true });
 
   const mdFiles = [];
   const images = new Map();
@@ -228,14 +231,19 @@ export async function buildContent() {
         }
         return `<a href="/n/${t.slug}" data-slug="${t.slug}">${label || target}</a>`;
       })
-      .replace(/(^|\s)#([\p{L}\p{N}_/-]+)/gu, '$1');
+      .replace(/(^|\s)#([\p{L}][\p{L}\p{N}_/-]*)/gu, '$1');
+    if (!firstImage) {
+      const extImg = text.match(/!\[[^\]]*\]\((https?:\/\/[^)\s]+)\)/i);
+      if (extImg) firstImage = extImg[1];
+    }
     n.html = renderRichMarkdown(text);
     n.image = firstImage;
     n.plain = text.replace(/<[^>]+>/g, ' ').replace(/!?\[([^\]]*)\]\([^)]*\)/g, '$1')
       .replace(/[#*_>`~$-]/g, ' ').replace(/\s+/g, ' ').trim();
     n.summary = n.plain.slice(0, 140);
-    // Xuất bản .md cho AI/đọc thô tại /n/<slug>.md
+    // Xuất bản .md cho AI/đọc thô tại /n/<slug>.md và HTML riêng tại /data/<slug>.json
     fs.writeFileSync(path.join(MD_OUT, `${n.slug}.md`), `# ${n.title}\n\n${n.body.trim()}\n`);
+    fs.writeFileSync(path.join(DATA_OUT, `${n.slug}.json`), JSON.stringify({ html: n.html }));
   }
 
   await Promise.all([...jobs].map(async ([url, { src, id }]) => {
@@ -257,8 +265,9 @@ export async function buildContent() {
     id: i + 1, slug: n.slug, title: n.title, tags: n.tags, aliases: n.aliases,
     created: n.created, updated: n.updated, date: n.updated,
     status: n.status, moc: n.moc,
-    summary: n.summary, image: n.image, thumb: n.image && n.image.replace('-1280', '-320'),
-    lqip: lqips.get(n.image) || null, html: n.html,
+    summary: n.summary, image: n.image,
+    thumb: n.image ? (n.image.startsWith('/img/') ? n.image.replace('-1280', '-320') : n.image) : null,
+    lqip: lqips.get(n.image) || null,
     links: [...outlinks.get(n.slug)],
     backlinks: [...backlinks.get(n.slug)],
   }));

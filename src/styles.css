@@ -281,3 +281,5 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .hljs-number, .hljs-literal { color: #f6b26b; }
 .hljs-comment { color: #8c8a82; font-style: italic; }
 .hljs-title, .hljs-function { color: #8ecae6; }
+.load-more { display: block; margin: 28px auto 8px; background: var(--panel); border: 0.5px solid var(--ink-20); padding: 10px 22px; border-radius: 4px; font-size: 13px; font-weight: 500; }
+.load-more:hover { background: var(--accent); color: var(--accent-ink); border-color: transparent; }
