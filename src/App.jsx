@@ -217,7 +217,8 @@ function Gallery({ notes, tag, onTag, onOpen, labels, activity }) {
         f.get(seg).push(n);
       }
     }
-    const sorted = [...f].sort((a, b) => b[1].length - a[1].length || label(a[0]).localeCompare(label(b[0])));
+    const sorted = [...f].sort((a, b) => b[1].length - a[1].length || label(a[0]).localeCompare(label(b[0]), 'vi', { numeric: true }));
+    p.sort((a, b) => a.title.localeCompare(b.title, 'vi', { numeric: true }));
     return { folders: sorted, pinned: p, direct: d };
   }, [notes, base, labels]);
 

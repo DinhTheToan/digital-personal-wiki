@@ -203,7 +203,11 @@ export async function buildContent() {
     });
   }
   const isHistory = (n) => (n.tags.some((t) => t === 'lich-su' || t.startsWith('lich-su/')) ? 1 : 0);
-  notes.sort((a, b) => isHistory(a) - isHistory(b) || new Date(a.created) - new Date(b.created));
+  notes.sort((a, b) =>
+    isHistory(a) - isHistory(b) ||
+    new Date(a.created) - new Date(b.created) ||
+    a.title.localeCompare(b.title, 'vi', { numeric: true })
+  );
 
   const lookup = new Map();
   for (const n of notes) {
@@ -239,8 +243,11 @@ export async function buildContent() {
     }
     n.html = renderRichMarkdown(text);
     n.image = firstImage;
-    n.plain = text.replace(/<[^>]+>/g, ' ').replace(/!?\[([^\]]*)\]\([^)]*\)/g, '$1')
-      .replace(/[#*_>`~$-]/g, ' ').replace(/\s+/g, ' ').trim();
+    n.plain = text
+      .replace(/^##\s*💡\s*Nội dung\s*$/gim, '')
+      .replace(/^\|?[\s:|-]+\|[\s:|-]*$/gm, '')
+      .replace(/<[^>]+>/g, ' ').replace(/!?\[([^\]]*)\]\([^)]*\)/g, '$1')
+      .replace(/[|#*>`_~$-]/g, ' ').replace(/\s+/g, ' ').trim();
     n.summary = n.plain.slice(0, 140);
     // Xuất bản .md cho AI/đọc thô tại /n/<slug>.md và HTML riêng tại /data/<slug>.json
     fs.writeFileSync(path.join(MD_OUT, `${n.slug}.md`), `# ${n.title}\n\n${n.body.trim()}\n`);
