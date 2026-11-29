@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#1006"
   - "1006"
-  - "テツノブジン"
+  - "Tetsunobujin"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Iron Valiant](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1006.png)
 
 ## 💡 Nội dung
-**Iron Valiant** (#1006 — *Paradox Pokémon*, tiếng Nhật: テツノブジン) là một Pokémon hệ **Fairy (Tiên) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Iron Valiant** (#1006 — *Paradox Pokémon*, tiếng Nhật: *Tetsunobujin* (テツノブジン)) là một Pokémon hệ **Fairy (Tiên) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

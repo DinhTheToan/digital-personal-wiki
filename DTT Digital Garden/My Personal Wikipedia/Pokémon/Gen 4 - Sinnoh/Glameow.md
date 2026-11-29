@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0431"
   - "0431"
-  - "ニャルマー"
+  - "Nyarmar"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -15,7 +15,7 @@ tags:
 ![Glameow](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/431.png)
 
 ## 💡 Nội dung
-**Glameow** (#0431 — *Catty Pokémon*, tiếng Nhật: ニャルマー) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Glameow** (#0431 — *Catty Pokémon*, tiếng Nhật: *Nyarmar* (ニャルマー)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0295"
   - "0295"
-  - "バクオング"
+  - "Bakuong"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +15,7 @@ tags:
 ![Exploud](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/295.png)
 
 ## 💡 Nội dung
-**Exploud** (#0295 — *Loud Noise Pokémon*, tiếng Nhật: バクオング) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Exploud** (#0295 — *Loud Noise Pokémon*, tiếng Nhật: *Bakuong* (バクオング)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

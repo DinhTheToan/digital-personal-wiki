@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0691"
   - "0691"
-  - "ドラミドロ"
+  - "Dramidoro"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -16,7 +16,7 @@ tags:
 ![Dragalge](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/691.png)
 
 ## 💡 Nội dung
-**Dragalge** (#0691 — *Mock Kelp Pokémon*, tiếng Nhật: ドラミドロ) là một Pokémon hệ **Poison (Độc) / Dragon (Rồng)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Dragalge** (#0691 — *Mock Kelp Pokémon*, tiếng Nhật: *Dramidoro* (ドラミドロ)) là một Pokémon hệ **Poison (Độc) / Dragon (Rồng)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

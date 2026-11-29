@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0946"
   - "0946"
-  - "アノクサ"
+  - "Anokusa"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Bramblin](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/946.png)
 
 ## 💡 Nội dung
-**Bramblin** (#0946 — *Tumbleweed Pokémon*, tiếng Nhật: アノクサ) là một Pokémon hệ **Grass (Cỏ) / Ghost (Ma)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Bramblin** (#0946 — *Tumbleweed Pokémon*, tiếng Nhật: *Anokusa* (アノクサ)) là một Pokémon hệ **Grass (Cỏ) / Ghost (Ma)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

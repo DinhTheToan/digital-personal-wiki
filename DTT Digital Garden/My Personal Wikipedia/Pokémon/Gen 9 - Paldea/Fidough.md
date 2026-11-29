@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0926"
   - "0926"
-  - "パピモッチ"
+  - "Pupimocchi"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -15,7 +15,7 @@ tags:
 ![Fidough](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/926.png)
 
 ## 💡 Nội dung
-**Fidough** (#0926 — *Puppy Pokémon*, tiếng Nhật: パピモッチ) là một Pokémon hệ **Fairy (Tiên)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Fidough** (#0926 — *Puppy Pokémon*, tiếng Nhật: *Pupimocchi* (パピモッチ)) là một Pokémon hệ **Fairy (Tiên)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

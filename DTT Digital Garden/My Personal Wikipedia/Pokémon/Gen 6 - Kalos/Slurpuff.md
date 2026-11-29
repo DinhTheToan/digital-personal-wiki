@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0685"
   - "0685"
-  - "ペロリーム"
+  - "Peroream"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -15,7 +15,7 @@ tags:
 ![Slurpuff](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/685.png)
 
 ## 💡 Nội dung
-**Slurpuff** (#0685 — *Meringue Pokémon*, tiếng Nhật: ペロリーム) là một Pokémon hệ **Fairy (Tiên)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Slurpuff** (#0685 — *Meringue Pokémon*, tiếng Nhật: *Peroream* (ペロリーム)) là một Pokémon hệ **Fairy (Tiên)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

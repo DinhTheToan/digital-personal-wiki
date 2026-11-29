@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0609"
   - "0609"
-  - "シャンデラ"
+  - "Chandela"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Chandelure](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/609.png)
 
 ## 💡 Nội dung
-**Chandelure** (#0609 — *Luring Pokémon*, tiếng Nhật: シャンデラ) là một Pokémon hệ **Ghost (Ma) / Fire (Lửa)**, được giới thiệu ở **Gen V (Unova)**.
+**Chandelure** (#0609 — *Luring Pokémon*, tiếng Nhật: *Chandela* (シャンデラ)) là một Pokémon hệ **Ghost (Ma) / Fire (Lửa)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

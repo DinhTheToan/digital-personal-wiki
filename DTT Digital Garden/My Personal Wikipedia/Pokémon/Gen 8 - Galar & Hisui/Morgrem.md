@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0860"
   - "0860"
-  - "ギモー"
+  - "Gimoh"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -16,7 +16,7 @@ tags:
 ![Morgrem](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/860.png)
 
 ## 💡 Nội dung
-**Morgrem** (#0860 — *Devious Pokémon*, tiếng Nhật: ギモー) là một Pokémon hệ **Dark (Bóng Tối) / Fairy (Tiên)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Morgrem** (#0860 — *Devious Pokémon*, tiếng Nhật: *Gimoh* (ギモー)) là một Pokémon hệ **Dark (Bóng Tối) / Fairy (Tiên)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

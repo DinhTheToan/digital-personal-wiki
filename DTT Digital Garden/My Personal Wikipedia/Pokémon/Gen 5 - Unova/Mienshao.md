@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0620"
   - "0620"
-  - "コジョンド"
+  - "Kojondo"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Mienshao](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/620.png)
 
 ## 💡 Nội dung
-**Mienshao** (#0620 — *Martial Arts Pokémon*, tiếng Nhật: コジョンド) là một Pokémon hệ **Fighting (Giác Đấu)**, được giới thiệu ở **Gen V (Unova)**.
+**Mienshao** (#0620 — *Martial Arts Pokémon*, tiếng Nhật: *Kojondo* (コジョンド)) là một Pokémon hệ **Fighting (Giác Đấu)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

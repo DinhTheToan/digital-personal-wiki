@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0104"
   - "0104"
-  - "カラカラ"
+  - "Karakara"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Cubone](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/104.png)
 
 ## 💡 Nội dung
-**Cubone** (#0104 — *Lonely Pokémon*, tiếng Nhật: カラカラ) là một Pokémon hệ **Ground (Đất)**, được giới thiệu ở **Gen I (Kanto)**.
+**Cubone** (#0104 — *Lonely Pokémon*, tiếng Nhật: *Karakara* (カラカラ)) là một Pokémon hệ **Ground (Đất)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

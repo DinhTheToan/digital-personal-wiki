@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0147"
   - "0147"
-  - "ミニリュウ"
+  - "Miniryu"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Dratini](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/147.png)
 
 ## 💡 Nội dung
-**Dratini** (#0147 — *Dragon Pokémon*, tiếng Nhật: ミニリュウ) là một Pokémon hệ **Dragon (Rồng)**, được giới thiệu ở **Gen I (Kanto)**.
+**Dratini** (#0147 — *Dragon Pokémon*, tiếng Nhật: *Miniryu* (ミニリュウ)) là một Pokémon hệ **Dragon (Rồng)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

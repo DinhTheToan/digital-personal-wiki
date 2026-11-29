@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0208"
   - "0208"
-  - "ハガネール"
+  - "Haganeil"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +16,7 @@ tags:
 ![Steelix](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/208.png)
 
 ## 💡 Nội dung
-**Steelix** (#0208 — *Iron Snake Pokémon*, tiếng Nhật: ハガネール) là một Pokémon hệ **Steel (Thép) / Ground (Đất)**, được giới thiệu ở **Gen II (Johto)**.
+**Steelix** (#0208 — *Iron Snake Pokémon*, tiếng Nhật: *Haganeil* (ハガネール)) là một Pokémon hệ **Steel (Thép) / Ground (Đất)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

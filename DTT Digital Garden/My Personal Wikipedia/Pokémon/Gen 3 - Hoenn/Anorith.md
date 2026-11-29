@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0347"
   - "0347"
-  - "アノプス"
+  - "Anopth"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +16,7 @@ tags:
 ![Anorith](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/347.png)
 
 ## 💡 Nội dung
-**Anorith** (#0347 — *Old Shrimp Pokémon*, tiếng Nhật: アノプス) là một Pokémon hệ **Rock (Đá) / Bug (Côn Trùng)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Anorith** (#0347 — *Old Shrimp Pokémon*, tiếng Nhật: *Anopth* (アノプス)) là một Pokémon hệ **Rock (Đá) / Bug (Côn Trùng)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

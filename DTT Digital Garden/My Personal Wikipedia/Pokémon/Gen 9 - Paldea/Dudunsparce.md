@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0982"
   - "0982"
-  - "ノココッチ"
+  - "Nokokocchi"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -15,7 +15,7 @@ tags:
 ![Dudunsparce](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/982.png)
 
 ## 💡 Nội dung
-**Dudunsparce** (#0982 — *Land Snake Pokémon*, tiếng Nhật: ノココッチ) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Dudunsparce** (#0982 — *Land Snake Pokémon*, tiếng Nhật: *Nokokocchi* (ノココッチ)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

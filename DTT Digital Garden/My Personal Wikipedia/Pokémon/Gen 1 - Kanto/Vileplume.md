@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0045"
   - "0045"
-  - "ラフレシア"
+  - "Ruffresia"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Vileplume](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/45.png)
 
 ## 💡 Nội dung
-**Vileplume** (#0045 — *Flower Pokémon*, tiếng Nhật: ラフレシア) là một Pokémon hệ **Grass (Cỏ) / Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
+**Vileplume** (#0045 — *Flower Pokémon*, tiếng Nhật: *Ruffresia* (ラフレシア)) là một Pokémon hệ **Grass (Cỏ) / Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

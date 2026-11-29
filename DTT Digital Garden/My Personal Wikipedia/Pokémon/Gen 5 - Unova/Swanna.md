@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0581"
   - "0581"
-  - "スワンナ"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +15,7 @@ tags:
 ![Swanna](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/581.png)
 
 ## 💡 Nội dung
-**Swanna** (#0581 — *White Bird Pokémon*, tiếng Nhật: スワンナ) là một Pokémon hệ **Water (Nước) / Flying (Bay)**, được giới thiệu ở **Gen V (Unova)**.
+**Swanna** (#0581 — *White Bird Pokémon*, tiếng Nhật: *Swanna* (スワンナ)) là một Pokémon hệ **Water (Nước) / Flying (Bay)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

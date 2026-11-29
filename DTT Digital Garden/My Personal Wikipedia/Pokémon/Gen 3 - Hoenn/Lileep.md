@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0345"
   - "0345"
-  - "リリーラ"
+  - "Lilyla"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +16,7 @@ tags:
 ![Lileep](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/345.png)
 
 ## 💡 Nội dung
-**Lileep** (#0345 — *Sea Lily Pokémon*, tiếng Nhật: リリーラ) là một Pokémon hệ **Rock (Đá) / Grass (Cỏ)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Lileep** (#0345 — *Sea Lily Pokémon*, tiếng Nhật: *Lilyla* (リリーラ)) là một Pokémon hệ **Rock (Đá) / Grass (Cỏ)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

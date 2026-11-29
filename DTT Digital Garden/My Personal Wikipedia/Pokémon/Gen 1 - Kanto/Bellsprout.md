@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0069"
   - "0069"
-  - "マダツボミ"
+  - "Madatsubomi"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Bellsprout](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/69.png)
 
 ## 💡 Nội dung
-**Bellsprout** (#0069 — *Flower Pokémon*, tiếng Nhật: マダツボミ) là một Pokémon hệ **Grass (Cỏ) / Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
+**Bellsprout** (#0069 — *Flower Pokémon*, tiếng Nhật: *Madatsubomi* (マダツボミ)) là một Pokémon hệ **Grass (Cỏ) / Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

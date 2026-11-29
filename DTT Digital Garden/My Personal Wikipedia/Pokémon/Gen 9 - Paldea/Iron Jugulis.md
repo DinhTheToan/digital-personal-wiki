@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0993"
   - "0993"
-  - "テツノコウベ"
+  - "Tetsunokoube"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Iron Jugulis](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/993.png)
 
 ## 💡 Nội dung
-**Iron Jugulis** (#0993 — *Paradox Pokémon*, tiếng Nhật: テツノコウベ) là một Pokémon hệ **Dark (Bóng Tối) / Flying (Bay)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Iron Jugulis** (#0993 — *Paradox Pokémon*, tiếng Nhật: *Tetsunokoube* (テツノコウベ)) là một Pokémon hệ **Dark (Bóng Tối) / Flying (Bay)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

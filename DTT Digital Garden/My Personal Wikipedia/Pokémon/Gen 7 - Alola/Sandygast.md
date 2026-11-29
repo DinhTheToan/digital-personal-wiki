@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0769"
   - "0769"
-  - "スナバァ"
+  - "Sunaba"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +16,7 @@ tags:
 ![Sandygast](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/769.png)
 
 ## 💡 Nội dung
-**Sandygast** (#0769 — *Sand Heap Pokémon*, tiếng Nhật: スナバァ) là một Pokémon hệ **Ghost (Ma) / Ground (Đất)**, được giới thiệu ở **Gen VII (Alola)**.
+**Sandygast** (#0769 — *Sand Heap Pokémon*, tiếng Nhật: *Sunaba* (スナバァ)) là một Pokémon hệ **Ghost (Ma) / Ground (Đất)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

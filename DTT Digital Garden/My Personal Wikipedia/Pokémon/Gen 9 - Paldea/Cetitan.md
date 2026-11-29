@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0975"
   - "0975"
-  - "ハルクジラ"
+  - "Hulkujira"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -15,7 +15,7 @@ tags:
 ![Cetitan](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/975.png)
 
 ## 💡 Nội dung
-**Cetitan** (#0975 — *Terra Whale Pokémon*, tiếng Nhật: ハルクジラ) là một Pokémon hệ **Ice (Băng)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Cetitan** (#0975 — *Terra Whale Pokémon*, tiếng Nhật: *Hulkujira* (ハルクジラ)) là một Pokémon hệ **Ice (Băng)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

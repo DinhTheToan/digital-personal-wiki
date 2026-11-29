@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0307"
   - "0307"
-  - "アサナン"
+  - "Asanan"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +16,7 @@ tags:
 ![Meditite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/307.png)
 
 ## 💡 Nội dung
-**Meditite** (#0307 — *Meditate Pokémon*, tiếng Nhật: アサナン) là một Pokémon hệ **Fighting (Giác Đấu) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Meditite** (#0307 — *Meditate Pokémon*, tiếng Nhật: *Asanan* (アサナン)) là một Pokémon hệ **Fighting (Giác Đấu) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

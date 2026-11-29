@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0392"
   - "0392"
-  - "ゴウカザル"
+  - "Goukazaru"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +16,7 @@ tags:
 ![Infernape](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/392.png)
 
 ## 💡 Nội dung
-**Infernape** (#0392 — *Flame Pokémon*, tiếng Nhật: ゴウカザル) là một Pokémon hệ **Fire (Lửa) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Infernape** (#0392 — *Flame Pokémon*, tiếng Nhật: *Goukazaru* (ゴウカザル)) là một Pokémon hệ **Fire (Lửa) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

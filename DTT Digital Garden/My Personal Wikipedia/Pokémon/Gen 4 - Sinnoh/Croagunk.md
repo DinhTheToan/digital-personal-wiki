@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0453"
   - "0453"
-  - "グレッグル"
+  - "Gureggru"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +16,7 @@ tags:
 ![Croagunk](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/453.png)
 
 ## 💡 Nội dung
-**Croagunk** (#0453 — *Toxic Mouth Pokémon*, tiếng Nhật: グレッグル) là một Pokémon hệ **Poison (Độc) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Croagunk** (#0453 — *Toxic Mouth Pokémon*, tiếng Nhật: *Gureggru* (グレッグル)) là một Pokémon hệ **Poison (Độc) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

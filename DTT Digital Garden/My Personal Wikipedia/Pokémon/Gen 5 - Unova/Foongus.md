@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0590"
   - "0590"
-  - "タマゲタケ"
+  - "Tamagetake"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Foongus](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/590.png)
 
 ## 💡 Nội dung
-**Foongus** (#0590 — *Mushroom Pokémon*, tiếng Nhật: タマゲタケ) là một Pokémon hệ **Grass (Cỏ) / Poison (Độc)**, được giới thiệu ở **Gen V (Unova)**.
+**Foongus** (#0590 — *Mushroom Pokémon*, tiếng Nhật: *Tamagetake* (タマゲタケ)) là một Pokémon hệ **Grass (Cỏ) / Poison (Độc)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

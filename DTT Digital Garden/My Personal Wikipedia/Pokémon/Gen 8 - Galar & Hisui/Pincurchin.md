@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0871"
   - "0871"
-  - "バチンウニ"
+  - "Bachinuni"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -15,7 +15,7 @@ tags:
 ![Pincurchin](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/871.png)
 
 ## 💡 Nội dung
-**Pincurchin** (#0871 — *Sea Urchin Pokémon*, tiếng Nhật: バチンウニ) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Pincurchin** (#0871 — *Sea Urchin Pokémon*, tiếng Nhật: *Bachinuni* (バチンウニ)) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

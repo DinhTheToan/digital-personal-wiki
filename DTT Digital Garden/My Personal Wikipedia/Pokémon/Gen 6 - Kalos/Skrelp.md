@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0690"
   - "0690"
-  - "クズモー"
+  - "Kuzumo"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -16,7 +16,7 @@ tags:
 ![Skrelp](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/690.png)
 
 ## 💡 Nội dung
-**Skrelp** (#0690 — *Mock Kelp Pokémon*, tiếng Nhật: クズモー) là một Pokémon hệ **Poison (Độc) / Water (Nước)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Skrelp** (#0690 — *Mock Kelp Pokémon*, tiếng Nhật: *Kuzumo* (クズモー)) là một Pokémon hệ **Poison (Độc) / Water (Nước)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

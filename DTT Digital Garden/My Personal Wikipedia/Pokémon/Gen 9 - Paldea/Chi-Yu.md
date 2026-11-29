@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#1004"
   - "1004"
-  - "イーユイ"
+  - "Yiyui"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -17,7 +17,7 @@ tags:
 ![Chi-Yu](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1004.png)
 
 ## 💡 Nội dung
-**Chi-Yu** (#1004 — *Ruinous Pokémon*, tiếng Nhật: イーユイ) là một Pokémon hệ **Dark (Bóng Tối) / Fire (Lửa)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Chi-Yu** (#1004 — *Ruinous Pokémon*, tiếng Nhật: *Yiyui* (イーユイ)) là một Pokémon hệ **Dark (Bóng Tối) / Fire (Lửa)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0090"
   - "0090"
-  - "シェルダー"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +14,7 @@ tags:
 ![Shellder](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/90.png)
 
 ## 💡 Nội dung
-**Shellder** (#0090 — *Bivalve Pokémon*, tiếng Nhật: シェルダー) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen I (Kanto)**.
+**Shellder** (#0090 — *Bivalve Pokémon*, tiếng Nhật: *Shellder* (シェルダー)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

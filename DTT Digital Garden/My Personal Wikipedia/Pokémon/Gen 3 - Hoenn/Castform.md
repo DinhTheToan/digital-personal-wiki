@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0351"
   - "0351"
-  - "ポワルン"
+  - "Powalen"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +15,7 @@ tags:
 ![Castform](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/351.png)
 
 ## 💡 Nội dung
-**Castform** (#0351 — *Weather Pokémon*, tiếng Nhật: ポワルン) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Castform** (#0351 — *Weather Pokémon*, tiếng Nhật: *Powalen* (ポワルン)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

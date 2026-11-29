@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0524"
   - "0524"
-  - "ダンゴロ"
+  - "Dangoro"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Roggenrola](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/524.png)
 
 ## 💡 Nội dung
-**Roggenrola** (#0524 — *Mantle Pokémon*, tiếng Nhật: ダンゴロ) là một Pokémon hệ **Rock (Đá)**, được giới thiệu ở **Gen V (Unova)**.
+**Roggenrola** (#0524 — *Mantle Pokémon*, tiếng Nhật: *Dangoro* (ダンゴロ)) là một Pokémon hệ **Rock (Đá)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0696"
   - "0696"
-  - "チゴラス"
+  - "Chigoras"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -16,7 +16,7 @@ tags:
 ![Tyrunt](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/696.png)
 
 ## 💡 Nội dung
-**Tyrunt** (#0696 — *Royal Heir Pokémon*, tiếng Nhật: チゴラス) là một Pokémon hệ **Rock (Đá) / Dragon (Rồng)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Tyrunt** (#0696 — *Royal Heir Pokémon*, tiếng Nhật: *Chigoras* (チゴラス)) là một Pokémon hệ **Rock (Đá) / Dragon (Rồng)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

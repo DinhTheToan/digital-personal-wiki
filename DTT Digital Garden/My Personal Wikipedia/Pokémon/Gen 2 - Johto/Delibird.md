@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0225"
   - "0225"
-  - "デリバード"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +15,7 @@ tags:
 ![Delibird](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/225.png)
 
 ## 💡 Nội dung
-**Delibird** (#0225 — *Delivery Pokémon*, tiếng Nhật: デリバード) là một Pokémon hệ **Ice (Băng) / Flying (Bay)**, được giới thiệu ở **Gen II (Johto)**.
+**Delibird** (#0225 — *Delivery Pokémon*, tiếng Nhật: *Delibird* (デリバード)) là một Pokémon hệ **Ice (Băng) / Flying (Bay)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

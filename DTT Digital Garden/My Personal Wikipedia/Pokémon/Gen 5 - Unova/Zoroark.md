@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0571"
   - "0571"
-  - "ゾロアーク"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +14,7 @@ tags:
 ![Zoroark](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/571.png)
 
 ## 💡 Nội dung
-**Zoroark** (#0571 — *Illusion Fox Pokémon*, tiếng Nhật: ゾロアーク) là một Pokémon hệ **Dark (Bóng Tối)**, được giới thiệu ở **Gen V (Unova)**.
+**Zoroark** (#0571 — *Illusion Fox Pokémon*, tiếng Nhật: *Zoroark* (ゾロアーク)) là một Pokémon hệ **Dark (Bóng Tối)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

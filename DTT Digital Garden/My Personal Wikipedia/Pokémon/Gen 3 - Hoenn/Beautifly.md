@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0267"
   - "0267"
-  - "アゲハント"
+  - "Agehunt"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +16,7 @@ tags:
 ![Beautifly](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/267.png)
 
 ## 💡 Nội dung
-**Beautifly** (#0267 — *Butterfly Pokémon*, tiếng Nhật: アゲハント) là một Pokémon hệ **Bug (Côn Trùng) / Flying (Bay)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Beautifly** (#0267 — *Butterfly Pokémon*, tiếng Nhật: *Agehunt* (アゲハント)) là một Pokémon hệ **Bug (Côn Trùng) / Flying (Bay)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

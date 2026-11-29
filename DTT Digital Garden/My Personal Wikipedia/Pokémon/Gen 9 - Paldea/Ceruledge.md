@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0937"
   - "0937"
-  - "ソウブレイズ"
+  - "Soublades"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Ceruledge](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/937.png)
 
 ## 💡 Nội dung
-**Ceruledge** (#0937 — *Fire Blades Pokémon*, tiếng Nhật: ソウブレイズ) là một Pokémon hệ **Fire (Lửa) / Ghost (Ma)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Ceruledge** (#0937 — *Fire Blades Pokémon*, tiếng Nhật: *Soublades* (ソウブレイズ)) là một Pokémon hệ **Fire (Lửa) / Ghost (Ma)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

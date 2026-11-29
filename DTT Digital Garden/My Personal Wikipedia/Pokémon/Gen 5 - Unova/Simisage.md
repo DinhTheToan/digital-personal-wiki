@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0512"
   - "0512"
-  - "ヤナッキー"
+  - "Yanakkie"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Simisage](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/512.png)
 
 ## 💡 Nội dung
-**Simisage** (#0512 — *Thorn Monkey Pokémon*, tiếng Nhật: ヤナッキー) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen V (Unova)**.
+**Simisage** (#0512 — *Thorn Monkey Pokémon*, tiếng Nhật: *Yanakkie* (ヤナッキー)) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

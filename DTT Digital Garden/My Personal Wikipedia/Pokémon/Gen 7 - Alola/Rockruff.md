@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0744"
   - "0744"
-  - "イワンコ"
+  - "Iwanko"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -15,7 +15,7 @@ tags:
 ![Rockruff](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/744.png)
 
 ## 💡 Nội dung
-**Rockruff** (#0744 — *Puppy Pokémon*, tiếng Nhật: イワンコ) là một Pokémon hệ **Rock (Đá)**, được giới thiệu ở **Gen VII (Alola)**.
+**Rockruff** (#0744 — *Puppy Pokémon*, tiếng Nhật: *Iwanko* (イワンコ)) là một Pokémon hệ **Rock (Đá)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0112"
   - "0112"
-  - "サイドン"
+  - "Sidon"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Rhydon](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/112.png)
 
 ## 💡 Nội dung
-**Rhydon** (#0112 — *Drill Pokémon*, tiếng Nhật: サイドン) là một Pokémon hệ **Ground (Đất) / Rock (Đá)**, được giới thiệu ở **Gen I (Kanto)**.
+**Rhydon** (#0112 — *Drill Pokémon*, tiếng Nhật: *Sidon* (サイドン)) là một Pokémon hệ **Ground (Đất) / Rock (Đá)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

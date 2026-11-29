@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0597"
   - "0597"
-  - "テッシード"
+  - "Tesseed"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Ferroseed](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/597.png)
 
 ## 💡 Nội dung
-**Ferroseed** (#0597 — *Thorn Seed Pokémon*, tiếng Nhật: テッシード) là một Pokémon hệ **Grass (Cỏ) / Steel (Thép)**, được giới thiệu ở **Gen V (Unova)**.
+**Ferroseed** (#0597 — *Thorn Seed Pokémon*, tiếng Nhật: *Tesseed* (テッシード)) là một Pokémon hệ **Grass (Cỏ) / Steel (Thép)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

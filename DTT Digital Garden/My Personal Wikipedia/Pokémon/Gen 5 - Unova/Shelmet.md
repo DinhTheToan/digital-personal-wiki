@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0616"
   - "0616"
-  - "チョボマキ"
+  - "Chobomaki"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Shelmet](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/616.png)
 
 ## 💡 Nội dung
-**Shelmet** (#0616 — *Snail Pokémon*, tiếng Nhật: チョボマキ) là một Pokémon hệ **Bug (Côn Trùng)**, được giới thiệu ở **Gen V (Unova)**.
+**Shelmet** (#0616 — *Snail Pokémon*, tiếng Nhật: *Chobomaki* (チョボマキ)) là một Pokémon hệ **Bug (Côn Trùng)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

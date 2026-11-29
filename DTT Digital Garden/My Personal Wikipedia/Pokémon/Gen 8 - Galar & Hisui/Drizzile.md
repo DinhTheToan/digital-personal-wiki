@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0817"
   - "0817"
-  - "ジメレオン"
+  - "Jimereon"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -15,7 +15,7 @@ tags:
 ![Drizzile](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/817.png)
 
 ## 💡 Nội dung
-**Drizzile** (#0817 — *Water Lizard Pokémon*, tiếng Nhật: ジメレオン) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Drizzile** (#0817 — *Water Lizard Pokémon*, tiếng Nhật: *Jimereon* (ジメレオン)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

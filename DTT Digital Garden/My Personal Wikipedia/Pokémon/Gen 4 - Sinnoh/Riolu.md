@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0447"
   - "0447"
-  - "リオル"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +15,7 @@ tags:
 ![Riolu](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/447.png)
 
 ## 💡 Nội dung
-**Riolu** (#0447 — *Emanation Pokémon*, tiếng Nhật: リオル) là một Pokémon hệ **Fighting (Giác Đấu)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Riolu** (#0447 — *Emanation Pokémon*, tiếng Nhật: *Riolu* (リオル)) là một Pokémon hệ **Fighting (Giác Đấu)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

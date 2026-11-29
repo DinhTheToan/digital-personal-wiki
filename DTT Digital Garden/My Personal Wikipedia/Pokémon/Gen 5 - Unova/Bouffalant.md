@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0626"
   - "0626"
-  - "バッフロン"
+  - "Buffron"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Bouffalant](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/626.png)
 
 ## 💡 Nội dung
-**Bouffalant** (#0626 — *Bash Buffalo Pokémon*, tiếng Nhật: バッフロン) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen V (Unova)**.
+**Bouffalant** (#0626 — *Bash Buffalo Pokémon*, tiếng Nhật: *Buffron* (バッフロン)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

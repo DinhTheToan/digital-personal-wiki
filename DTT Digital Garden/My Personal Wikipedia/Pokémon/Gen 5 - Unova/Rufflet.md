@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0627"
   - "0627"
-  - "ワシボン"
+  - "Washibon"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Rufflet](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/627.png)
 
 ## 💡 Nội dung
-**Rufflet** (#0627 — *Eaglet Pokémon*, tiếng Nhật: ワシボン) là một Pokémon hệ **Normal (Thường) / Flying (Bay)**, được giới thiệu ở **Gen V (Unova)**.
+**Rufflet** (#0627 — *Eaglet Pokémon*, tiếng Nhật: *Washibon* (ワシボン)) là một Pokémon hệ **Normal (Thường) / Flying (Bay)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

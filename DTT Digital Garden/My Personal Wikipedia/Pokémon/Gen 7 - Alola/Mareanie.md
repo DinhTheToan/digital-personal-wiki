@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0747"
   - "0747"
-  - "ヒドイデ"
+  - "Hidoide"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +16,7 @@ tags:
 ![Mareanie](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/747.png)
 
 ## 💡 Nội dung
-**Mareanie** (#0747 — *Brutal Star Pokémon*, tiếng Nhật: ヒドイデ) là một Pokémon hệ **Poison (Độc) / Water (Nước)**, được giới thiệu ở **Gen VII (Alola)**.
+**Mareanie** (#0747 — *Brutal Star Pokémon*, tiếng Nhật: *Hidoide* (ヒドイデ)) là một Pokémon hệ **Poison (Độc) / Water (Nước)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

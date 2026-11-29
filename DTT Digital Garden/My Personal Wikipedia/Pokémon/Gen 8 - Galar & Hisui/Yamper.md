@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0835"
   - "0835"
-  - "ワンパチ"
+  - "Wanpachi"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -15,7 +15,7 @@ tags:
 ![Yamper](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/835.png)
 
 ## 💡 Nội dung
-**Yamper** (#0835 — *Puppy Pokémon*, tiếng Nhật: ワンパチ) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Yamper** (#0835 — *Puppy Pokémon*, tiếng Nhật: *Wanpachi* (ワンパチ)) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

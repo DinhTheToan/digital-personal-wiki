@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0007"
   - "0007"
-  - "ゼニガメ"
+  - "Zenigame"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Squirtle](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/7.png)
 
 ## 💡 Nội dung
-**Squirtle** (#0007 — *Tiny Turtle Pokémon*, tiếng Nhật: ゼニガメ) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen I (Kanto)**.
+**Squirtle** (#0007 — *Tiny Turtle Pokémon*, tiếng Nhật: *Zenigame* (ゼニガメ)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

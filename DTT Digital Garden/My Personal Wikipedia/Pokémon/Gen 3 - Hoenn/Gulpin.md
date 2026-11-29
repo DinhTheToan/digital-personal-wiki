@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0316"
   - "0316"
-  - "ゴクリン"
+  - "Gokulin"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +15,7 @@ tags:
 ![Gulpin](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/316.png)
 
 ## 💡 Nội dung
-**Gulpin** (#0316 — *Stomach Pokémon*, tiếng Nhật: ゴクリン) là một Pokémon hệ **Poison (Độc)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Gulpin** (#0316 — *Stomach Pokémon*, tiếng Nhật: *Gokulin* (ゴクリン)) là một Pokémon hệ **Poison (Độc)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0697"
   - "0697"
-  - "ガチゴラス"
+  - "Gachigoras"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -16,7 +16,7 @@ tags:
 ![Tyrantrum](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/697.png)
 
 ## 💡 Nội dung
-**Tyrantrum** (#0697 — *Despot Pokémon*, tiếng Nhật: ガチゴラス) là một Pokémon hệ **Rock (Đá) / Dragon (Rồng)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Tyrantrum** (#0697 — *Despot Pokémon*, tiếng Nhật: *Gachigoras* (ガチゴラス)) là một Pokémon hệ **Rock (Đá) / Dragon (Rồng)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

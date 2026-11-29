@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0753"
   - "0753"
-  - "カリキリ"
+  - "Karikiri"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -15,7 +15,7 @@ tags:
 ![Fomantis](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/753.png)
 
 ## 💡 Nội dung
-**Fomantis** (#0753 — *Sickle Grass Pokémon*, tiếng Nhật: カリキリ) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen VII (Alola)**.
+**Fomantis** (#0753 — *Sickle Grass Pokémon*, tiếng Nhật: *Karikiri* (カリキリ)) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

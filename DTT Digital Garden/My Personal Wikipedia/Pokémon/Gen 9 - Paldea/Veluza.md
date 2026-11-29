@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0976"
   - "0976"
-  - "ミガルーサ"
+  - "Migalusa"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Veluza](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/976.png)
 
 ## 💡 Nội dung
-**Veluza** (#0976 — *Jettison Pokémon*, tiếng Nhật: ミガルーサ) là một Pokémon hệ **Water (Nước) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Veluza** (#0976 — *Jettison Pokémon*, tiếng Nhật: *Migalusa* (ミガルーサ)) là một Pokémon hệ **Water (Nước) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

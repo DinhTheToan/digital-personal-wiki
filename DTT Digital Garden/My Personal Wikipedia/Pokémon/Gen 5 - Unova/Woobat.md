@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0527"
   - "0527"
-  - "コロモリ"
+  - "Koromori"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Woobat](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/527.png)
 
 ## 💡 Nội dung
-**Woobat** (#0527 — *Bat Pokémon*, tiếng Nhật: コロモリ) là một Pokémon hệ **Psychic (Siêu Linh) / Flying (Bay)**, được giới thiệu ở **Gen V (Unova)**.
+**Woobat** (#0527 — *Bat Pokémon*, tiếng Nhật: *Koromori* (コロモリ)) là một Pokémon hệ **Psychic (Siêu Linh) / Flying (Bay)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0165"
   - "0165"
-  - "レディバ"
+  - "Rediba"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +16,7 @@ tags:
 ![Ledyba](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/165.png)
 
 ## 💡 Nội dung
-**Ledyba** (#0165 — *Five Star Pokémon*, tiếng Nhật: レディバ) là một Pokémon hệ **Bug (Côn Trùng) / Flying (Bay)**, được giới thiệu ở **Gen II (Johto)**.
+**Ledyba** (#0165 — *Five Star Pokémon*, tiếng Nhật: *Rediba* (レディバ)) là một Pokémon hệ **Bug (Côn Trùng) / Flying (Bay)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0141"
   - "0141"
-  - "カブトプス"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +15,7 @@ tags:
 ![Kabutops](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/141.png)
 
 ## 💡 Nội dung
-**Kabutops** (#0141 — *Shellfish Pokémon*, tiếng Nhật: カブトプス) là một Pokémon hệ **Rock (Đá) / Water (Nước)**, được giới thiệu ở **Gen I (Kanto)**.
+**Kabutops** (#0141 — *Shellfish Pokémon*, tiếng Nhật: *Kabutops* (カブトプス)) là một Pokémon hệ **Rock (Đá) / Water (Nước)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

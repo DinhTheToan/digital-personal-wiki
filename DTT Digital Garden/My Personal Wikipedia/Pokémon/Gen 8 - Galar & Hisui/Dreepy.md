@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0885"
   - "0885"
-  - "ドラメシヤ"
+  - "Dorameshiya"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -16,7 +16,7 @@ tags:
 ![Dreepy](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/885.png)
 
 ## 💡 Nội dung
-**Dreepy** (#0885 — *Lingering Pokémon*, tiếng Nhật: ドラメシヤ) là một Pokémon hệ **Dragon (Rồng) / Ghost (Ma)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Dreepy** (#0885 — *Lingering Pokémon*, tiếng Nhật: *Dorameshiya* (ドラメシヤ)) là một Pokémon hệ **Dragon (Rồng) / Ghost (Ma)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0004"
   - "0004"
-  - "ヒトカゲ"
+  - "Hitokage"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Charmander](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/4.png)
 
 ## 💡 Nội dung
-**Charmander** (#0004 — *Lizard Pokémon*, tiếng Nhật: ヒトカゲ) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen I (Kanto)**.
+**Charmander** (#0004 — *Lizard Pokémon*, tiếng Nhật: *Hitokage* (ヒトカゲ)) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

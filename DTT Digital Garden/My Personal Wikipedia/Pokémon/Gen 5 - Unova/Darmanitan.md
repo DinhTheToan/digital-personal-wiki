@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0555"
   - "0555"
-  - "ヒヒダルマ"
+  - "Hihidaruma"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Darmanitan](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/555.png)
 
 ## 💡 Nội dung
-**Darmanitan** (#0555 — *Blazing Pokémon*, tiếng Nhật: ヒヒダルマ) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen V (Unova)**.
+**Darmanitan** (#0555 — *Blazing Pokémon*, tiếng Nhật: *Hihidaruma* (ヒヒダルマ)) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

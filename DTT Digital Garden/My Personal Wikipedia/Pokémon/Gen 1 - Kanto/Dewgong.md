@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0087"
   - "0087"
-  - "ジュゴン"
+  - "Jugon"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Dewgong](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/87.png)
 
 ## 💡 Nội dung
-**Dewgong** (#0087 — *Sea Lion Pokémon*, tiếng Nhật: ジュゴン) là một Pokémon hệ **Water (Nước) / Ice (Băng)**, được giới thiệu ở **Gen I (Kanto)**.
+**Dewgong** (#0087 — *Sea Lion Pokémon*, tiếng Nhật: *Jugon* (ジュゴン)) là một Pokémon hệ **Water (Nước) / Ice (Băng)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

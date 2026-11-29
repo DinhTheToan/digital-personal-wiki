@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0083"
   - "0083"
-  - "カモネギ"
+  - "Kamonegi"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Farfetch’d](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/83.png)
 
 ## 💡 Nội dung
-**Farfetch’d** (#0083 — *Wild Duck Pokémon*, tiếng Nhật: カモネギ) là một Pokémon hệ **Normal (Thường) / Flying (Bay)**, được giới thiệu ở **Gen I (Kanto)**.
+**Farfetch’d** (#0083 — *Wild Duck Pokémon*, tiếng Nhật: *Kamonegi* (カモネギ)) là một Pokémon hệ **Normal (Thường) / Flying (Bay)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

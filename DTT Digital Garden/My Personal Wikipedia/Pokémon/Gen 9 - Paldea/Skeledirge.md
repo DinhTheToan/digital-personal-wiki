@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0911"
   - "0911"
-  - "ラウドボーン"
+  - "Laudbon"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Skeledirge](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/911.png)
 
 ## 💡 Nội dung
-**Skeledirge** (#0911 — *Singer Pokémon*, tiếng Nhật: ラウドボーン) là một Pokémon hệ **Fire (Lửa) / Ghost (Ma)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Skeledirge** (#0911 — *Singer Pokémon*, tiếng Nhật: *Laudbon* (ラウドボーン)) là một Pokémon hệ **Fire (Lửa) / Ghost (Ma)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

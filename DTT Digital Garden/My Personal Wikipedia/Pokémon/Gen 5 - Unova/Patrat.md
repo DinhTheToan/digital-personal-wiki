@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0504"
   - "0504"
-  - "ミネズミ"
+  - "Minezumi"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Patrat](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/504.png)
 
 ## 💡 Nội dung
-**Patrat** (#0504 — *Scout Pokémon*, tiếng Nhật: ミネズミ) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen V (Unova)**.
+**Patrat** (#0504 — *Scout Pokémon*, tiếng Nhật: *Minezumi* (ミネズミ)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

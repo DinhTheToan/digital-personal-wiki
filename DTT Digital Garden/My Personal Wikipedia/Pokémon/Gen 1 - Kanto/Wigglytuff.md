@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0040"
   - "0040"
-  - "プクリン"
+  - "Pukurin"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Wigglytuff](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/40.png)
 
 ## 💡 Nội dung
-**Wigglytuff** (#0040 — *Balloon Pokémon*, tiếng Nhật: プクリン) là một Pokémon hệ **Normal (Thường) / Fairy (Tiên)**, được giới thiệu ở **Gen I (Kanto)**.
+**Wigglytuff** (#0040 — *Balloon Pokémon*, tiếng Nhật: *Pukurin* (プクリン)) là một Pokémon hệ **Normal (Thường) / Fairy (Tiên)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

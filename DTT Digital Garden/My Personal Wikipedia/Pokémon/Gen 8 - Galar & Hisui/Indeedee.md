@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0876"
   - "0876"
-  - "イエッサン"
+  - "Yessan"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -16,7 +16,7 @@ tags:
 ![Indeedee](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/876.png)
 
 ## 💡 Nội dung
-**Indeedee** (#0876 — *Emotion Pokémon*, tiếng Nhật: イエッサン) là một Pokémon hệ **Psychic (Siêu Linh) / Normal (Thường)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Indeedee** (#0876 — *Emotion Pokémon*, tiếng Nhật: *Yessan* (イエッサン)) là một Pokémon hệ **Psychic (Siêu Linh) / Normal (Thường)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

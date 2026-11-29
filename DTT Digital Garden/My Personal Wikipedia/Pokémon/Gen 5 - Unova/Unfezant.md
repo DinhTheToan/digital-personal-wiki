@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0521"
   - "0521"
-  - "ケンホロウ"
+  - "Kenhallow"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Unfezant](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/521.png)
 
 ## 💡 Nội dung
-**Unfezant** (#0521 — *Proud Pokémon*, tiếng Nhật: ケンホロウ) là một Pokémon hệ **Normal (Thường) / Flying (Bay)**, được giới thiệu ở **Gen V (Unova)**.
+**Unfezant** (#0521 — *Proud Pokémon*, tiếng Nhật: *Kenhallow* (ケンホロウ)) là một Pokémon hệ **Normal (Thường) / Flying (Bay)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

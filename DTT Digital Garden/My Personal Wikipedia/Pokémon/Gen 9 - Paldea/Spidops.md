@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0918"
   - "0918"
-  - "ワナイダー"
+  - "Wanaider"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -15,7 +15,7 @@ tags:
 ![Spidops](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/918.png)
 
 ## 💡 Nội dung
-**Spidops** (#0918 — *Trap Pokémon*, tiếng Nhật: ワナイダー) là một Pokémon hệ **Bug (Côn Trùng)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Spidops** (#0918 — *Trap Pokémon*, tiếng Nhật: *Wanaider* (ワナイダー)) là một Pokémon hệ **Bug (Côn Trùng)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

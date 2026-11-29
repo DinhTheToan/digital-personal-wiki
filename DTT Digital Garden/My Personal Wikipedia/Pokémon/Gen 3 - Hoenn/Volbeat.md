@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0313"
   - "0313"
-  - "バルビート"
+  - "Barubeat"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +15,7 @@ tags:
 ![Volbeat](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/313.png)
 
 ## 💡 Nội dung
-**Volbeat** (#0313 — *Firefly Pokémon*, tiếng Nhật: バルビート) là một Pokémon hệ **Bug (Côn Trùng)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Volbeat** (#0313 — *Firefly Pokémon*, tiếng Nhật: *Barubeat* (バルビート)) là một Pokémon hệ **Bug (Côn Trùng)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0824"
   - "0824"
-  - "サッチムシ"
+  - "Sacchimushi"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -15,7 +15,7 @@ tags:
 ![Blipbug](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/824.png)
 
 ## 💡 Nội dung
-**Blipbug** (#0824 — *Larva Pokémon*, tiếng Nhật: サッチムシ) là một Pokémon hệ **Bug (Côn Trùng)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Blipbug** (#0824 — *Larva Pokémon*, tiếng Nhật: *Sacchimushi* (サッチムシ)) là một Pokémon hệ **Bug (Côn Trùng)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

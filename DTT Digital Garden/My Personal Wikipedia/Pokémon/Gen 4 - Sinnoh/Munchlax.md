@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0446"
   - "0446"
-  - "ゴンベ"
+  - "Gonbe"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +16,7 @@ tags:
 ![Munchlax](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/446.png)
 
 ## 💡 Nội dung
-**Munchlax** (#0446 — *Big Eater Pokémon*, tiếng Nhật: ゴンベ) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Munchlax** (#0446 — *Big Eater Pokémon*, tiếng Nhật: *Gonbe* (ゴンベ)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

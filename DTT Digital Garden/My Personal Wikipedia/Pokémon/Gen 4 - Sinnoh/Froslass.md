@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0478"
   - "0478"
-  - "ユキメノコ"
+  - "Yukimenoko"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +16,7 @@ tags:
 ![Froslass](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/478.png)
 
 ## 💡 Nội dung
-**Froslass** (#0478 — *Snow Land Pokémon*, tiếng Nhật: ユキメノコ) là một Pokémon hệ **Ice (Băng) / Ghost (Ma)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Froslass** (#0478 — *Snow Land Pokémon*, tiếng Nhật: *Yukimenoko* (ユキメノコ)) là một Pokémon hệ **Ice (Băng) / Ghost (Ma)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

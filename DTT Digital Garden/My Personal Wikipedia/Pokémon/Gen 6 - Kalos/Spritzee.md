@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0682"
   - "0682"
-  - "シュシュプ"
+  - "Shushupu"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -15,7 +15,7 @@ tags:
 ![Spritzee](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/682.png)
 
 ## 💡 Nội dung
-**Spritzee** (#0682 — *Perfume Pokémon*, tiếng Nhật: シュシュプ) là một Pokémon hệ **Fairy (Tiên)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Spritzee** (#0682 — *Perfume Pokémon*, tiếng Nhật: *Shushupu* (シュシュプ)) là một Pokémon hệ **Fairy (Tiên)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0122"
   - "0122"
-  - "バリヤード"
+  - "Barrierd"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Mr. Mime](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/122.png)
 
 ## 💡 Nội dung
-**Mr. Mime** (#0122 — *Barrier Pokémon*, tiếng Nhật: バリヤード) là một Pokémon hệ **Psychic (Siêu Linh) / Fairy (Tiên)**, được giới thiệu ở **Gen I (Kanto)**.
+**Mr. Mime** (#0122 — *Barrier Pokémon*, tiếng Nhật: *Barrierd* (バリヤード)) là một Pokémon hệ **Psychic (Siêu Linh) / Fairy (Tiên)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

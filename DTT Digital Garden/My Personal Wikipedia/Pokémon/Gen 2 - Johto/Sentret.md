@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0161"
   - "0161"
-  - "オタチ"
+  - "Otachi"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -15,7 +15,7 @@ tags:
 ![Sentret](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/161.png)
 
 ## 💡 Nội dung
-**Sentret** (#0161 — *Scout Pokémon*, tiếng Nhật: オタチ) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen II (Johto)**.
+**Sentret** (#0161 — *Scout Pokémon*, tiếng Nhật: *Otachi* (オタチ)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0385"
   - "0385"
-  - "ジラーチ"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -17,7 +16,7 @@ tags:
 ![Jirachi](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/385.png)
 
 ## 💡 Nội dung
-**Jirachi** (#0385 — *Wish Pokémon*, tiếng Nhật: ジラーチ) là một Pokémon hệ **Steel (Thép) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Jirachi** (#0385 — *Wish Pokémon*, tiếng Nhật: *Jirachi* (ジラーチ)) là một Pokémon hệ **Steel (Thép) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

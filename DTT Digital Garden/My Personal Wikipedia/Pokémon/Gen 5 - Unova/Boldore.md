@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0525"
   - "0525"
-  - "ガントル"
+  - "Gantle"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Boldore](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/525.png)
 
 ## 💡 Nội dung
-**Boldore** (#0525 — *Ore Pokémon*, tiếng Nhật: ガントル) là một Pokémon hệ **Rock (Đá)**, được giới thiệu ở **Gen V (Unova)**.
+**Boldore** (#0525 — *Ore Pokémon*, tiếng Nhật: *Gantle* (ガントル)) là một Pokémon hệ **Rock (Đá)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

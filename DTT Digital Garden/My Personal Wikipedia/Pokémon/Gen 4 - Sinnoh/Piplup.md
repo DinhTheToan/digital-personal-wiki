@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0393"
   - "0393"
-  - "ポッチャマ"
+  - "Pochama"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +16,7 @@ tags:
 ![Piplup](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/393.png)
 
 ## 💡 Nội dung
-**Piplup** (#0393 — *Penguin Pokémon*, tiếng Nhật: ポッチャマ) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Piplup** (#0393 — *Penguin Pokémon*, tiếng Nhật: *Pochama* (ポッチャマ)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

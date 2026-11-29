@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0343"
   - "0343"
-  - "ヤジロン"
+  - "Yajilon"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +16,7 @@ tags:
 ![Baltoy](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/343.png)
 
 ## 💡 Nội dung
-**Baltoy** (#0343 — *Clay Doll Pokémon*, tiếng Nhật: ヤジロン) là một Pokémon hệ **Ground (Đất) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Baltoy** (#0343 — *Clay Doll Pokémon*, tiếng Nhật: *Yajilon* (ヤジロン)) là một Pokémon hệ **Ground (Đất) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

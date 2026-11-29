@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0360"
   - "0360"
-  - "ソーナノ"
+  - "Sohnano"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +16,7 @@ tags:
 ![Wynaut](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/360.png)
 
 ## 💡 Nội dung
-**Wynaut** (#0360 — *Bright Pokémon*, tiếng Nhật: ソーナノ) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Wynaut** (#0360 — *Bright Pokémon*, tiếng Nhật: *Sohnano* (ソーナノ)) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

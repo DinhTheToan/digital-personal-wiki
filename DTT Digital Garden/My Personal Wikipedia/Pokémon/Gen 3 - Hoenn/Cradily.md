@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0346"
   - "0346"
-  - "ユレイドル"
+  - "Yuradle"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +16,7 @@ tags:
 ![Cradily](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/346.png)
 
 ## 💡 Nội dung
-**Cradily** (#0346 — *Barnacle Pokémon*, tiếng Nhật: ユレイドル) là một Pokémon hệ **Rock (Đá) / Grass (Cỏ)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Cradily** (#0346 — *Barnacle Pokémon*, tiếng Nhật: *Yuradle* (ユレイドル)) là một Pokémon hệ **Rock (Đá) / Grass (Cỏ)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

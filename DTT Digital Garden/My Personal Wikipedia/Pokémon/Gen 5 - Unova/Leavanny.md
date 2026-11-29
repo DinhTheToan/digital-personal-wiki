@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0542"
   - "0542"
-  - "ハハコモリ"
+  - "Hahakomori"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Leavanny](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/542.png)
 
 ## 💡 Nội dung
-**Leavanny** (#0542 — *Nurturing Pokémon*, tiếng Nhật: ハハコモリ) là một Pokémon hệ **Bug (Côn Trùng) / Grass (Cỏ)**, được giới thiệu ở **Gen V (Unova)**.
+**Leavanny** (#0542 — *Nurturing Pokémon*, tiếng Nhật: *Hahakomori* (ハハコモリ)) là một Pokémon hệ **Bug (Côn Trùng) / Grass (Cỏ)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

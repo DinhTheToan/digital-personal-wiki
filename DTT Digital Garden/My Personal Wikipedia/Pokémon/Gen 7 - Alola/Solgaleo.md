@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0791"
   - "0791"
-  - "ソルガレオ"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -17,7 +16,7 @@ tags:
 ![Solgaleo](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/791.png)
 
 ## 💡 Nội dung
-**Solgaleo** (#0791 — *Sunne Pokémon*, tiếng Nhật: ソルガレオ) là một Pokémon hệ **Psychic (Siêu Linh) / Steel (Thép)**, được giới thiệu ở **Gen VII (Alola)**.
+**Solgaleo** (#0791 — *Sunne Pokémon*, tiếng Nhật: *Solgaleo* (ソルガレオ)) là một Pokémon hệ **Psychic (Siêu Linh) / Steel (Thép)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

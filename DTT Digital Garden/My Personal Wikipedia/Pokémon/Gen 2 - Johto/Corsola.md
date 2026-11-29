@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0222"
   - "0222"
-  - "サニーゴ"
+  - "Sunnygo"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +16,7 @@ tags:
 ![Corsola](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/222.png)
 
 ## 💡 Nội dung
-**Corsola** (#0222 — *Coral Pokémon*, tiếng Nhật: サニーゴ) là một Pokémon hệ **Water (Nước) / Rock (Đá)**, được giới thiệu ở **Gen II (Johto)**.
+**Corsola** (#0222 — *Coral Pokémon*, tiếng Nhật: *Sunnygo* (サニーゴ)) là một Pokémon hệ **Water (Nước) / Rock (Đá)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

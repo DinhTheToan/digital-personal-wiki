@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0487"
   - "0487"
-  - "ギラティナ"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -17,7 +16,7 @@ tags:
 ![Giratina](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/487.png)
 
 ## 💡 Nội dung
-**Giratina** (#0487 — *Renegade Pokémon*, tiếng Nhật: ギラティナ) là một Pokémon hệ **Ghost (Ma) / Dragon (Rồng)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Giratina** (#0487 — *Renegade Pokémon*, tiếng Nhật: *Giratina* (ギラティナ)) là một Pokémon hệ **Ghost (Ma) / Dragon (Rồng)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

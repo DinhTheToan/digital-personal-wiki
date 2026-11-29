@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0133"
   - "0133"
-  - "イーブイ"
+  - "Eievui"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Eevee](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/133.png)
 
 ## 💡 Nội dung
-**Eevee** (#0133 — *Evolution Pokémon*, tiếng Nhật: イーブイ) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen I (Kanto)**.
+**Eevee** (#0133 — *Evolution Pokémon*, tiếng Nhật: *Eievui* (イーブイ)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

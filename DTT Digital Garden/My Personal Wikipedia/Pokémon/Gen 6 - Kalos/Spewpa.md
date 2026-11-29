@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0665"
   - "0665"
-  - "コフーライ"
+  - "Kofuurai"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -15,7 +15,7 @@ tags:
 ![Spewpa](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/665.png)
 
 ## 💡 Nội dung
-**Spewpa** (#0665 — *Scatterdust Pokémon*, tiếng Nhật: コフーライ) là một Pokémon hệ **Bug (Côn Trùng)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Spewpa** (#0665 — *Scatterdust Pokémon*, tiếng Nhật: *Kofuurai* (コフーライ)) là một Pokémon hệ **Bug (Côn Trùng)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

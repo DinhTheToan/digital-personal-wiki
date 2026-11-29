@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0135"
   - "0135"
-  - "サンダース"
+  - "Thunders"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Jolteon](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/135.png)
 
 ## 💡 Nội dung
-**Jolteon** (#0135 — *Lightning Pokémon*, tiếng Nhật: サンダース) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen I (Kanto)**.
+**Jolteon** (#0135 — *Lightning Pokémon*, tiếng Nhật: *Thunders* (サンダース)) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

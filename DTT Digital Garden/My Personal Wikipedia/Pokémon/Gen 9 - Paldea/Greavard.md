@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0971"
   - "0971"
-  - "ボチ"
+  - "Bochi"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -15,7 +15,7 @@ tags:
 ![Greavard](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/971.png)
 
 ## 💡 Nội dung
-**Greavard** (#0971 — *Ghost Dog Pokémon*, tiếng Nhật: ボチ) là một Pokémon hệ **Ghost (Ma)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Greavard** (#0971 — *Ghost Dog Pokémon*, tiếng Nhật: *Bochi* (ボチ)) là một Pokémon hệ **Ghost (Ma)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0117"
   - "0117"
-  - "シードラ"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +14,7 @@ tags:
 ![Seadra](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/117.png)
 
 ## 💡 Nội dung
-**Seadra** (#0117 — *Dragon Pokémon*, tiếng Nhật: シードラ) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen I (Kanto)**.
+**Seadra** (#0117 — *Dragon Pokémon*, tiếng Nhật: *Seadra* (シードラ)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

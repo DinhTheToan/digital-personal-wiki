@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0164"
   - "0164"
-  - "ヨルノズク"
+  - "Yorunozuku"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +16,7 @@ tags:
 ![Noctowl](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/164.png)
 
 ## 💡 Nội dung
-**Noctowl** (#0164 — *Owl Pokémon*, tiếng Nhật: ヨルノズク) là một Pokémon hệ **Normal (Thường) / Flying (Bay)**, được giới thiệu ở **Gen II (Johto)**.
+**Noctowl** (#0164 — *Owl Pokémon*, tiếng Nhật: *Yorunozuku* (ヨルノズク)) là một Pokémon hệ **Normal (Thường) / Flying (Bay)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

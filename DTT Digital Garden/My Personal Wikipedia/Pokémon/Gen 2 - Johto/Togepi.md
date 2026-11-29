@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0175"
   - "0175"
-  - "トゲピー"
+  - "Togepy"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +16,7 @@ tags:
 ![Togepi](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/175.png)
 
 ## 💡 Nội dung
-**Togepi** (#0175 — *Spike Ball Pokémon*, tiếng Nhật: トゲピー) là một Pokémon hệ **Fairy (Tiên)**, được giới thiệu ở **Gen II (Johto)**.
+**Togepi** (#0175 — *Spike Ball Pokémon*, tiếng Nhật: *Togepy* (トゲピー)) là một Pokémon hệ **Fairy (Tiên)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

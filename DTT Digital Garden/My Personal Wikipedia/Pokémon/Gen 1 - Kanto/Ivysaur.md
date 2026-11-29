@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0002"
   - "0002"
-  - "フシギソウ"
+  - "Fushigisou"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Ivysaur](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/2.png)
 
 ## 💡 Nội dung
-**Ivysaur** (#0002 — *Seed Pokémon*, tiếng Nhật: フシギソウ) là một Pokémon hệ **Grass (Cỏ) / Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
+**Ivysaur** (#0002 — *Seed Pokémon*, tiếng Nhật: *Fushigisou* (フシギソウ)) là một Pokémon hệ **Grass (Cỏ) / Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

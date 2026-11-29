@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0896"
   - "0896"
-  - "ブリザポス"
+  - "Blizzapos"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -16,7 +16,7 @@ tags:
 ![Glastrier](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/896.png)
 
 ## 💡 Nội dung
-**Glastrier** (#0896 — *Wild Horse Pokémon*, tiếng Nhật: ブリザポス) là một Pokémon hệ **Ice (Băng)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Glastrier** (#0896 — *Wild Horse Pokémon*, tiếng Nhật: *Blizzapos* (ブリザポス)) là một Pokémon hệ **Ice (Băng)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

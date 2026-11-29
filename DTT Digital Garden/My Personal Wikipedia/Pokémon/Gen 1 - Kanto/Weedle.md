@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0013"
   - "0013"
-  - "ビードル"
+  - "Beedle"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Weedle](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/13.png)
 
 ## 💡 Nội dung
-**Weedle** (#0013 — *Hairy Bug Pokémon*, tiếng Nhật: ビードル) là một Pokémon hệ **Bug (Côn Trùng) / Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
+**Weedle** (#0013 — *Hairy Bug Pokémon*, tiếng Nhật: *Beedle* (ビードル)) là một Pokémon hệ **Bug (Côn Trùng) / Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

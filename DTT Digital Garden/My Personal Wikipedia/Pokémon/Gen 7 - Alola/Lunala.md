@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0792"
   - "0792"
-  - "ルナアーラ"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -17,7 +16,7 @@ tags:
 ![Lunala](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/792.png)
 
 ## 💡 Nội dung
-**Lunala** (#0792 — *Moone Pokémon*, tiếng Nhật: ルナアーラ) là một Pokémon hệ **Psychic (Siêu Linh) / Ghost (Ma)**, được giới thiệu ở **Gen VII (Alola)**.
+**Lunala** (#0792 — *Moone Pokémon*, tiếng Nhật: *Lunala* (ルナアーラ)) là một Pokémon hệ **Psychic (Siêu Linh) / Ghost (Ma)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

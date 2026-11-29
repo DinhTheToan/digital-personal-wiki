@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0036"
   - "0036"
-  - "ピクシー"
+  - "Pixy"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Clefable](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/36.png)
 
 ## 💡 Nội dung
-**Clefable** (#0036 — *Fairy Pokémon*, tiếng Nhật: ピクシー) là một Pokémon hệ **Fairy (Tiên)**, được giới thiệu ở **Gen I (Kanto)**.
+**Clefable** (#0036 — *Fairy Pokémon*, tiếng Nhật: *Pixy* (ピクシー)) là một Pokémon hệ **Fairy (Tiên)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

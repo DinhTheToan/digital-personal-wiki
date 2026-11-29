@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0490"
   - "0490"
-  - "マナフィ"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +15,7 @@ tags:
 ![Manaphy](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/490.png)
 
 ## 💡 Nội dung
-**Manaphy** (#0490 — *Seafaring Pokémon*, tiếng Nhật: マナフィ) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Manaphy** (#0490 — *Seafaring Pokémon*, tiếng Nhật: *Manaphy* (マナフィ)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

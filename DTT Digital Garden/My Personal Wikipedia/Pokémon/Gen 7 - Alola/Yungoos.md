@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0734"
   - "0734"
-  - "ヤングース"
+  - "Youngoose"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -15,7 +15,7 @@ tags:
 ![Yungoos](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/734.png)
 
 ## 💡 Nội dung
-**Yungoos** (#0734 — *Loitering Pokémon*, tiếng Nhật: ヤングース) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen VII (Alola)**.
+**Yungoos** (#0734 — *Loitering Pokémon*, tiếng Nhật: *Youngoose* (ヤングース)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0570"
   - "0570"
-  - "ゾロア"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +14,7 @@ tags:
 ![Zorua](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/570.png)
 
 ## 💡 Nội dung
-**Zorua** (#0570 — *Tricky Fox Pokémon*, tiếng Nhật: ゾロア) là một Pokémon hệ **Dark (Bóng Tối)**, được giới thiệu ở **Gen V (Unova)**.
+**Zorua** (#0570 — *Tricky Fox Pokémon*, tiếng Nhật: *Zorua* (ゾロア)) là một Pokémon hệ **Dark (Bóng Tối)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

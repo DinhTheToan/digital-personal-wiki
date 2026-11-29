@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0286"
   - "0286"
-  - "キノガッサ"
+  - "Kinogassa"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +16,7 @@ tags:
 ![Breloom](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/286.png)
 
 ## 💡 Nội dung
-**Breloom** (#0286 — *Mushroom Pokémon*, tiếng Nhật: キノガッサ) là một Pokémon hệ **Grass (Cỏ) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Breloom** (#0286 — *Mushroom Pokémon*, tiếng Nhật: *Kinogassa* (キノガッサ)) là một Pokémon hệ **Grass (Cỏ) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

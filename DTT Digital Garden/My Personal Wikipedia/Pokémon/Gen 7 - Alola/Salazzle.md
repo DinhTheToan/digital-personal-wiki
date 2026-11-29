@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0758"
   - "0758"
-  - "エンニュート"
+  - "Ennewt"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +16,7 @@ tags:
 ![Salazzle](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/758.png)
 
 ## 💡 Nội dung
-**Salazzle** (#0758 — *Toxic Lizard Pokémon*, tiếng Nhật: エンニュート) là một Pokémon hệ **Poison (Độc) / Fire (Lửa)**, được giới thiệu ở **Gen VII (Alola)**.
+**Salazzle** (#0758 — *Toxic Lizard Pokémon*, tiếng Nhật: *Ennewt* (エンニュート)) là một Pokémon hệ **Poison (Độc) / Fire (Lửa)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0593"
   - "0593"
-  - "ブルンゲル"
+  - "Burungel"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Jellicent](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/593.png)
 
 ## 💡 Nội dung
-**Jellicent** (#0593 — *Floating Pokémon*, tiếng Nhật: ブルンゲル) là một Pokémon hệ **Water (Nước) / Ghost (Ma)**, được giới thiệu ở **Gen V (Unova)**.
+**Jellicent** (#0593 — *Floating Pokémon*, tiếng Nhật: *Burungel* (ブルンゲル)) là một Pokémon hệ **Water (Nước) / Ghost (Ma)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

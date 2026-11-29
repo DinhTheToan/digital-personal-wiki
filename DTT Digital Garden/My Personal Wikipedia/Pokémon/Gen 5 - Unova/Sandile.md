@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0551"
   - "0551"
-  - "メグロコ"
+  - "Meguroco"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Sandile](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/551.png)
 
 ## 💡 Nội dung
-**Sandile** (#0551 — *Desert Croc Pokémon*, tiếng Nhật: メグロコ) là một Pokémon hệ **Ground (Đất) / Dark (Bóng Tối)**, được giới thiệu ở **Gen V (Unova)**.
+**Sandile** (#0551 — *Desert Croc Pokémon*, tiếng Nhật: *Meguroco* (メグロコ)) là một Pokémon hệ **Ground (Đất) / Dark (Bóng Tối)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0567"
   - "0567"
-  - "アーケオス"
+  - "Archeos"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Archeops](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/567.png)
 
 ## 💡 Nội dung
-**Archeops** (#0567 — *First Bird Pokémon*, tiếng Nhật: アーケオス) là một Pokémon hệ **Rock (Đá) / Flying (Bay)**, được giới thiệu ở **Gen V (Unova)**.
+**Archeops** (#0567 — *First Bird Pokémon*, tiếng Nhật: *Archeos* (アーケオス)) là một Pokémon hệ **Rock (Đá) / Flying (Bay)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

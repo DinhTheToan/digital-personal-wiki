@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0988"
   - "0988"
-  - "チヲハウハネ"
+  - "Chiwohauhane"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Slither Wing](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/988.png)
 
 ## 💡 Nội dung
-**Slither Wing** (#0988 — *Paradox Pokémon*, tiếng Nhật: チヲハウハネ) là một Pokémon hệ **Bug (Côn Trùng) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Slither Wing** (#0988 — *Paradox Pokémon*, tiếng Nhật: *Chiwohauhane* (チヲハウハネ)) là một Pokémon hệ **Bug (Côn Trùng) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

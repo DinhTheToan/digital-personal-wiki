@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0140"
   - "0140"
-  - "カブト"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +15,7 @@ tags:
 ![Kabuto](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/140.png)
 
 ## 💡 Nội dung
-**Kabuto** (#0140 — *Shellfish Pokémon*, tiếng Nhật: カブト) là một Pokémon hệ **Rock (Đá) / Water (Nước)**, được giới thiệu ở **Gen I (Kanto)**.
+**Kabuto** (#0140 — *Shellfish Pokémon*, tiếng Nhật: *Kabuto* (カブト)) là một Pokémon hệ **Rock (Đá) / Water (Nước)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

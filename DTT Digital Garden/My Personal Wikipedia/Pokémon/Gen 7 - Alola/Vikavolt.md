@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0738"
   - "0738"
-  - "クワガノン"
+  - "Kuwagannon"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +16,7 @@ tags:
 ![Vikavolt](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/738.png)
 
 ## 💡 Nội dung
-**Vikavolt** (#0738 — *Stag Beetle Pokémon*, tiếng Nhật: クワガノン) là một Pokémon hệ **Bug (Côn Trùng) / Electric (Điện)**, được giới thiệu ở **Gen VII (Alola)**.
+**Vikavolt** (#0738 — *Stag Beetle Pokémon*, tiếng Nhật: *Kuwagannon* (クワガノン)) là một Pokémon hệ **Bug (Côn Trùng) / Electric (Điện)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

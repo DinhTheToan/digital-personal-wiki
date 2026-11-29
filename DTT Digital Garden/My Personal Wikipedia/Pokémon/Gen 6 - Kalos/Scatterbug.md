@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0664"
   - "0664"
-  - "コフキムシ"
+  - "Kofukimushi"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -15,7 +15,7 @@ tags:
 ![Scatterbug](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/664.png)
 
 ## 💡 Nội dung
-**Scatterbug** (#0664 — *Scatterdust Pokémon*, tiếng Nhật: コフキムシ) là một Pokémon hệ **Bug (Côn Trùng)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Scatterbug** (#0664 — *Scatterdust Pokémon*, tiếng Nhật: *Kofukimushi* (コフキムシ)) là một Pokémon hệ **Bug (Côn Trùng)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

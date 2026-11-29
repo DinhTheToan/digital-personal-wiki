@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0465"
   - "0465"
-  - "モジャンボ"
+  - "Mojumbo"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -15,7 +15,7 @@ tags:
 ![Tangrowth](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/465.png)
 
 ## 💡 Nội dung
-**Tangrowth** (#0465 — *Vine Pokémon*, tiếng Nhật: モジャンボ) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Tangrowth** (#0465 — *Vine Pokémon*, tiếng Nhật: *Mojumbo* (モジャンボ)) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

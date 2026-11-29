@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0050"
   - "0050"
-  - "ディグダ"
+  - "Digda"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Diglett](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/50.png)
 
 ## 💡 Nội dung
-**Diglett** (#0050 — *Mole Pokémon*, tiếng Nhật: ディグダ) là một Pokémon hệ **Ground (Đất)**, được giới thiệu ở **Gen I (Kanto)**.
+**Diglett** (#0050 — *Mole Pokémon*, tiếng Nhật: *Digda* (ディグダ)) là một Pokémon hệ **Ground (Đất)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

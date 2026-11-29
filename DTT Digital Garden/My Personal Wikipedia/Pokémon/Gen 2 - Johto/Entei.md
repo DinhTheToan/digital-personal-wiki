@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0244"
   - "0244"
-  - "エンテイ"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +15,7 @@ tags:
 ![Entei](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/244.png)
 
 ## 💡 Nội dung
-**Entei** (#0244 — *Volcano Pokémon*, tiếng Nhật: エンテイ) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen II (Johto)**.
+**Entei** (#0244 — *Volcano Pokémon*, tiếng Nhật: *Entei* (エンテイ)) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

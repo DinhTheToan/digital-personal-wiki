@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0778"
   - "0778"
-  - "ミミッキュ"
+  - "Mimikkyu"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +16,7 @@ tags:
 ![Mimikyu](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/778.png)
 
 ## 💡 Nội dung
-**Mimikyu** (#0778 — *Disguise Pokémon*, tiếng Nhật: ミミッキュ) là một Pokémon hệ **Ghost (Ma) / Fairy (Tiên)**, được giới thiệu ở **Gen VII (Alola)**.
+**Mimikyu** (#0778 — *Disguise Pokémon*, tiếng Nhật: *Mimikkyu* (ミミッキュ)) là một Pokémon hệ **Ghost (Ma) / Fairy (Tiên)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0214"
   - "0214"
-  - "ヘラクロス"
+  - "Heracros"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +16,7 @@ tags:
 ![Heracross](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/214.png)
 
 ## 💡 Nội dung
-**Heracross** (#0214 — *Single Horn Pokémon*, tiếng Nhật: ヘラクロス) là một Pokémon hệ **Bug (Côn Trùng) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen II (Johto)**.
+**Heracross** (#0214 — *Single Horn Pokémon*, tiếng Nhật: *Heracros* (ヘラクロス)) là một Pokémon hệ **Bug (Côn Trùng) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

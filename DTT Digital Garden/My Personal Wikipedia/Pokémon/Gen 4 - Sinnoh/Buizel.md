@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0418"
   - "0418"
-  - "ブイゼル"
+  - "Buoysel"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -15,7 +15,7 @@ tags:
 ![Buizel](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/418.png)
 
 ## 💡 Nội dung
-**Buizel** (#0418 — *Sea Weasel Pokémon*, tiếng Nhật: ブイゼル) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Buizel** (#0418 — *Sea Weasel Pokémon*, tiếng Nhật: *Buoysel* (ブイゼル)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

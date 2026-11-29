@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0305"
   - "0305"
-  - "コドラ"
+  - "Kodora"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +16,7 @@ tags:
 ![Lairon](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/305.png)
 
 ## 💡 Nội dung
-**Lairon** (#0305 — *Iron Armor Pokémon*, tiếng Nhật: コドラ) là một Pokémon hệ **Steel (Thép) / Rock (Đá)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Lairon** (#0305 — *Iron Armor Pokémon*, tiếng Nhật: *Kodora* (コドラ)) là một Pokémon hệ **Steel (Thép) / Rock (Đá)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

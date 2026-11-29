@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0818"
   - "0818"
-  - "インテレオン"
+  - "Intereon"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -15,7 +15,7 @@ tags:
 ![Inteleon](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/818.png)
 
 ## 💡 Nội dung
-**Inteleon** (#0818 — *Secret Agent Pokémon*, tiếng Nhật: インテレオン) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Inteleon** (#0818 — *Secret Agent Pokémon*, tiếng Nhật: *Intereon* (インテレオン)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

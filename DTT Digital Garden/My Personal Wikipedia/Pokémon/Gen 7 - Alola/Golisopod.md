@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0768"
   - "0768"
-  - "グソクムシャ"
+  - "Gusokumusha"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +16,7 @@ tags:
 ![Golisopod](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/768.png)
 
 ## 💡 Nội dung
-**Golisopod** (#0768 — *Hard Scale Pokémon*, tiếng Nhật: グソクムシャ) là một Pokémon hệ **Bug (Côn Trùng) / Water (Nước)**, được giới thiệu ở **Gen VII (Alola)**.
+**Golisopod** (#0768 — *Hard Scale Pokémon*, tiếng Nhật: *Gusokumusha* (グソクムシャ)) là một Pokémon hệ **Bug (Côn Trùng) / Water (Nước)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

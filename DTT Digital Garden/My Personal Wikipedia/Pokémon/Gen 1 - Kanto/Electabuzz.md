@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0125"
   - "0125"
-  - "エレブー"
+  - "Eleboo"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Electabuzz](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/125.png)
 
 ## 💡 Nội dung
-**Electabuzz** (#0125 — *Electric Pokémon*, tiếng Nhật: エレブー) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen I (Kanto)**.
+**Electabuzz** (#0125 — *Electric Pokémon*, tiếng Nhật: *Eleboo* (エレブー)) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0073"
   - "0073"
-  - "ドククラゲ"
+  - "Dokukurage"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Tentacruel](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/73.png)
 
 ## 💡 Nội dung
-**Tentacruel** (#0073 — *Jellyfish Pokémon*, tiếng Nhật: ドククラゲ) là một Pokémon hệ **Water (Nước) / Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
+**Tentacruel** (#0073 — *Jellyfish Pokémon*, tiếng Nhật: *Dokukurage* (ドククラゲ)) là một Pokémon hệ **Water (Nước) / Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

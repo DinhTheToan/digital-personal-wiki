@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0601"
   - "0601"
-  - "ギギギアル"
+  - "Gigigiaru"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Klinklang](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/601.png)
 
 ## 💡 Nội dung
-**Klinklang** (#0601 — *Gear Pokémon*, tiếng Nhật: ギギギアル) là một Pokémon hệ **Steel (Thép)**, được giới thiệu ở **Gen V (Unova)**.
+**Klinklang** (#0601 — *Gear Pokémon*, tiếng Nhật: *Gigigiaru* (ギギギアル)) là một Pokémon hệ **Steel (Thép)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0306"
   - "0306"
-  - "ボスゴドラ"
+  - "Bossgodora"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +16,7 @@ tags:
 ![Aggron](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/306.png)
 
 ## 💡 Nội dung
-**Aggron** (#0306 — *Iron Armor Pokémon*, tiếng Nhật: ボスゴドラ) là một Pokémon hệ **Steel (Thép) / Rock (Đá)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Aggron** (#0306 — *Iron Armor Pokémon*, tiếng Nhật: *Bossgodora* (ボスゴドラ)) là một Pokémon hệ **Steel (Thép) / Rock (Đá)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

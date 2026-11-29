@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0203"
   - "0203"
-  - "キリンリキ"
+  - "Kirinriki"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +16,7 @@ tags:
 ![Girafarig](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/203.png)
 
 ## 💡 Nội dung
-**Girafarig** (#0203 — *Long Neck Pokémon*, tiếng Nhật: キリンリキ) là một Pokémon hệ **Normal (Thường) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen II (Johto)**.
+**Girafarig** (#0203 — *Long Neck Pokémon*, tiếng Nhật: *Kirinriki* (キリンリキ)) là một Pokémon hệ **Normal (Thường) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

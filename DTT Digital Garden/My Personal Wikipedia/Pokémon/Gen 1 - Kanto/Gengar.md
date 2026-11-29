@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0094"
   - "0094"
-  - "ゲンガー"
+  - "Gangar"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Gengar](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/94.png)
 
 ## 💡 Nội dung
-**Gengar** (#0094 — *Shadow Pokémon*, tiếng Nhật: ゲンガー) là một Pokémon hệ **Ghost (Ma) / Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
+**Gengar** (#0094 — *Shadow Pokémon*, tiếng Nhật: *Gangar* (ゲンガー)) là một Pokémon hệ **Ghost (Ma) / Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

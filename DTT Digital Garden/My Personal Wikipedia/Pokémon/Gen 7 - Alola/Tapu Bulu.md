@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0787"
   - "0787"
-  - "カプ・ブルル"
+  - "Kapu-Bulul"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -17,7 +17,7 @@ tags:
 ![Tapu Bulu](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/787.png)
 
 ## 💡 Nội dung
-**Tapu Bulu** (#0787 — *Land Spirit Pokémon*, tiếng Nhật: カプ・ブルル) là một Pokémon hệ **Grass (Cỏ) / Fairy (Tiên)**, được giới thiệu ở **Gen VII (Alola)**.
+**Tapu Bulu** (#0787 — *Land Spirit Pokémon*, tiếng Nhật: *Kapu-Bulul* (カプ・ブルル)) là một Pokémon hệ **Grass (Cỏ) / Fairy (Tiên)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

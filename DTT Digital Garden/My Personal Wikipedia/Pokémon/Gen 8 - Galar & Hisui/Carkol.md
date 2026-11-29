@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0838"
   - "0838"
-  - "トロッゴン"
+  - "Toroggon"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -16,7 +16,7 @@ tags:
 ![Carkol](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/838.png)
 
 ## 💡 Nội dung
-**Carkol** (#0838 — *Coal Pokémon*, tiếng Nhật: トロッゴン) là một Pokémon hệ **Rock (Đá) / Fire (Lửa)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Carkol** (#0838 — *Coal Pokémon*, tiếng Nhật: *Toroggon* (トロッゴン)) là một Pokémon hệ **Rock (Đá) / Fire (Lửa)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

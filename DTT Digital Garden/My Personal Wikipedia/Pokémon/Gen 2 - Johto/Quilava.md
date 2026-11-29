@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0156"
   - "0156"
-  - "マグマラシ"
+  - "Magmarashi"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -15,7 +15,7 @@ tags:
 ![Quilava](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/156.png)
 
 ## 💡 Nội dung
-**Quilava** (#0156 — *Volcano Pokémon*, tiếng Nhật: マグマラシ) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen II (Johto)**.
+**Quilava** (#0156 — *Volcano Pokémon*, tiếng Nhật: *Magmarashi* (マグマラシ)) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0457"
   - "0457"
-  - "ネオラント"
+  - "Neolant"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -15,7 +15,7 @@ tags:
 ![Lumineon](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/457.png)
 
 ## 💡 Nội dung
-**Lumineon** (#0457 — *Neon Pokémon*, tiếng Nhật: ネオラント) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Lumineon** (#0457 — *Neon Pokémon*, tiếng Nhật: *Neolant* (ネオラント)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

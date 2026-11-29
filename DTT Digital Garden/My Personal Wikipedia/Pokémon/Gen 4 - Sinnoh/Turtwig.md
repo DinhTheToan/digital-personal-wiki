@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0387"
   - "0387"
-  - "ナエトル"
+  - "Naetle"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +16,7 @@ tags:
 ![Turtwig](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/387.png)
 
 ## 💡 Nội dung
-**Turtwig** (#0387 — *Tiny Leaf Pokémon*, tiếng Nhật: ナエトル) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Turtwig** (#0387 — *Tiny Leaf Pokémon*, tiếng Nhật: *Naetle* (ナエトル)) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

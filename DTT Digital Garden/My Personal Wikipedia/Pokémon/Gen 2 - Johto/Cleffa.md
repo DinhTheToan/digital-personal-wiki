@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0173"
   - "0173"
-  - "ピィ"
+  - "Py"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +16,7 @@ tags:
 ![Cleffa](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/173.png)
 
 ## 💡 Nội dung
-**Cleffa** (#0173 — *Star Shape Pokémon*, tiếng Nhật: ピィ) là một Pokémon hệ **Fairy (Tiên)**, được giới thiệu ở **Gen II (Johto)**.
+**Cleffa** (#0173 — *Star Shape Pokémon*, tiếng Nhật: *Py* (ピィ)) là một Pokémon hệ **Fairy (Tiên)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

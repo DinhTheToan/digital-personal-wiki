@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0268"
   - "0268"
-  - "マユルド"
+  - "Mayuld"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +15,7 @@ tags:
 ![Cascoon](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/268.png)
 
 ## 💡 Nội dung
-**Cascoon** (#0268 — *Cocoon Pokémon*, tiếng Nhật: マユルド) là một Pokémon hệ **Bug (Côn Trùng)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Cascoon** (#0268 — *Cocoon Pokémon*, tiếng Nhật: *Mayuld* (マユルド)) là một Pokémon hệ **Bug (Côn Trùng)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

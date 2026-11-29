@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0906"
   - "0906"
-  - "ニャオハ"
+  - "Nyahoja"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Sprigatito](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/906.png)
 
 ## 💡 Nội dung
-**Sprigatito** (#0906 — *Grass Cat Pokémon*, tiếng Nhật: ニャオハ) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Sprigatito** (#0906 — *Grass Cat Pokémon*, tiếng Nhật: *Nyahoja* (ニャオハ)) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

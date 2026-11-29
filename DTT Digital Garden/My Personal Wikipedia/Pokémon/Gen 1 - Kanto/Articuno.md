@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0144"
   - "0144"
-  - "フリーザー"
+  - "Freezer"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -17,7 +17,7 @@ tags:
 ![Articuno](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/144.png)
 
 ## 💡 Nội dung
-**Articuno** (#0144 — *Freeze Pokémon*, tiếng Nhật: フリーザー) là một Pokémon hệ **Ice (Băng) / Flying (Bay)**, được giới thiệu ở **Gen I (Kanto)**.
+**Articuno** (#0144 — *Freeze Pokémon*, tiếng Nhật: *Freezer* (フリーザー)) là một Pokémon hệ **Ice (Băng) / Flying (Bay)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

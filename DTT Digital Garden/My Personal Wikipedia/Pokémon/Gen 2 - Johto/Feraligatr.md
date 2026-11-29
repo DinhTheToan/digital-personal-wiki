@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0160"
   - "0160"
-  - "オーダイル"
+  - "Ordile"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -15,7 +15,7 @@ tags:
 ![Feraligatr](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/160.png)
 
 ## 💡 Nội dung
-**Feraligatr** (#0160 — *Big Jaw Pokémon*, tiếng Nhật: オーダイル) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen II (Johto)**.
+**Feraligatr** (#0160 — *Big Jaw Pokémon*, tiếng Nhật: *Ordile* (オーダイル)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

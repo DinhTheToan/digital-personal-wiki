@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0562"
   - "0562"
-  - "デスマス"
+  - "Desumasu"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Yamask](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/562.png)
 
 ## 💡 Nội dung
-**Yamask** (#0562 — *Spirit Pokémon*, tiếng Nhật: デスマス) là một Pokémon hệ **Ghost (Ma)**, được giới thiệu ở **Gen V (Unova)**.
+**Yamask** (#0562 — *Spirit Pokémon*, tiếng Nhật: *Desumasu* (デスマス)) là một Pokémon hệ **Ghost (Ma)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

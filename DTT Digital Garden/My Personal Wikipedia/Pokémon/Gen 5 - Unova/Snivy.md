@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0495"
   - "0495"
-  - "ツタージャ"
+  - "Tsutarja"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Snivy](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/495.png)
 
 ## 💡 Nội dung
-**Snivy** (#0495 — *Grass Snake Pokémon*, tiếng Nhật: ツタージャ) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen V (Unova)**.
+**Snivy** (#0495 — *Grass Snake Pokémon*, tiếng Nhật: *Tsutarja* (ツタージャ)) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

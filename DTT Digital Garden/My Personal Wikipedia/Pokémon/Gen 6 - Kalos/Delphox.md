@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0655"
   - "0655"
-  - "マフォクシー"
+  - "Mahoxy"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -16,7 +16,7 @@ tags:
 ![Delphox](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/655.png)
 
 ## 💡 Nội dung
-**Delphox** (#0655 — *Fox Pokémon*, tiếng Nhật: マフォクシー) là một Pokémon hệ **Fire (Lửa) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Delphox** (#0655 — *Fox Pokémon*, tiếng Nhật: *Mahoxy* (マフォクシー)) là một Pokémon hệ **Fire (Lửa) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

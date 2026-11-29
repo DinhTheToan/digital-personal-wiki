@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0814"
   - "0814"
-  - "ラビフット"
+  - "Rabbifuto"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -15,7 +15,7 @@ tags:
 ![Raboot](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/814.png)
 
 ## 💡 Nội dung
-**Raboot** (#0814 — *Rabbit Pokémon*, tiếng Nhật: ラビフット) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Raboot** (#0814 — *Rabbit Pokémon*, tiếng Nhật: *Rabbifuto* (ラビフット)) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

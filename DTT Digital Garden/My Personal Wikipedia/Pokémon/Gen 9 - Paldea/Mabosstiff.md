@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0943"
   - "0943"
-  - "マフィティフ"
+  - "Mafitiff"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -15,7 +15,7 @@ tags:
 ![Mabosstiff](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/943.png)
 
 ## 💡 Nội dung
-**Mabosstiff** (#0943 — *Boss Pokémon*, tiếng Nhật: マフィティフ) là một Pokémon hệ **Dark (Bóng Tối)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Mabosstiff** (#0943 — *Boss Pokémon*, tiếng Nhật: *Mafitiff* (マフィティフ)) là một Pokémon hệ **Dark (Bóng Tối)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

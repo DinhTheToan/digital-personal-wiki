@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0052"
   - "0052"
-  - "ニャース"
+  - "Nyarth"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Meowth](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/52.png)
 
 ## 💡 Nội dung
-**Meowth** (#0052 — *Scratch Cat Pokémon*, tiếng Nhật: ニャース) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen I (Kanto)**.
+**Meowth** (#0052 — *Scratch Cat Pokémon*, tiếng Nhật: *Nyarth* (ニャース)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

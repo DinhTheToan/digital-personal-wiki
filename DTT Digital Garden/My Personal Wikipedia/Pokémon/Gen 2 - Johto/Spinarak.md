@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0167"
   - "0167"
-  - "イトマル"
+  - "Itomaru"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +16,7 @@ tags:
 ![Spinarak](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/167.png)
 
 ## 💡 Nội dung
-**Spinarak** (#0167 — *String Spit Pokémon*, tiếng Nhật: イトマル) là một Pokémon hệ **Bug (Côn Trùng) / Poison (Độc)**, được giới thiệu ở **Gen II (Johto)**.
+**Spinarak** (#0167 — *String Spit Pokémon*, tiếng Nhật: *Itomaru* (イトマル)) là một Pokémon hệ **Bug (Côn Trùng) / Poison (Độc)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

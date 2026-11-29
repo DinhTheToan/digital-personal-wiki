@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#1005"
   - "1005"
-  - "トドロクツキ"
+  - "Todorokutsuki"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Roaring Moon](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1005.png)
 
 ## 💡 Nội dung
-**Roaring Moon** (#1005 — *Paradox Pokémon*, tiếng Nhật: トドロクツキ) là một Pokémon hệ **Dragon (Rồng) / Dark (Bóng Tối)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Roaring Moon** (#1005 — *Paradox Pokémon*, tiếng Nhật: *Todorokutsuki* (トドロクツキ)) là một Pokémon hệ **Dragon (Rồng) / Dark (Bóng Tối)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

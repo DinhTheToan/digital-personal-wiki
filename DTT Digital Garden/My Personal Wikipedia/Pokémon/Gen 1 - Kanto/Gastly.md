@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0092"
   - "0092"
-  - "ゴース"
+  - "Ghos"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Gastly](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/92.png)
 
 ## 💡 Nội dung
-**Gastly** (#0092 — *Gas Pokémon*, tiếng Nhật: ゴース) là một Pokémon hệ **Ghost (Ma) / Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
+**Gastly** (#0092 — *Gas Pokémon*, tiếng Nhật: *Ghos* (ゴース)) là một Pokémon hệ **Ghost (Ma) / Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

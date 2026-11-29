@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0098"
   - "0098"
-  - "クラブ"
+  - "Crab"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Krabby](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/98.png)
 
 ## 💡 Nội dung
-**Krabby** (#0098 — *River Crab Pokémon*, tiếng Nhật: クラブ) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen I (Kanto)**.
+**Krabby** (#0098 — *River Crab Pokémon*, tiếng Nhật: *Crab* (クラブ)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

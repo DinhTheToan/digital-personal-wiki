@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0468"
   - "0468"
-  - "トゲキッス"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +15,7 @@ tags:
 ![Togekiss](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/468.png)
 
 ## 💡 Nội dung
-**Togekiss** (#0468 — *Jubilee Pokémon*, tiếng Nhật: トゲキッス) là một Pokémon hệ **Fairy (Tiên) / Flying (Bay)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Togekiss** (#0468 — *Jubilee Pokémon*, tiếng Nhật: *Togekiss* (トゲキッス)) là một Pokémon hệ **Fairy (Tiên) / Flying (Bay)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

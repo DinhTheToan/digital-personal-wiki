@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0049"
   - "0049"
-  - "モルフォン"
+  - "Morphon"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Venomoth](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/49.png)
 
 ## 💡 Nội dung
-**Venomoth** (#0049 — *Poison Moth Pokémon*, tiếng Nhật: モルフォン) là một Pokémon hệ **Bug (Côn Trùng) / Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
+**Venomoth** (#0049 — *Poison Moth Pokémon*, tiếng Nhật: *Morphon* (モルフォン)) là một Pokémon hệ **Bug (Côn Trùng) / Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0326"
   - "0326"
-  - "ブーピッグ"
+  - "Boopig"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +15,7 @@ tags:
 ![Grumpig](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/326.png)
 
 ## 💡 Nội dung
-**Grumpig** (#0326 — *Manipulate Pokémon*, tiếng Nhật: ブーピッグ) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Grumpig** (#0326 — *Manipulate Pokémon*, tiếng Nhật: *Boopig* (ブーピッグ)) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

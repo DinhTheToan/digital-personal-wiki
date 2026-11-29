@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0575"
   - "0575"
-  - "ゴチミル"
+  - "Gothimiru"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Gothorita](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/575.png)
 
 ## 💡 Nội dung
-**Gothorita** (#0575 — *Manipulate Pokémon*, tiếng Nhật: ゴチミル) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen V (Unova)**.
+**Gothorita** (#0575 — *Manipulate Pokémon*, tiếng Nhật: *Gothimiru* (ゴチミル)) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

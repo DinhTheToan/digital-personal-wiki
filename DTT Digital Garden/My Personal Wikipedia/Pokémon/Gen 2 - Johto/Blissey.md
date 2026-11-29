@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0242"
   - "0242"
-  - "ハピナス"
+  - "Happinas"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -15,7 +15,7 @@ tags:
 ![Blissey](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/242.png)
 
 ## 💡 Nội dung
-**Blissey** (#0242 — *Happiness Pokémon*, tiếng Nhật: ハピナス) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen II (Johto)**.
+**Blissey** (#0242 — *Happiness Pokémon*, tiếng Nhật: *Happinas* (ハピナス)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

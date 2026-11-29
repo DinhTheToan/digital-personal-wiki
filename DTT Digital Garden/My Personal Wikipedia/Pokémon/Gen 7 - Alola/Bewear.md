@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0760"
   - "0760"
-  - "キテルグマ"
+  - "Kiteruguma"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +16,7 @@ tags:
 ![Bewear](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/760.png)
 
 ## 💡 Nội dung
-**Bewear** (#0760 — *Strong Arm Pokémon*, tiếng Nhật: キテルグマ) là một Pokémon hệ **Normal (Thường) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen VII (Alola)**.
+**Bewear** (#0760 — *Strong Arm Pokémon*, tiếng Nhật: *Kiteruguma* (キテルグマ)) là một Pokémon hệ **Normal (Thường) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

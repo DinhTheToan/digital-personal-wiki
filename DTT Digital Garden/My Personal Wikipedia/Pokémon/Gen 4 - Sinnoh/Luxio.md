@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0404"
   - "0404"
-  - "ルクシオ"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -15,7 +14,7 @@ tags:
 ![Luxio](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/404.png)
 
 ## 💡 Nội dung
-**Luxio** (#0404 — *Spark Pokémon*, tiếng Nhật: ルクシオ) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Luxio** (#0404 — *Spark Pokémon*, tiếng Nhật: *Luxio* (ルクシオ)) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

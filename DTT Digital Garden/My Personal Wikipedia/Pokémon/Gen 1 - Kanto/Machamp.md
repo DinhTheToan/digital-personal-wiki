@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0068"
   - "0068"
-  - "カイリキー"
+  - "Kairiky"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Machamp](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/68.png)
 
 ## 💡 Nội dung
-**Machamp** (#0068 — *Superpower Pokémon*, tiếng Nhật: カイリキー) là một Pokémon hệ **Fighting (Giác Đấu)**, được giới thiệu ở **Gen I (Kanto)**.
+**Machamp** (#0068 — *Superpower Pokémon*, tiếng Nhật: *Kairiky* (カイリキー)) là một Pokémon hệ **Fighting (Giác Đấu)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

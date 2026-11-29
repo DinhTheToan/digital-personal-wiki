@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0257"
   - "0257"
-  - "バシャーモ"
+  - "Bursyamo"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +16,7 @@ tags:
 ![Blaziken](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/257.png)
 
 ## 💡 Nội dung
-**Blaziken** (#0257 — *Blaze Pokémon*, tiếng Nhật: バシャーモ) là một Pokémon hệ **Fire (Lửa) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Blaziken** (#0257 — *Blaze Pokémon*, tiếng Nhật: *Bursyamo* (バシャーモ)) là một Pokémon hệ **Fire (Lửa) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

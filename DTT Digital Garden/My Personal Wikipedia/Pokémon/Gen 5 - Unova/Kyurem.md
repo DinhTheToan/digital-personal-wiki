@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0646"
   - "0646"
-  - "キュレム"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -17,7 +16,7 @@ tags:
 ![Kyurem](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/646.png)
 
 ## 💡 Nội dung
-**Kyurem** (#0646 — *Boundary Pokémon*, tiếng Nhật: キュレム) là một Pokémon hệ **Dragon (Rồng) / Ice (Băng)**, được giới thiệu ở **Gen V (Unova)**.
+**Kyurem** (#0646 — *Boundary Pokémon*, tiếng Nhật: *Kyurem* (キュレム)) là một Pokémon hệ **Dragon (Rồng) / Ice (Băng)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

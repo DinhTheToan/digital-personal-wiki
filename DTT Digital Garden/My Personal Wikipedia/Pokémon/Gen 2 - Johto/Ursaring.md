@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0217"
   - "0217"
-  - "リングマ"
+  - "Ringuma"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -15,7 +15,7 @@ tags:
 ![Ursaring](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/217.png)
 
 ## 💡 Nội dung
-**Ursaring** (#0217 — *Hibernator Pokémon*, tiếng Nhật: リングマ) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen II (Johto)**.
+**Ursaring** (#0217 — *Hibernator Pokémon*, tiếng Nhật: *Ringuma* (リングマ)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

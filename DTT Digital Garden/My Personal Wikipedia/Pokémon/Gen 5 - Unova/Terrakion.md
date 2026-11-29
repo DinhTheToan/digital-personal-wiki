@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0639"
   - "0639"
-  - "テラキオン"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -17,7 +16,7 @@ tags:
 ![Terrakion](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/639.png)
 
 ## 💡 Nội dung
-**Terrakion** (#0639 — *Cavern Pokémon*, tiếng Nhật: テラキオン) là một Pokémon hệ **Rock (Đá) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen V (Unova)**.
+**Terrakion** (#0639 — *Cavern Pokémon*, tiếng Nhật: *Terrakion* (テラキオン)) là một Pokémon hệ **Rock (Đá) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

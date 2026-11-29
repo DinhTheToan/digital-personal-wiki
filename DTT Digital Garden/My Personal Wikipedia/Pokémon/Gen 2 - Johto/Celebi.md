@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0251"
   - "0251"
-  - "セレビィ"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -17,7 +16,7 @@ tags:
 ![Celebi](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/251.png)
 
 ## 💡 Nội dung
-**Celebi** (#0251 — *Time Travel Pokémon*, tiếng Nhật: セレビィ) là một Pokémon hệ **Psychic (Siêu Linh) / Grass (Cỏ)**, được giới thiệu ở **Gen II (Johto)**.
+**Celebi** (#0251 — *Time Travel Pokémon*, tiếng Nhật: *Celebi* (セレビィ)) là một Pokémon hệ **Psychic (Siêu Linh) / Grass (Cỏ)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0732"
   - "0732"
-  - "ケララッパ"
+  - "Kerarappa"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +16,7 @@ tags:
 ![Trumbeak](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/732.png)
 
 ## 💡 Nội dung
-**Trumbeak** (#0732 — *Bugle Beak Pokémon*, tiếng Nhật: ケララッパ) là một Pokémon hệ **Normal (Thường) / Flying (Bay)**, được giới thiệu ở **Gen VII (Alola)**.
+**Trumbeak** (#0732 — *Bugle Beak Pokémon*, tiếng Nhật: *Kerarappa* (ケララッパ)) là một Pokémon hệ **Normal (Thường) / Flying (Bay)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

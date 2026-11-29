@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0843"
   - "0843"
-  - "スナヘビ"
+  - "Sunahebi"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -15,7 +15,7 @@ tags:
 ![Silicobra](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/843.png)
 
 ## 💡 Nội dung
-**Silicobra** (#0843 — *Sand Snake Pokémon*, tiếng Nhật: スナヘビ) là một Pokémon hệ **Ground (Đất)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Silicobra** (#0843 — *Sand Snake Pokémon*, tiếng Nhật: *Sunahebi* (スナヘビ)) là một Pokémon hệ **Ground (Đất)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

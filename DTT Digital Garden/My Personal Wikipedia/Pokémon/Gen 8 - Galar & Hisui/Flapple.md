@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0841"
   - "0841"
-  - "アップリュー"
+  - "Appryu"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -16,7 +16,7 @@ tags:
 ![Flapple](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/841.png)
 
 ## 💡 Nội dung
-**Flapple** (#0841 — *Apple Wing Pokémon*, tiếng Nhật: アップリュー) là một Pokémon hệ **Grass (Cỏ) / Dragon (Rồng)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Flapple** (#0841 — *Apple Wing Pokémon*, tiếng Nhật: *Appryu* (アップリュー)) là một Pokémon hệ **Grass (Cỏ) / Dragon (Rồng)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

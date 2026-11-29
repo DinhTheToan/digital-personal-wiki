@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0779"
   - "0779"
-  - "ハギギシリ"
+  - "Hagigishiri"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +16,7 @@ tags:
 ![Bruxish](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/779.png)
 
 ## 💡 Nội dung
-**Bruxish** (#0779 — *Gnash Teeth Pokémon*, tiếng Nhật: ハギギシリ) là một Pokémon hệ **Water (Nước) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen VII (Alola)**.
+**Bruxish** (#0779 — *Gnash Teeth Pokémon*, tiếng Nhật: *Hagigishiri* (ハギギシリ)) là một Pokémon hệ **Water (Nước) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

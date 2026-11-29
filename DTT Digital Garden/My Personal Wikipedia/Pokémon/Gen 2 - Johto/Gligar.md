@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0207"
   - "0207"
-  - "グライガー"
+  - "Gliger"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +16,7 @@ tags:
 ![Gligar](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/207.png)
 
 ## 💡 Nội dung
-**Gligar** (#0207 — *Fly Scorpion Pokémon*, tiếng Nhật: グライガー) là một Pokémon hệ **Ground (Đất) / Flying (Bay)**, được giới thiệu ở **Gen II (Johto)**.
+**Gligar** (#0207 — *Fly Scorpion Pokémon*, tiếng Nhật: *Gliger* (グライガー)) là một Pokémon hệ **Ground (Đất) / Flying (Bay)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

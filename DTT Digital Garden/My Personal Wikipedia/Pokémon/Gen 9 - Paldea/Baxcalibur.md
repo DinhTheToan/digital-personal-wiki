@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0998"
   - "0998"
-  - "セグレイブ"
+  - "Seglaive"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Baxcalibur](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/998.png)
 
 ## 💡 Nội dung
-**Baxcalibur** (#0998 — *Ice Dragon Pokémon*, tiếng Nhật: セグレイブ) là một Pokémon hệ **Dragon (Rồng) / Ice (Băng)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Baxcalibur** (#0998 — *Ice Dragon Pokémon*, tiếng Nhật: *Seglaive* (セグレイブ)) là một Pokémon hệ **Dragon (Rồng) / Ice (Băng)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

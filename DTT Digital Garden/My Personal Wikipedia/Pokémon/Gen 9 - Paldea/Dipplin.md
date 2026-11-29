@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#1011"
   - "1011"
-  - "カミッチュ"
+  - "Kamicchu"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Dipplin](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1011.png)
 
 ## 💡 Nội dung
-**Dipplin** (#1011 — *Candy Apple Pokémon*, tiếng Nhật: カミッチュ) là một Pokémon hệ **Grass (Cỏ) / Dragon (Rồng)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Dipplin** (#1011 — *Candy Apple Pokémon*, tiếng Nhật: *Kamicchu* (カミッチュ)) là một Pokémon hệ **Grass (Cỏ) / Dragon (Rồng)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0460"
   - "0460"
-  - "ユキノオー"
+  - "Yukinooh"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +16,7 @@ tags:
 ![Abomasnow](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/460.png)
 
 ## 💡 Nội dung
-**Abomasnow** (#0460 — *Frost Tree Pokémon*, tiếng Nhật: ユキノオー) là một Pokémon hệ **Grass (Cỏ) / Ice (Băng)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Abomasnow** (#0460 — *Frost Tree Pokémon*, tiếng Nhật: *Yukinooh* (ユキノオー)) là một Pokémon hệ **Grass (Cỏ) / Ice (Băng)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

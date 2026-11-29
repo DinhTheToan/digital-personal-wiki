@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0661"
   - "0661"
-  - "ヤヤコマ"
+  - "Yayakoma"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -16,7 +16,7 @@ tags:
 ![Fletchling](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/661.png)
 
 ## 💡 Nội dung
-**Fletchling** (#0661 — *Tiny Robin Pokémon*, tiếng Nhật: ヤヤコマ) là một Pokémon hệ **Normal (Thường) / Flying (Bay)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Fletchling** (#0661 — *Tiny Robin Pokémon*, tiếng Nhật: *Yayakoma* (ヤヤコマ)) là một Pokémon hệ **Normal (Thường) / Flying (Bay)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

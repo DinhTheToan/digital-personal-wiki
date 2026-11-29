@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0892"
   - "0892"
-  - "ウーラオス"
+  - "Wulaosu"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -17,7 +17,7 @@ tags:
 ![Urshifu](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/892.png)
 
 ## 💡 Nội dung
-**Urshifu** (#0892 — *Wushu Pokémon*, tiếng Nhật: ウーラオス) là một Pokémon hệ **Fighting (Giác Đấu) / Dark (Bóng Tối)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Urshifu** (#0892 — *Wushu Pokémon*, tiếng Nhật: *Wulaosu* (ウーラオス)) là một Pokémon hệ **Fighting (Giác Đấu) / Dark (Bóng Tối)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

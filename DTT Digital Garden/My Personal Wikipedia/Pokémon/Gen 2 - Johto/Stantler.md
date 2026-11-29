@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0234"
   - "0234"
-  - "オドシシ"
+  - "Odoshishi"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -15,7 +15,7 @@ tags:
 ![Stantler](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/234.png)
 
 ## 💡 Nội dung
-**Stantler** (#0234 — *Big Horn Pokémon*, tiếng Nhật: オドシシ) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen II (Johto)**.
+**Stantler** (#0234 — *Big Horn Pokémon*, tiếng Nhật: *Odoshishi* (オドシシ)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

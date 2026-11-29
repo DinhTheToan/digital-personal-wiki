@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0230"
   - "0230"
-  - "キングドラ"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +15,7 @@ tags:
 ![Kingdra](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/230.png)
 
 ## 💡 Nội dung
-**Kingdra** (#0230 — *Dragon Pokémon*, tiếng Nhật: キングドラ) là một Pokémon hệ **Water (Nước) / Dragon (Rồng)**, được giới thiệu ở **Gen II (Johto)**.
+**Kingdra** (#0230 — *Dragon Pokémon*, tiếng Nhật: *Kingdra* (キングドラ)) là một Pokémon hệ **Water (Nước) / Dragon (Rồng)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

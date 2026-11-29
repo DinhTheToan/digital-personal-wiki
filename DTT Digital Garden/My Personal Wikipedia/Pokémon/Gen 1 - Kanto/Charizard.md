@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0006"
   - "0006"
-  - "リザードン"
+  - "Lizardon"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Charizard](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/6.png)
 
 ## 💡 Nội dung
-**Charizard** (#0006 — *Flame Pokémon*, tiếng Nhật: リザードン) là một Pokémon hệ **Fire (Lửa) / Flying (Bay)**, được giới thiệu ở **Gen I (Kanto)**.
+**Charizard** (#0006 — *Flame Pokémon*, tiếng Nhật: *Lizardon* (リザードン)) là một Pokémon hệ **Fire (Lửa) / Flying (Bay)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

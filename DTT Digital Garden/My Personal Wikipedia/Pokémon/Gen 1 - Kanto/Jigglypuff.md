@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0039"
   - "0039"
-  - "プリン"
+  - "Purin"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Jigglypuff](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/39.png)
 
 ## 💡 Nội dung
-**Jigglypuff** (#0039 — *Balloon Pokémon*, tiếng Nhật: プリン) là một Pokémon hệ **Normal (Thường) / Fairy (Tiên)**, được giới thiệu ở **Gen I (Kanto)**.
+**Jigglypuff** (#0039 — *Balloon Pokémon*, tiếng Nhật: *Purin* (プリン)) là một Pokémon hệ **Normal (Thường) / Fairy (Tiên)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0496"
   - "0496"
-  - "ジャノビー"
+  - "Janovy"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Servine](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/496.png)
 
 ## 💡 Nội dung
-**Servine** (#0496 — *Grass Snake Pokémon*, tiếng Nhật: ジャノビー) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen V (Unova)**.
+**Servine** (#0496 — *Grass Snake Pokémon*, tiếng Nhật: *Janovy* (ジャノビー)) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0507"
   - "0507"
-  - "ハーデリア"
+  - "Herderrie"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Herdier](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/507.png)
 
 ## 💡 Nội dung
-**Herdier** (#0507 — *Loyal Dog Pokémon*, tiếng Nhật: ハーデリア) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen V (Unova)**.
+**Herdier** (#0507 — *Loyal Dog Pokémon*, tiếng Nhật: *Herderrie* (ハーデリア)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

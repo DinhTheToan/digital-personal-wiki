@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0513"
   - "0513"
-  - "バオップ"
+  - "Baoppu"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Pansear](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/513.png)
 
 ## 💡 Nội dung
-**Pansear** (#0513 — *High Temp Pokémon*, tiếng Nhật: バオップ) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen V (Unova)**.
+**Pansear** (#0513 — *High Temp Pokémon*, tiếng Nhật: *Baoppu* (バオップ)) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

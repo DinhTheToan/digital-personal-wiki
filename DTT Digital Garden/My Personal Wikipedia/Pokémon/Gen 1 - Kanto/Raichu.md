@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0026"
   - "0026"
-  - "ライチュウ"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +14,7 @@ tags:
 ![Raichu](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/26.png)
 
 ## 💡 Nội dung
-**Raichu** (#0026 — *Mouse Pokémon*, tiếng Nhật: ライチュウ) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen I (Kanto)**.
+**Raichu** (#0026 — *Mouse Pokémon*, tiếng Nhật: *Raichu* (ライチュウ)) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

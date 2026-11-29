@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0282"
   - "0282"
-  - "サーナイト"
+  - "Sirnight"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +16,7 @@ tags:
 ![Gardevoir](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/282.png)
 
 ## 💡 Nội dung
-**Gardevoir** (#0282 — *Embrace Pokémon*, tiếng Nhật: サーナイト) là một Pokémon hệ **Psychic (Siêu Linh) / Fairy (Tiên)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Gardevoir** (#0282 — *Embrace Pokémon*, tiếng Nhật: *Sirnight* (サーナイト)) là một Pokémon hệ **Psychic (Siêu Linh) / Fairy (Tiên)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

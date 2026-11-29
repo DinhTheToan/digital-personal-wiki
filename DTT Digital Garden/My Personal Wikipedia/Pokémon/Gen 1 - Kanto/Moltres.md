@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0146"
   - "0146"
-  - "ファイヤー"
+  - "Fire"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -17,7 +17,7 @@ tags:
 ![Moltres](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/146.png)
 
 ## 💡 Nội dung
-**Moltres** (#0146 — *Flame Pokémon*, tiếng Nhật: ファイヤー) là một Pokémon hệ **Fire (Lửa) / Flying (Bay)**, được giới thiệu ở **Gen I (Kanto)**.
+**Moltres** (#0146 — *Flame Pokémon*, tiếng Nhật: *Fire* (ファイヤー)) là một Pokémon hệ **Fire (Lửa) / Flying (Bay)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

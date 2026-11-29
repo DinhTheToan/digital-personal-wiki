@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0470"
   - "0470"
-  - "リーフィア"
+  - "Leafia"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -15,7 +15,7 @@ tags:
 ![Leafeon](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/470.png)
 
 ## 💡 Nội dung
-**Leafeon** (#0470 — *Verdant Pokémon*, tiếng Nhật: リーフィア) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Leafeon** (#0470 — *Verdant Pokémon*, tiếng Nhật: *Leafia* (リーフィア)) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

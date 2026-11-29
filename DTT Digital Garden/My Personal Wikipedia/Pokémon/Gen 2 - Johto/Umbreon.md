@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0197"
   - "0197"
-  - "ブラッキー"
+  - "Bracky"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -15,7 +15,7 @@ tags:
 ![Umbreon](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/197.png)
 
 ## 💡 Nội dung
-**Umbreon** (#0197 — *Moonlight Pokémon*, tiếng Nhật: ブラッキー) là một Pokémon hệ **Dark (Bóng Tối)**, được giới thiệu ở **Gen II (Johto)**.
+**Umbreon** (#0197 — *Moonlight Pokémon*, tiếng Nhật: *Bracky* (ブラッキー)) là một Pokémon hệ **Dark (Bóng Tối)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

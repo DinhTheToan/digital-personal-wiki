@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0261"
   - "0261"
-  - "ポチエナ"
+  - "Pochiena"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +15,7 @@ tags:
 ![Poochyena](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/261.png)
 
 ## 💡 Nội dung
-**Poochyena** (#0261 — *Bite Pokémon*, tiếng Nhật: ポチエナ) là một Pokémon hệ **Dark (Bóng Tối)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Poochyena** (#0261 — *Bite Pokémon*, tiếng Nhật: *Pochiena* (ポチエナ)) là một Pokémon hệ **Dark (Bóng Tối)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0640"
   - "0640"
-  - "ビリジオン"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -17,7 +16,7 @@ tags:
 ![Virizion](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/640.png)
 
 ## 💡 Nội dung
-**Virizion** (#0640 — *Grassland Pokémon*, tiếng Nhật: ビリジオン) là một Pokémon hệ **Grass (Cỏ) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen V (Unova)**.
+**Virizion** (#0640 — *Grassland Pokémon*, tiếng Nhật: *Virizion* (ビリジオン)) là một Pokémon hệ **Grass (Cỏ) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

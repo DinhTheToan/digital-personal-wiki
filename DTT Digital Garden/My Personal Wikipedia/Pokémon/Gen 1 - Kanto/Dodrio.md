@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0085"
   - "0085"
-  - "ドードリオ"
+  - "Dodorio"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Dodrio](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/85.png)
 
 ## 💡 Nội dung
-**Dodrio** (#0085 — *Triple Bird Pokémon*, tiếng Nhật: ドードリオ) là một Pokémon hệ **Normal (Thường) / Flying (Bay)**, được giới thiệu ở **Gen I (Kanto)**.
+**Dodrio** (#0085 — *Triple Bird Pokémon*, tiếng Nhật: *Dodorio* (ドードリオ)) là một Pokémon hệ **Normal (Thường) / Flying (Bay)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

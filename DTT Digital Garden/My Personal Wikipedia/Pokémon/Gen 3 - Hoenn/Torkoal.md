@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0324"
   - "0324"
-  - "コータス"
+  - "Cotoise"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +15,7 @@ tags:
 ![Torkoal](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/324.png)
 
 ## 💡 Nội dung
-**Torkoal** (#0324 — *Coal Pokémon*, tiếng Nhật: コータス) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Torkoal** (#0324 — *Coal Pokémon*, tiếng Nhật: *Cotoise* (コータス)) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

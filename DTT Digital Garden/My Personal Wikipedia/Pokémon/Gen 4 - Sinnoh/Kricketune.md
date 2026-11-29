@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0402"
   - "0402"
-  - "コロトック"
+  - "Korotock"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -15,7 +15,7 @@ tags:
 ![Kricketune](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/402.png)
 
 ## 💡 Nội dung
-**Kricketune** (#0402 — *Cricket Pokémon*, tiếng Nhật: コロトック) là một Pokémon hệ **Bug (Côn Trùng)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Kricketune** (#0402 — *Cricket Pokémon*, tiếng Nhật: *Korotock* (コロトック)) là một Pokémon hệ **Bug (Côn Trùng)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

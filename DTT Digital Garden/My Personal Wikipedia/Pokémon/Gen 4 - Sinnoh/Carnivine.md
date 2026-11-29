@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0455"
   - "0455"
-  - "マスキッパ"
+  - "Muskippa"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -15,7 +15,7 @@ tags:
 ![Carnivine](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/455.png)
 
 ## 💡 Nội dung
-**Carnivine** (#0455 — *Bug Catcher Pokémon*, tiếng Nhật: マスキッパ) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Carnivine** (#0455 — *Bug Catcher Pokémon*, tiếng Nhật: *Muskippa* (マスキッパ)) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

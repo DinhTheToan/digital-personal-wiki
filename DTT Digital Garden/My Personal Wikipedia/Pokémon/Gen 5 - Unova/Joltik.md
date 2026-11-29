@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0595"
   - "0595"
-  - "バチュル"
+  - "Bachuru"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Joltik](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/595.png)
 
 ## 💡 Nội dung
-**Joltik** (#0595 — *Attaching Pokémon*, tiếng Nhật: バチュル) là một Pokémon hệ **Bug (Côn Trùng) / Electric (Điện)**, được giới thiệu ở **Gen V (Unova)**.
+**Joltik** (#0595 — *Attaching Pokémon*, tiếng Nhật: *Bachuru* (バチュル)) là một Pokémon hệ **Bug (Côn Trùng) / Electric (Điện)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

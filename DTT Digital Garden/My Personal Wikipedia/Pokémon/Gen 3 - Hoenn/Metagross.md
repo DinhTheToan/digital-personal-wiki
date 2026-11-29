@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0376"
   - "0376"
-  - "メタグロス"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +15,7 @@ tags:
 ![Metagross](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/376.png)
 
 ## 💡 Nội dung
-**Metagross** (#0376 — *Iron Leg Pokémon*, tiếng Nhật: メタグロス) là một Pokémon hệ **Steel (Thép) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Metagross** (#0376 — *Iron Leg Pokémon*, tiếng Nhật: *Metagross* (メタグロス)) là một Pokémon hệ **Steel (Thép) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0301"
   - "0301"
-  - "エネコロロ"
+  - "Enekororo"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +15,7 @@ tags:
 ![Delcatty](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/301.png)
 
 ## 💡 Nội dung
-**Delcatty** (#0301 — *Prim Pokémon*, tiếng Nhật: エネコロロ) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Delcatty** (#0301 — *Prim Pokémon*, tiếng Nhật: *Enekororo* (エネコロロ)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

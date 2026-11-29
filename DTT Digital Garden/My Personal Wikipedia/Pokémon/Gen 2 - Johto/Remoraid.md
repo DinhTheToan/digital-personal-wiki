@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0223"
   - "0223"
-  - "テッポウオ"
+  - "Teppouo"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -15,7 +15,7 @@ tags:
 ![Remoraid](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/223.png)
 
 ## 💡 Nội dung
-**Remoraid** (#0223 — *Jet Pokémon*, tiếng Nhật: テッポウオ) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen II (Johto)**.
+**Remoraid** (#0223 — *Jet Pokémon*, tiếng Nhật: *Teppouo* (テッポウオ)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

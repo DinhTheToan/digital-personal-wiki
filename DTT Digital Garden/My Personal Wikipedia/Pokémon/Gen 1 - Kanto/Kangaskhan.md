@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0115"
   - "0115"
-  - "ガルーラ"
+  - "Garura"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Kangaskhan](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/115.png)
 
 ## 💡 Nội dung
-**Kangaskhan** (#0115 — *Parent Pokémon*, tiếng Nhật: ガルーラ) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen I (Kanto)**.
+**Kangaskhan** (#0115 — *Parent Pokémon*, tiếng Nhật: *Garura* (ガルーラ)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

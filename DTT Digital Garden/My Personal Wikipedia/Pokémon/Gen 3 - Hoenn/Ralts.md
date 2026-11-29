@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0280"
   - "0280"
-  - "ラルトス"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +15,7 @@ tags:
 ![Ralts](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/280.png)
 
 ## 💡 Nội dung
-**Ralts** (#0280 — *Feeling Pokémon*, tiếng Nhật: ラルトス) là một Pokémon hệ **Psychic (Siêu Linh) / Fairy (Tiên)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Ralts** (#0280 — *Feeling Pokémon*, tiếng Nhật: *Ralts* (ラルトス)) là một Pokémon hệ **Psychic (Siêu Linh) / Fairy (Tiên)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

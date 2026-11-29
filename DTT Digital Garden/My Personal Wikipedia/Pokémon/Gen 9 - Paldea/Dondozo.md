@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0977"
   - "0977"
-  - "ヘイラッシャ"
+  - "Heyrusher"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -15,7 +15,7 @@ tags:
 ![Dondozo](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/977.png)
 
 ## 💡 Nội dung
-**Dondozo** (#0977 — *Big Catfish Pokémon*, tiếng Nhật: ヘイラッシャ) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Dondozo** (#0977 — *Big Catfish Pokémon*, tiếng Nhật: *Heyrusher* (ヘイラッシャ)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

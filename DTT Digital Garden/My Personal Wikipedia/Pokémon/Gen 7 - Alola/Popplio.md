@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0728"
   - "0728"
-  - "アシマリ"
+  - "Ashimari"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +16,7 @@ tags:
 ![Popplio](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/728.png)
 
 ## 💡 Nội dung
-**Popplio** (#0728 — *Sea Lion Pokémon*, tiếng Nhật: アシマリ) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen VII (Alola)**.
+**Popplio** (#0728 — *Sea Lion Pokémon*, tiếng Nhật: *Ashimari* (アシマリ)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

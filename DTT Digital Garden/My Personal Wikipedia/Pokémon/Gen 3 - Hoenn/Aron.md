@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0304"
   - "0304"
-  - "ココドラ"
+  - "Cokodora"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +16,7 @@ tags:
 ![Aron](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/304.png)
 
 ## 💡 Nội dung
-**Aron** (#0304 — *Iron Armor Pokémon*, tiếng Nhật: ココドラ) là một Pokémon hệ **Steel (Thép) / Rock (Đá)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Aron** (#0304 — *Iron Armor Pokémon*, tiếng Nhật: *Cokodora* (ココドラ)) là một Pokémon hệ **Steel (Thép) / Rock (Đá)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

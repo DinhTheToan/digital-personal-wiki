@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0649"
   - "0649"
-  - "ゲノセクト"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -17,7 +16,7 @@ tags:
 ![Genesect](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/649.png)
 
 ## 💡 Nội dung
-**Genesect** (#0649 — *Paleozoic Pokémon*, tiếng Nhật: ゲノセクト) là một Pokémon hệ **Bug (Côn Trùng) / Steel (Thép)**, được giới thiệu ở **Gen V (Unova)**.
+**Genesect** (#0649 — *Paleozoic Pokémon*, tiếng Nhật: *Genesect* (ゲノセクト)) là một Pokémon hệ **Bug (Côn Trùng) / Steel (Thép)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

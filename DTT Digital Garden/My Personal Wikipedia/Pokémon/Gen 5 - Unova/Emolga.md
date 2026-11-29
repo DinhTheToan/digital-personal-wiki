@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0587"
   - "0587"
-  - "エモンガ"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +15,7 @@ tags:
 ![Emolga](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/587.png)
 
 ## 💡 Nội dung
-**Emolga** (#0587 — *Sky Squirrel Pokémon*, tiếng Nhật: エモンガ) là một Pokémon hệ **Electric (Điện) / Flying (Bay)**, được giới thiệu ở **Gen V (Unova)**.
+**Emolga** (#0587 — *Sky Squirrel Pokémon*, tiếng Nhật: *Emolga* (エモンガ)) là một Pokémon hệ **Electric (Điện) / Flying (Bay)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

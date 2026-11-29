@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#1019"
   - "1019"
-  - "カミツオロチ"
+  - "Kamitsuorochi"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Hydrapple](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1019.png)
 
 ## 💡 Nội dung
-**Hydrapple** (#1019 — *Apple Hydra Pokémon*, tiếng Nhật: カミツオロチ) là một Pokémon hệ **Grass (Cỏ) / Dragon (Rồng)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Hydrapple** (#1019 — *Apple Hydra Pokémon*, tiếng Nhật: *Kamitsuorochi* (カミツオロチ)) là một Pokémon hệ **Grass (Cỏ) / Dragon (Rồng)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

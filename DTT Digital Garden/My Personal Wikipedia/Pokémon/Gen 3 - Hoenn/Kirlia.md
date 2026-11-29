@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0281"
   - "0281"
-  - "キルリア"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +15,7 @@ tags:
 ![Kirlia](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/281.png)
 
 ## 💡 Nội dung
-**Kirlia** (#0281 — *Emotion Pokémon*, tiếng Nhật: キルリア) là một Pokémon hệ **Psychic (Siêu Linh) / Fairy (Tiên)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Kirlia** (#0281 — *Emotion Pokémon*, tiếng Nhật: *Kirlia* (キルリア)) là một Pokémon hệ **Psychic (Siêu Linh) / Fairy (Tiên)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

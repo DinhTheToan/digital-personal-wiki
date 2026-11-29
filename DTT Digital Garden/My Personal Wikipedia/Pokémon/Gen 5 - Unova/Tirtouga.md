@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0564"
   - "0564"
-  - "プロトーガ"
+  - "Protoga"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Tirtouga](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/564.png)
 
 ## 💡 Nội dung
-**Tirtouga** (#0564 — *Prototurtle Pokémon*, tiếng Nhật: プロトーガ) là một Pokémon hệ **Water (Nước) / Rock (Đá)**, được giới thiệu ở **Gen V (Unova)**.
+**Tirtouga** (#0564 — *Prototurtle Pokémon*, tiếng Nhật: *Protoga* (プロトーガ)) là một Pokémon hệ **Water (Nước) / Rock (Đá)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

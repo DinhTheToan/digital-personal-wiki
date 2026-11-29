@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0962"
   - "0962"
-  - "オトシドリ"
+  - "Otoshidori"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Bombirdier](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/962.png)
 
 ## 💡 Nội dung
-**Bombirdier** (#0962 — *Item Drop Pokémon*, tiếng Nhật: オトシドリ) là một Pokémon hệ **Flying (Bay) / Dark (Bóng Tối)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Bombirdier** (#0962 — *Item Drop Pokémon*, tiếng Nhật: *Otoshidori* (オトシドリ)) là một Pokémon hệ **Flying (Bay) / Dark (Bóng Tối)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

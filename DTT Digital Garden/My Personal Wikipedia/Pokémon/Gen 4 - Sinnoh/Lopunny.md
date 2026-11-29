@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0428"
   - "0428"
-  - "ミミロップ"
+  - "Mimilop"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -15,7 +15,7 @@ tags:
 ![Lopunny](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/428.png)
 
 ## 💡 Nội dung
-**Lopunny** (#0428 — *Rabbit Pokémon*, tiếng Nhật: ミミロップ) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Lopunny** (#0428 — *Rabbit Pokémon*, tiếng Nhật: *Mimilop* (ミミロップ)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

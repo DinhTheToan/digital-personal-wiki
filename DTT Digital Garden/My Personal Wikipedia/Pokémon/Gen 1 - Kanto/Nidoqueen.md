@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0031"
   - "0031"
-  - "ニドクイン"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +15,7 @@ tags:
 ![Nidoqueen](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/31.png)
 
 ## 💡 Nội dung
-**Nidoqueen** (#0031 — *Drill Pokémon*, tiếng Nhật: ニドクイン) là một Pokémon hệ **Poison (Độc) / Ground (Đất)**, được giới thiệu ở **Gen I (Kanto)**.
+**Nidoqueen** (#0031 — *Drill Pokémon*, tiếng Nhật: *Nidoqueen* (ニドクイン)) là một Pokémon hệ **Poison (Độc) / Ground (Đất)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

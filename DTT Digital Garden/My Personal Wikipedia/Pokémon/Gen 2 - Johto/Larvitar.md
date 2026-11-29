@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0246"
   - "0246"
-  - "ヨーギラス"
+  - "Yogiras"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +16,7 @@ tags:
 ![Larvitar](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/246.png)
 
 ## 💡 Nội dung
-**Larvitar** (#0246 — *Rock Skin Pokémon*, tiếng Nhật: ヨーギラス) là một Pokémon hệ **Rock (Đá) / Ground (Đất)**, được giới thiệu ở **Gen II (Johto)**.
+**Larvitar** (#0246 — *Rock Skin Pokémon*, tiếng Nhật: *Yogiras* (ヨーギラス)) là một Pokémon hệ **Rock (Đá) / Ground (Đất)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0890"
   - "0890"
-  - "ムゲンダイナ"
+  - "Mugendina"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -17,7 +17,7 @@ tags:
 ![Eternatus](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/890.png)
 
 ## 💡 Nội dung
-**Eternatus** (#0890 — *Gigantic Pokémon*, tiếng Nhật: ムゲンダイナ) là một Pokémon hệ **Poison (Độc) / Dragon (Rồng)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Eternatus** (#0890 — *Gigantic Pokémon*, tiếng Nhật: *Mugendina* (ムゲンダイナ)) là một Pokémon hệ **Poison (Độc) / Dragon (Rồng)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

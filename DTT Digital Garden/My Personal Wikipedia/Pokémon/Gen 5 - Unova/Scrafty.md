@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0560"
   - "0560"
-  - "ズルズキン"
+  - "Zuruzukin"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Scrafty](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/560.png)
 
 ## 💡 Nội dung
-**Scrafty** (#0560 — *Hoodlum Pokémon*, tiếng Nhật: ズルズキン) là một Pokémon hệ **Dark (Bóng Tối) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen V (Unova)**.
+**Scrafty** (#0560 — *Hoodlum Pokémon*, tiếng Nhật: *Zuruzukin* (ズルズキン)) là một Pokémon hệ **Dark (Bóng Tối) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

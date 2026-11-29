@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0231"
   - "0231"
-  - "ゴマゾウ"
+  - "Gomazou"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -15,7 +15,7 @@ tags:
 ![Phanpy](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/231.png)
 
 ## 💡 Nội dung
-**Phanpy** (#0231 — *Long Nose Pokémon*, tiếng Nhật: ゴマゾウ) là một Pokémon hệ **Ground (Đất)**, được giới thiệu ở **Gen II (Johto)**.
+**Phanpy** (#0231 — *Long Nose Pokémon*, tiếng Nhật: *Gomazou* (ゴマゾウ)) là một Pokémon hệ **Ground (Đất)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

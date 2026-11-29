@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0676"
   - "0676"
-  - "トリミアン"
+  - "Trimmien"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -15,7 +15,7 @@ tags:
 ![Furfrou](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/676.png)
 
 ## 💡 Nội dung
-**Furfrou** (#0676 — *Poodle Pokémon*, tiếng Nhật: トリミアン) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Furfrou** (#0676 — *Poodle Pokémon*, tiếng Nhật: *Trimmien* (トリミアン)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

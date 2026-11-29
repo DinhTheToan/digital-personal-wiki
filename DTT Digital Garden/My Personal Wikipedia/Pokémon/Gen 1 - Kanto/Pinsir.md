@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0127"
   - "0127"
-  - "カイロス"
+  - "Kailios"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Pinsir](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/127.png)
 
 ## 💡 Nội dung
-**Pinsir** (#0127 — *Stag Beetle Pokémon*, tiếng Nhật: カイロス) là một Pokémon hệ **Bug (Côn Trùng)**, được giới thiệu ở **Gen I (Kanto)**.
+**Pinsir** (#0127 — *Stag Beetle Pokémon*, tiếng Nhật: *Kailios* (カイロス)) là một Pokémon hệ **Bug (Côn Trùng)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

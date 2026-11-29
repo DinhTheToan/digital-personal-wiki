@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0577"
   - "0577"
-  - "ユニラン"
+  - "Uniran"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Solosis](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/577.png)
 
 ## 💡 Nội dung
-**Solosis** (#0577 — *Cell Pokémon*, tiếng Nhật: ユニラン) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen V (Unova)**.
+**Solosis** (#0577 — *Cell Pokémon*, tiếng Nhật: *Uniran* (ユニラン)) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

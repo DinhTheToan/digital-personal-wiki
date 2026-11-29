@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0323"
   - "0323"
-  - "バクーダ"
+  - "Bakuuda"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +16,7 @@ tags:
 ![Camerupt](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/323.png)
 
 ## 💡 Nội dung
-**Camerupt** (#0323 — *Eruption Pokémon*, tiếng Nhật: バクーダ) là một Pokémon hệ **Fire (Lửa) / Ground (Đất)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Camerupt** (#0323 — *Eruption Pokémon*, tiếng Nhật: *Bakuuda* (バクーダ)) là một Pokémon hệ **Fire (Lửa) / Ground (Đất)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0302"
   - "0302"
-  - "ヤミラミ"
+  - "Yamirami"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +16,7 @@ tags:
 ![Sableye](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/302.png)
 
 ## 💡 Nội dung
-**Sableye** (#0302 — *Darkness Pokémon*, tiếng Nhật: ヤミラミ) là một Pokémon hệ **Dark (Bóng Tối) / Ghost (Ma)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Sableye** (#0302 — *Darkness Pokémon*, tiếng Nhật: *Yamirami* (ヤミラミ)) là một Pokémon hệ **Dark (Bóng Tối) / Ghost (Ma)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

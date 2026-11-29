@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0991"
   - "0991"
-  - "テツノツツミ"
+  - "Tetsunotsutsumi"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Iron Bundle](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/991.png)
 
 ## 💡 Nội dung
-**Iron Bundle** (#0991 — *Paradox Pokémon*, tiếng Nhật: テツノツツミ) là một Pokémon hệ **Ice (Băng) / Water (Nước)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Iron Bundle** (#0991 — *Paradox Pokémon*, tiếng Nhật: *Tetsunotsutsumi* (テツノツツミ)) là một Pokémon hệ **Ice (Băng) / Water (Nước)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

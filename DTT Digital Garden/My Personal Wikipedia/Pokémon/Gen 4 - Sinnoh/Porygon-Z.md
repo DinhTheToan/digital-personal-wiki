@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0474"
   - "0474"
-  - "ポリゴンＺ"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -15,7 +14,7 @@ tags:
 ![Porygon-Z](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/474.png)
 
 ## 💡 Nội dung
-**Porygon-Z** (#0474 — *Virtual Pokémon*, tiếng Nhật: ポリゴンＺ) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Porygon-Z** (#0474 — *Virtual Pokémon*, tiếng Nhật: *Porygon-Z* (ポリゴンＺ)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

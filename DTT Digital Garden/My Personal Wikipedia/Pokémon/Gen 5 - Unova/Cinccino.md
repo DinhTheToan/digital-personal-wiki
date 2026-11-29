@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0573"
   - "0573"
-  - "チラチーノ"
+  - "Chillaccino"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Cinccino](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/573.png)
 
 ## 💡 Nội dung
-**Cinccino** (#0573 — *Scarf Pokémon*, tiếng Nhật: チラチーノ) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen V (Unova)**.
+**Cinccino** (#0573 — *Scarf Pokémon*, tiếng Nhật: *Chillaccino* (チラチーノ)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0185"
   - "0185"
-  - "ウソッキー"
+  - "Usokkie"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -15,7 +15,7 @@ tags:
 ![Sudowoodo](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/185.png)
 
 ## 💡 Nội dung
-**Sudowoodo** (#0185 — *Imitation Pokémon*, tiếng Nhật: ウソッキー) là một Pokémon hệ **Rock (Đá)**, được giới thiệu ở **Gen II (Johto)**.
+**Sudowoodo** (#0185 — *Imitation Pokémon*, tiếng Nhật: *Usokkie* (ウソッキー)) là một Pokémon hệ **Rock (Đá)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

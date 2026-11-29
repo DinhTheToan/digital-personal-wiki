@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0221"
   - "0221"
-  - "イノムー"
+  - "Inomoo"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +16,7 @@ tags:
 ![Piloswine](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/221.png)
 
 ## 💡 Nội dung
-**Piloswine** (#0221 — *Swine Pokémon*, tiếng Nhật: イノムー) là một Pokémon hệ **Ice (Băng) / Ground (Đất)**, được giới thiệu ở **Gen II (Johto)**.
+**Piloswine** (#0221 — *Swine Pokémon*, tiếng Nhật: *Inomoo* (イノムー)) là một Pokémon hệ **Ice (Băng) / Ground (Đất)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

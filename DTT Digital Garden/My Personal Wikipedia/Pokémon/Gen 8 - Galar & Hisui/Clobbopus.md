@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0852"
   - "0852"
-  - "タタッコ"
+  - "Tatakko"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -15,7 +15,7 @@ tags:
 ![Clobbopus](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/852.png)
 
 ## 💡 Nội dung
-**Clobbopus** (#0852 — *Tantrum Pokémon*, tiếng Nhật: タタッコ) là một Pokémon hệ **Fighting (Giác Đấu)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Clobbopus** (#0852 — *Tantrum Pokémon*, tiếng Nhật: *Tatakko* (タタッコ)) là một Pokémon hệ **Fighting (Giác Đấu)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

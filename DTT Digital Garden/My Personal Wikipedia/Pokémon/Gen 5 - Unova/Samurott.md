@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0503"
   - "0503"
-  - "ダイケンキ"
+  - "Daikenki"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Samurott](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/503.png)
 
 ## 💡 Nội dung
-**Samurott** (#0503 — *Formidable Pokémon*, tiếng Nhật: ダイケンキ) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen V (Unova)**.
+**Samurott** (#0503 — *Formidable Pokémon*, tiếng Nhật: *Daikenki* (ダイケンキ)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

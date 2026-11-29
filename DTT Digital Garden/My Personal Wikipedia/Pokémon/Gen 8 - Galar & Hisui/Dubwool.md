@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0832"
   - "0832"
-  - "バイウールー"
+  - "Baiwooluu"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -15,7 +15,7 @@ tags:
 ![Dubwool](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/832.png)
 
 ## 💡 Nội dung
-**Dubwool** (#0832 — *Sheep Pokémon*, tiếng Nhật: バイウールー) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Dubwool** (#0832 — *Sheep Pokémon*, tiếng Nhật: *Baiwooluu* (バイウールー)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

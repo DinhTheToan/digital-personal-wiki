@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0296"
   - "0296"
-  - "マクノシタ"
+  - "Makunoshita"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +15,7 @@ tags:
 ![Makuhita](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/296.png)
 
 ## 💡 Nội dung
-**Makuhita** (#0296 — *Guts Pokémon*, tiếng Nhật: マクノシタ) là một Pokémon hệ **Fighting (Giác Đấu)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Makuhita** (#0296 — *Guts Pokémon*, tiếng Nhật: *Makunoshita* (マクノシタ)) là một Pokémon hệ **Fighting (Giác Đấu)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

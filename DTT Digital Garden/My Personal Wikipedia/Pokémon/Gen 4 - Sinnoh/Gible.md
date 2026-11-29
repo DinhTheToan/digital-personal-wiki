@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0443"
   - "0443"
-  - "フカマル"
+  - "Fukamaru"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +16,7 @@ tags:
 ![Gible](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/443.png)
 
 ## 💡 Nội dung
-**Gible** (#0443 — *Land Shark Pokémon*, tiếng Nhật: フカマル) là một Pokémon hệ **Dragon (Rồng) / Ground (Đất)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Gible** (#0443 — *Land Shark Pokémon*, tiếng Nhật: *Fukamaru* (フカマル)) là một Pokémon hệ **Dragon (Rồng) / Ground (Đất)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

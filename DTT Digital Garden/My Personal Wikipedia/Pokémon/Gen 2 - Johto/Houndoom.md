@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0229"
   - "0229"
-  - "ヘルガー"
+  - "Hellgar"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +16,7 @@ tags:
 ![Houndoom](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/229.png)
 
 ## 💡 Nội dung
-**Houndoom** (#0229 — *Dark Pokémon*, tiếng Nhật: ヘルガー) là một Pokémon hệ **Dark (Bóng Tối) / Fire (Lửa)**, được giới thiệu ở **Gen II (Johto)**.
+**Houndoom** (#0229 — *Dark Pokémon*, tiếng Nhật: *Hellgar* (ヘルガー)) là một Pokémon hệ **Dark (Bóng Tối) / Fire (Lửa)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0992"
   - "0992"
-  - "テツノカイナ"
+  - "Tetsunokaina"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Iron Hands](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/992.png)
 
 ## 💡 Nội dung
-**Iron Hands** (#0992 — *Paradox Pokémon*, tiếng Nhật: テツノカイナ) là một Pokémon hệ **Fighting (Giác Đấu) / Electric (Điện)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Iron Hands** (#0992 — *Paradox Pokémon*, tiếng Nhật: *Tetsunokaina* (テツノカイナ)) là một Pokémon hệ **Fighting (Giác Đấu) / Electric (Điện)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

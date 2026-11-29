@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0942"
   - "0942"
-  - "オラチフ"
+  - "Orachifu"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -15,7 +15,7 @@ tags:
 ![Maschiff](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/942.png)
 
 ## 💡 Nội dung
-**Maschiff** (#0942 — *Rascal Pokémon*, tiếng Nhật: オラチフ) là một Pokémon hệ **Dark (Bóng Tối)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Maschiff** (#0942 — *Rascal Pokémon*, tiếng Nhật: *Orachifu* (オラチフ)) là một Pokémon hệ **Dark (Bóng Tối)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

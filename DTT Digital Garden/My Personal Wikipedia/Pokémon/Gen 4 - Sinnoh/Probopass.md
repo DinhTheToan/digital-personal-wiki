@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0476"
   - "0476"
-  - "ダイノーズ"
+  - "Dainose"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +16,7 @@ tags:
 ![Probopass](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/476.png)
 
 ## 💡 Nội dung
-**Probopass** (#0476 — *Compass Pokémon*, tiếng Nhật: ダイノーズ) là một Pokémon hệ **Rock (Đá) / Steel (Thép)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Probopass** (#0476 — *Compass Pokémon*, tiếng Nhật: *Dainose* (ダイノーズ)) là một Pokémon hệ **Rock (Đá) / Steel (Thép)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

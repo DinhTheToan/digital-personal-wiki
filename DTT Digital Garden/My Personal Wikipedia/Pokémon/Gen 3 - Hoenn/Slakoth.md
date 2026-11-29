@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0287"
   - "0287"
-  - "ナマケロ"
+  - "Namakero"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +15,7 @@ tags:
 ![Slakoth](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/287.png)
 
 ## 💡 Nội dung
-**Slakoth** (#0287 — *Slacker Pokémon*, tiếng Nhật: ナマケロ) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Slakoth** (#0287 — *Slacker Pokémon*, tiếng Nhật: *Namakero* (ナマケロ)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

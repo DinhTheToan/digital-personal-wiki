@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0724"
   - "0724"
-  - "ジュナイパー"
+  - "Junaiper"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +16,7 @@ tags:
 ![Decidueye](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/724.png)
 
 ## 💡 Nội dung
-**Decidueye** (#0724 — *Arrow Quill Pokémon*, tiếng Nhật: ジュナイパー) là một Pokémon hệ **Grass (Cỏ) / Ghost (Ma)**, được giới thiệu ở **Gen VII (Alola)**.
+**Decidueye** (#0724 — *Arrow Quill Pokémon*, tiếng Nhật: *Junaiper* (ジュナイパー)) là một Pokémon hệ **Grass (Cỏ) / Ghost (Ma)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

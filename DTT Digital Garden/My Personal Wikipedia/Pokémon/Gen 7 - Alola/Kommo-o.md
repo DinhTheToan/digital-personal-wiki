@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0784"
   - "0784"
-  - "ジャラランガ"
+  - "Jyararanga"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +16,7 @@ tags:
 ![Kommo-o](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/784.png)
 
 ## 💡 Nội dung
-**Kommo-o** (#0784 — *Scaly Pokémon*, tiếng Nhật: ジャラランガ) là một Pokémon hệ **Dragon (Rồng) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen VII (Alola)**.
+**Kommo-o** (#0784 — *Scaly Pokémon*, tiếng Nhật: *Jyararanga* (ジャラランガ)) là một Pokémon hệ **Dragon (Rồng) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

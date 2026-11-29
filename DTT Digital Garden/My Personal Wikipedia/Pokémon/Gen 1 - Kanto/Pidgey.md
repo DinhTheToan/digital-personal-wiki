@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0016"
   - "0016"
-  - "ポッポ"
+  - "Poppo"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Pidgey](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/16.png)
 
 ## 💡 Nội dung
-**Pidgey** (#0016 — *Tiny Bird Pokémon*, tiếng Nhật: ポッポ) là một Pokémon hệ **Normal (Thường) / Flying (Bay)**, được giới thiệu ở **Gen I (Kanto)**.
+**Pidgey** (#0016 — *Tiny Bird Pokémon*, tiếng Nhật: *Poppo* (ポッポ)) là một Pokémon hệ **Normal (Thường) / Flying (Bay)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0795"
   - "0795"
-  - "フェローチェ"
+  - "Pheroache"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +16,7 @@ tags:
 ![Pheromosa](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/795.png)
 
 ## 💡 Nội dung
-**Pheromosa** (#0795 — *Lissome Pokémon*, tiếng Nhật: フェローチェ) là một Pokémon hệ **Bug (Côn Trùng) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen VII (Alola)**.
+**Pheromosa** (#0795 — *Lissome Pokémon*, tiếng Nhật: *Pheroache* (フェローチェ)) là một Pokémon hệ **Bug (Côn Trùng) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

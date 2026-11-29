@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0996"
   - "0996"
-  - "セビエ"
+  - "Sebie"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Frigibax](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/996.png)
 
 ## 💡 Nội dung
-**Frigibax** (#0996 — *Ice Fin Pokémon*, tiếng Nhật: セビエ) là một Pokémon hệ **Dragon (Rồng) / Ice (Băng)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Frigibax** (#0996 — *Ice Fin Pokémon*, tiếng Nhật: *Sebie* (セビエ)) là một Pokémon hệ **Dragon (Rồng) / Ice (Băng)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

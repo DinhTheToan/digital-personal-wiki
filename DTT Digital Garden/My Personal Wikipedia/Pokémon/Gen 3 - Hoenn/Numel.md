@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0322"
   - "0322"
-  - "ドンメル"
+  - "Donmel"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +16,7 @@ tags:
 ![Numel](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/322.png)
 
 ## 💡 Nội dung
-**Numel** (#0322 — *Numb Pokémon*, tiếng Nhật: ドンメル) là một Pokémon hệ **Fire (Lửa) / Ground (Đất)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Numel** (#0322 — *Numb Pokémon*, tiếng Nhật: *Donmel* (ドンメル)) là một Pokémon hệ **Fire (Lửa) / Ground (Đất)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

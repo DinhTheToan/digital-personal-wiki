@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0780"
   - "0780"
-  - "ジジーロン"
+  - "Jijilong"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +16,7 @@ tags:
 ![Drampa](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/780.png)
 
 ## 💡 Nội dung
-**Drampa** (#0780 — *Placid Pokémon*, tiếng Nhật: ジジーロン) là một Pokémon hệ **Normal (Thường) / Dragon (Rồng)**, được giới thiệu ở **Gen VII (Alola)**.
+**Drampa** (#0780 — *Placid Pokémon*, tiếng Nhật: *Jijilong* (ジジーロン)) là một Pokémon hệ **Normal (Thường) / Dragon (Rồng)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

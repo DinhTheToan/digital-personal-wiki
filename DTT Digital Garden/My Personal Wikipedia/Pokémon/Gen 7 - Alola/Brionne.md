@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0729"
   - "0729"
-  - "オシャマリ"
+  - "Osyamari"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -15,7 +15,7 @@ tags:
 ![Brionne](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/729.png)
 
 ## 💡 Nội dung
-**Brionne** (#0729 — *Pop Star Pokémon*, tiếng Nhật: オシャマリ) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen VII (Alola)**.
+**Brionne** (#0729 — *Pop Star Pokémon*, tiếng Nhật: *Osyamari* (オシャマリ)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

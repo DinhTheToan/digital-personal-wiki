@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0096"
   - "0096"
-  - "スリープ"
+  - "Sleepe"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Drowzee](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/96.png)
 
 ## 💡 Nội dung
-**Drowzee** (#0096 — *Hypnosis Pokémon*, tiếng Nhật: スリープ) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen I (Kanto)**.
+**Drowzee** (#0096 — *Hypnosis Pokémon*, tiếng Nhật: *Sleepe* (スリープ)) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

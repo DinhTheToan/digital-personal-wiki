@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0250"
   - "0250"
-  - "ホウオウ"
+  - "Houou"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -17,7 +17,7 @@ tags:
 ![Ho-Oh](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/250.png)
 
 ## 💡 Nội dung
-**Ho-Oh** (#0250 — *Rainbow Pokémon*, tiếng Nhật: ホウオウ) là một Pokémon hệ **Fire (Lửa) / Flying (Bay)**, được giới thiệu ở **Gen II (Johto)**.
+**Ho-Oh** (#0250 — *Rainbow Pokémon*, tiếng Nhật: *Houou* (ホウオウ)) là một Pokémon hệ **Fire (Lửa) / Flying (Bay)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

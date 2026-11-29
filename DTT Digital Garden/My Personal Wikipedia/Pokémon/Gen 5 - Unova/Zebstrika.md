@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0523"
   - "0523"
-  - "ゼブライカ"
+  - "Zebraika"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Zebstrika](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/523.png)
 
 ## 💡 Nội dung
-**Zebstrika** (#0523 — *Thunderbolt Pokémon*, tiếng Nhật: ゼブライカ) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen V (Unova)**.
+**Zebstrika** (#0523 — *Thunderbolt Pokémon*, tiếng Nhật: *Zebraika* (ゼブライカ)) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

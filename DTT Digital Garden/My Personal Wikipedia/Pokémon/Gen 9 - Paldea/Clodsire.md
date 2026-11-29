@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0980"
   - "0980"
-  - "ドオー"
+  - "Dooh"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Clodsire](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/980.png)
 
 ## 💡 Nội dung
-**Clodsire** (#0980 — *Spiny Fish Pokémon*, tiếng Nhật: ドオー) là một Pokémon hệ **Poison (Độc) / Ground (Đất)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Clodsire** (#0980 — *Spiny Fish Pokémon*, tiếng Nhật: *Dooh* (ドオー)) là một Pokémon hệ **Poison (Độc) / Ground (Đất)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

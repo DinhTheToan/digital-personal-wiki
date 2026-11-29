@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0613"
   - "0613"
-  - "クマシュン"
+  - "Kumasyun"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Cubchoo](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/613.png)
 
 ## 💡 Nội dung
-**Cubchoo** (#0613 — *Chill Pokémon*, tiếng Nhật: クマシュン) là một Pokémon hệ **Ice (Băng)**, được giới thiệu ở **Gen V (Unova)**.
+**Cubchoo** (#0613 — *Chill Pokémon*, tiếng Nhật: *Kumasyun* (クマシュン)) là một Pokémon hệ **Ice (Băng)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

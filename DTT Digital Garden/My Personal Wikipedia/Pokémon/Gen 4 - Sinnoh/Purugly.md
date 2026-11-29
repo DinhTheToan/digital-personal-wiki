@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0432"
   - "0432"
-  - "ブニャット"
+  - "Bunyatto"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -15,7 +15,7 @@ tags:
 ![Purugly](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/432.png)
 
 ## 💡 Nội dung
-**Purugly** (#0432 — *Tiger Cat Pokémon*, tiếng Nhật: ブニャット) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Purugly** (#0432 — *Tiger Cat Pokémon*, tiếng Nhật: *Bunyatto* (ブニャット)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

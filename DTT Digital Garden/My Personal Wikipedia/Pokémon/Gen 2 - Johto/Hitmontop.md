@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0237"
   - "0237"
-  - "カポエラー"
+  - "Kapoerer"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -15,7 +15,7 @@ tags:
 ![Hitmontop](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/237.png)
 
 ## 💡 Nội dung
-**Hitmontop** (#0237 — *Handstand Pokémon*, tiếng Nhật: カポエラー) là một Pokémon hệ **Fighting (Giác Đấu)**, được giới thiệu ở **Gen II (Johto)**.
+**Hitmontop** (#0237 — *Handstand Pokémon*, tiếng Nhật: *Kapoerer* (カポエラー)) là một Pokémon hệ **Fighting (Giác Đấu)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

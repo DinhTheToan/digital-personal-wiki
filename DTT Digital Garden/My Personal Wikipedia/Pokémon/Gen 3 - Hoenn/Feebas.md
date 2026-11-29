@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0349"
   - "0349"
-  - "ヒンバス"
+  - "Hinbass"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +15,7 @@ tags:
 ![Feebas](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/349.png)
 
 ## 💡 Nội dung
-**Feebas** (#0349 — *Fish Pokémon*, tiếng Nhật: ヒンバス) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Feebas** (#0349 — *Fish Pokémon*, tiếng Nhật: *Hinbass* (ヒンバス)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

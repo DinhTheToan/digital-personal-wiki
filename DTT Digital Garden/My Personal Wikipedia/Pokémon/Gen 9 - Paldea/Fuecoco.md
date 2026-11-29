@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0909"
   - "0909"
-  - "ホゲータ"
+  - "Hogator"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Fuecoco](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/909.png)
 
 ## 💡 Nội dung
-**Fuecoco** (#0909 — *Fire Croc Pokémon*, tiếng Nhật: ホゲータ) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Fuecoco** (#0909 — *Fire Croc Pokémon*, tiếng Nhật: *Hogator* (ホゲータ)) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

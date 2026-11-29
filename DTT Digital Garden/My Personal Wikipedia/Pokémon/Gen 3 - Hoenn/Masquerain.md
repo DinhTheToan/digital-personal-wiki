@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0284"
   - "0284"
-  - "アメモース"
+  - "Amemoth"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +16,7 @@ tags:
 ![Masquerain](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/284.png)
 
 ## 💡 Nội dung
-**Masquerain** (#0284 — *Eyeball Pokémon*, tiếng Nhật: アメモース) là một Pokémon hệ **Bug (Côn Trùng) / Flying (Bay)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Masquerain** (#0284 — *Eyeball Pokémon*, tiếng Nhật: *Amemoth* (アメモース)) là một Pokémon hệ **Bug (Côn Trùng) / Flying (Bay)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

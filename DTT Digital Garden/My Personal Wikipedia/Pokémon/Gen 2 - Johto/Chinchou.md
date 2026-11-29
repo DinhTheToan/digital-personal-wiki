@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0170"
   - "0170"
-  - "チョンチー"
+  - "Chonchie"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +16,7 @@ tags:
 ![Chinchou](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/170.png)
 
 ## 💡 Nội dung
-**Chinchou** (#0170 — *Angler Pokémon*, tiếng Nhật: チョンチー) là một Pokémon hệ **Water (Nước) / Electric (Điện)**, được giới thiệu ở **Gen II (Johto)**.
+**Chinchou** (#0170 — *Angler Pokémon*, tiếng Nhật: *Chonchie* (チョンチー)) là một Pokémon hệ **Water (Nước) / Electric (Điện)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0802"
   - "0802"
-  - "マーシャドー"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -17,7 +16,7 @@ tags:
 ![Marshadow](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/802.png)
 
 ## 💡 Nội dung
-**Marshadow** (#0802 — *Gloomdweller Pokémon*, tiếng Nhật: マーシャドー) là một Pokémon hệ **Fighting (Giác Đấu) / Ghost (Ma)**, được giới thiệu ở **Gen VII (Alola)**.
+**Marshadow** (#0802 — *Gloomdweller Pokémon*, tiếng Nhật: *Marshadow* (マーシャドー)) là một Pokémon hệ **Fighting (Giác Đấu) / Ghost (Ma)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

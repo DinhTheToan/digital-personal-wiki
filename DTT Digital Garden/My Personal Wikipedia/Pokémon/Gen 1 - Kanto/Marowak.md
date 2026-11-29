@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0105"
   - "0105"
-  - "ガラガラ"
+  - "Garagara"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Marowak](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/105.png)
 
 ## 💡 Nội dung
-**Marowak** (#0105 — *Bone Keeper Pokémon*, tiếng Nhật: ガラガラ) là một Pokémon hệ **Ground (Đất)**, được giới thiệu ở **Gen I (Kanto)**.
+**Marowak** (#0105 — *Bone Keeper Pokémon*, tiếng Nhật: *Garagara* (ガラガラ)) là một Pokémon hệ **Ground (Đất)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0771"
   - "0771"
-  - "ナマコブシ"
+  - "Namakobushi"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -15,7 +15,7 @@ tags:
 ![Pyukumuku](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/771.png)
 
 ## 💡 Nội dung
-**Pyukumuku** (#0771 — *Sea Cucumber Pokémon*, tiếng Nhật: ナマコブシ) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen VII (Alola)**.
+**Pyukumuku** (#0771 — *Sea Cucumber Pokémon*, tiếng Nhật: *Namakobushi* (ナマコブシ)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

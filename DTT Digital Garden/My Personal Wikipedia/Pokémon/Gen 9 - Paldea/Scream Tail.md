@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0985"
   - "0985"
-  - "サケブシッポ"
+  - "Sakebushippo"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Scream Tail](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/985.png)
 
 ## 💡 Nội dung
-**Scream Tail** (#0985 — *Paradox Pokémon*, tiếng Nhật: サケブシッポ) là một Pokémon hệ **Fairy (Tiên) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Scream Tail** (#0985 — *Paradox Pokémon*, tiếng Nhật: *Sakebushippo* (サケブシッポ)) là một Pokémon hệ **Fairy (Tiên) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

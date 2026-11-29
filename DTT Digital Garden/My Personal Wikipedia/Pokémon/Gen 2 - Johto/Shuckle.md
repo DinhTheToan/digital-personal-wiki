@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0213"
   - "0213"
-  - "ツボツボ"
+  - "Tsubotsubo"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +16,7 @@ tags:
 ![Shuckle](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/213.png)
 
 ## 💡 Nội dung
-**Shuckle** (#0213 — *Mold Pokémon*, tiếng Nhật: ツボツボ) là một Pokémon hệ **Bug (Côn Trùng) / Rock (Đá)**, được giới thiệu ở **Gen II (Johto)**.
+**Shuckle** (#0213 — *Mold Pokémon*, tiếng Nhật: *Tsubotsubo* (ツボツボ)) là một Pokémon hệ **Bug (Côn Trùng) / Rock (Đá)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

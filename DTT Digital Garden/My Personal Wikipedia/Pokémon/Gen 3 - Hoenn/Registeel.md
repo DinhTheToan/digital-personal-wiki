@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0379"
   - "0379"
-  - "レジスチル"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +15,7 @@ tags:
 ![Registeel](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/379.png)
 
 ## 💡 Nội dung
-**Registeel** (#0379 — *Iron Pokémon*, tiếng Nhật: レジスチル) là một Pokémon hệ **Steel (Thép)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Registeel** (#0379 — *Iron Pokémon*, tiếng Nhật: *Registeel* (レジスチル)) là một Pokémon hệ **Steel (Thép)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

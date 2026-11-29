@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0497"
   - "0497"
-  - "ジャローダ"
+  - "Jalorda"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Serperior](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/497.png)
 
 ## 💡 Nội dung
-**Serperior** (#0497 — *Regal Pokémon*, tiếng Nhật: ジャローダ) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen V (Unova)**.
+**Serperior** (#0497 — *Regal Pokémon*, tiếng Nhật: *Jalorda* (ジャローダ)) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

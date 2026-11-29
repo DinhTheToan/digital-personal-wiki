@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0650"
   - "0650"
-  - "ハリマロン"
+  - "Harimaron"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -16,7 +16,7 @@ tags:
 ![Chespin](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/650.png)
 
 ## 💡 Nội dung
-**Chespin** (#0650 — *Spiny Nut Pokémon*, tiếng Nhật: ハリマロン) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Chespin** (#0650 — *Spiny Nut Pokémon*, tiếng Nhật: *Harimaron* (ハリマロン)) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

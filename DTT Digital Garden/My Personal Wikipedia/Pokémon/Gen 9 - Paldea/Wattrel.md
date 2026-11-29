@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0940"
   - "0940"
-  - "カイデン"
+  - "Kaiden"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Wattrel](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/940.png)
 
 ## 💡 Nội dung
-**Wattrel** (#0940 — *Storm Petrel Pokémon*, tiếng Nhật: カイデン) là một Pokémon hệ **Electric (Điện) / Flying (Bay)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Wattrel** (#0940 — *Storm Petrel Pokémon*, tiếng Nhật: *Kaiden* (カイデン)) là một Pokémon hệ **Electric (Điện) / Flying (Bay)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

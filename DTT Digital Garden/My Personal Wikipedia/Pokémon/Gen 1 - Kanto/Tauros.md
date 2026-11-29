@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0128"
   - "0128"
-  - "ケンタロス"
+  - "Kentauros"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Tauros](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/128.png)
 
 ## 💡 Nội dung
-**Tauros** (#0128 — *Wild Bull Pokémon*, tiếng Nhật: ケンタロス) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen I (Kanto)**.
+**Tauros** (#0128 — *Wild Bull Pokémon*, tiếng Nhật: *Kentauros* (ケンタロス)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0132"
   - "0132"
-  - "メタモン"
+  - "Metamon"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Ditto](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/132.png)
 
 ## 💡 Nội dung
-**Ditto** (#0132 — *Transform Pokémon*, tiếng Nhật: メタモン) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen I (Kanto)**.
+**Ditto** (#0132 — *Transform Pokémon*, tiếng Nhật: *Metamon* (メタモン)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

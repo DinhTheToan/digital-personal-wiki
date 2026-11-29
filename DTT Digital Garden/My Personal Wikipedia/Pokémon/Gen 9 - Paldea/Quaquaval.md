@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0914"
   - "0914"
-  - "ウェーニバル"
+  - "Wanival"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Quaquaval](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/914.png)
 
 ## 💡 Nội dung
-**Quaquaval** (#0914 — *Dancer Pokémon*, tiếng Nhật: ウェーニバル) là một Pokémon hệ **Water (Nước) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Quaquaval** (#0914 — *Dancer Pokémon*, tiếng Nhật: *Wanival* (ウェーニバル)) là một Pokémon hệ **Water (Nước) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

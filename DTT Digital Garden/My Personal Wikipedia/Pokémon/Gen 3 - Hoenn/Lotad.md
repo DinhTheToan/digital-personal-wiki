@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0270"
   - "0270"
-  - "ハスボー"
+  - "Hassboh"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +16,7 @@ tags:
 ![Lotad](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/270.png)
 
 ## 💡 Nội dung
-**Lotad** (#0270 — *Water Weed Pokémon*, tiếng Nhật: ハスボー) là một Pokémon hệ **Water (Nước) / Grass (Cỏ)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Lotad** (#0270 — *Water Weed Pokémon*, tiếng Nhật: *Hassboh* (ハスボー)) là một Pokémon hệ **Water (Nước) / Grass (Cỏ)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

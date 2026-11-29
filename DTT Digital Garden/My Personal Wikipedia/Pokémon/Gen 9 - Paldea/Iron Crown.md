@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#1023"
   - "1023"
-  - "テツノカシラ"
+  - "Tetsunokashira"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Iron Crown](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1023.png)
 
 ## 💡 Nội dung
-**Iron Crown** (#1023 — *Paradox Pokémon*, tiếng Nhật: テツノカシラ) là một Pokémon hệ **Steel (Thép) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Iron Crown** (#1023 — *Paradox Pokémon*, tiếng Nhật: *Tetsunokashira* (テツノカシラ)) là một Pokémon hệ **Steel (Thép) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

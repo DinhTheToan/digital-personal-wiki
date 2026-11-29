@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0498"
   - "0498"
-  - "ポカブ"
+  - "Pokabu"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Tepig](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/498.png)
 
 ## 💡 Nội dung
-**Tepig** (#0498 — *Fire Pig Pokémon*, tiếng Nhật: ポカブ) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen V (Unova)**.
+**Tepig** (#0498 — *Fire Pig Pokémon*, tiếng Nhật: *Pokabu* (ポカブ)) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

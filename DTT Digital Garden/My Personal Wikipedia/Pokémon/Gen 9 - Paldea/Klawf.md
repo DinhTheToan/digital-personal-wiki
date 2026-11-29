@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0950"
   - "0950"
-  - "ガケガニ"
+  - "Gakegani"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -15,7 +15,7 @@ tags:
 ![Klawf](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/950.png)
 
 ## 💡 Nội dung
-**Klawf** (#0950 — *Ambush Pokémon*, tiếng Nhật: ガケガニ) là một Pokémon hệ **Rock (Đá)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Klawf** (#0950 — *Ambush Pokémon*, tiếng Nhật: *Gakegani* (ガケガニ)) là một Pokémon hệ **Rock (Đá)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

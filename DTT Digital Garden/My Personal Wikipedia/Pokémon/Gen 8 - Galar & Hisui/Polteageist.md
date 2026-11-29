@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0855"
   - "0855"
-  - "ポットデス"
+  - "Potdeath"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -15,7 +15,7 @@ tags:
 ![Polteageist](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/855.png)
 
 ## 💡 Nội dung
-**Polteageist** (#0855 — *Black Tea Pokémon*, tiếng Nhật: ポットデス) là một Pokémon hệ **Ghost (Ma)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Polteageist** (#0855 — *Black Tea Pokémon*, tiếng Nhật: *Potdeath* (ポットデス)) là một Pokémon hệ **Ghost (Ma)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

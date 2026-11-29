@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0848"
   - "0848"
-  - "エレズン"
+  - "Eleson"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -17,7 +17,7 @@ tags:
 ![Toxel](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/848.png)
 
 ## 💡 Nội dung
-**Toxel** (#0848 — *Baby Pokémon*, tiếng Nhật: エレズン) là một Pokémon hệ **Electric (Điện) / Poison (Độc)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Toxel** (#0848 — *Baby Pokémon*, tiếng Nhật: *Eleson* (エレズン)) là một Pokémon hệ **Electric (Điện) / Poison (Độc)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

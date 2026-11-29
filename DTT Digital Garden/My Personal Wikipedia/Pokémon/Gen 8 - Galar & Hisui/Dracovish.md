@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0882"
   - "0882"
-  - "ウオノラゴン"
+  - "Uonoragon"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -16,7 +16,7 @@ tags:
 ![Dracovish](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/882.png)
 
 ## 💡 Nội dung
-**Dracovish** (#0882 — *Fossil Pokémon*, tiếng Nhật: ウオノラゴン) là một Pokémon hệ **Water (Nước) / Dragon (Rồng)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Dracovish** (#0882 — *Fossil Pokémon*, tiếng Nhật: *Uonoragon* (ウオノラゴン)) là một Pokémon hệ **Water (Nước) / Dragon (Rồng)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

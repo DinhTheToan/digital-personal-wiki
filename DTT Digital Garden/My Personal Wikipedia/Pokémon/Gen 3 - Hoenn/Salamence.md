@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0373"
   - "0373"
-  - "ボーマンダ"
+  - "Bohmander"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +16,7 @@ tags:
 ![Salamence](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/373.png)
 
 ## 💡 Nội dung
-**Salamence** (#0373 — *Dragon Pokémon*, tiếng Nhật: ボーマンダ) là một Pokémon hệ **Dragon (Rồng) / Flying (Bay)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Salamence** (#0373 — *Dragon Pokémon*, tiếng Nhật: *Bohmander* (ボーマンダ)) là một Pokémon hệ **Dragon (Rồng) / Flying (Bay)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

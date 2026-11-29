@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0454"
   - "0454"
-  - "ドクロッグ"
+  - "Dokurog"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +16,7 @@ tags:
 ![Toxicroak](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/454.png)
 
 ## 💡 Nội dung
-**Toxicroak** (#0454 — *Toxic Mouth Pokémon*, tiếng Nhật: ドクロッグ) là một Pokémon hệ **Poison (Độc) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Toxicroak** (#0454 — *Toxic Mouth Pokémon*, tiếng Nhật: *Dokurog* (ドクロッグ)) là một Pokémon hệ **Poison (Độc) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

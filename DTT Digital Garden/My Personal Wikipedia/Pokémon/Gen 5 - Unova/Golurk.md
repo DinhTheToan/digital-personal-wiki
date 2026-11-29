@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0623"
   - "0623"
-  - "ゴルーグ"
+  - "Goloog"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Golurk](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/623.png)
 
 ## 💡 Nội dung
-**Golurk** (#0623 — *Automaton Pokémon*, tiếng Nhật: ゴルーグ) là một Pokémon hệ **Ground (Đất) / Ghost (Ma)**, được giới thiệu ở **Gen V (Unova)**.
+**Golurk** (#0623 — *Automaton Pokémon*, tiếng Nhật: *Goloog* (ゴルーグ)) là một Pokémon hệ **Ground (Đất) / Ghost (Ma)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

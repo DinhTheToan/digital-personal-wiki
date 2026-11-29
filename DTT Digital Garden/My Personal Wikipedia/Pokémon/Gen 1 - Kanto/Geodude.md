@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0074"
   - "0074"
-  - "イシツブテ"
+  - "Isitsubute"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Geodude](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/74.png)
 
 ## 💡 Nội dung
-**Geodude** (#0074 — *Rock Pokémon*, tiếng Nhật: イシツブテ) là một Pokémon hệ **Rock (Đá) / Ground (Đất)**, được giới thiệu ở **Gen I (Kanto)**.
+**Geodude** (#0074 — *Rock Pokémon*, tiếng Nhật: *Isitsubute* (イシツブテ)) là một Pokémon hệ **Rock (Đá) / Ground (Đất)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0152"
   - "0152"
-  - "チコリータ"
+  - "Chicorita"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +16,7 @@ tags:
 ![Chikorita](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/152.png)
 
 ## 💡 Nội dung
-**Chikorita** (#0152 — *Leaf Pokémon*, tiếng Nhật: チコリータ) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen II (Johto)**.
+**Chikorita** (#0152 — *Leaf Pokémon*, tiếng Nhật: *Chicorita* (チコリータ)) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

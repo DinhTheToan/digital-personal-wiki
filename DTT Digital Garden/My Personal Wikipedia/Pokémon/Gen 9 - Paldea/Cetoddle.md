@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0974"
   - "0974"
-  - "アルクジラ"
+  - "Arukujira"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -15,7 +15,7 @@ tags:
 ![Cetoddle](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/974.png)
 
 ## 💡 Nội dung
-**Cetoddle** (#0974 — *Terra Whale Pokémon*, tiếng Nhật: アルクジラ) là một Pokémon hệ **Ice (Băng)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Cetoddle** (#0974 — *Terra Whale Pokémon*, tiếng Nhật: *Arukujira* (アルクジラ)) là một Pokémon hệ **Ice (Băng)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

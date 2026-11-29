@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0735"
   - "0735"
-  - "デカグース"
+  - "Dekagoose"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -15,7 +15,7 @@ tags:
 ![Gumshoos](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/735.png)
 
 ## 💡 Nội dung
-**Gumshoos** (#0735 — *Stakeout Pokémon*, tiếng Nhật: デカグース) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen VII (Alola)**.
+**Gumshoos** (#0735 — *Stakeout Pokémon*, tiếng Nhật: *Dekagoose* (デカグース)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

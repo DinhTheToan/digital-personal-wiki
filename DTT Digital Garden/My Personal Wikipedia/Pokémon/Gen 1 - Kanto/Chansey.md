@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0113"
   - "0113"
-  - "ラッキー"
+  - "Lucky"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Chansey](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/113.png)
 
 ## 💡 Nội dung
-**Chansey** (#0113 — *Egg Pokémon*, tiếng Nhật: ラッキー) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen I (Kanto)**.
+**Chansey** (#0113 — *Egg Pokémon*, tiếng Nhật: *Lucky* (ラッキー)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0037"
   - "0037"
-  - "ロコン"
+  - "Rokon"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Vulpix](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/37.png)
 
 ## 💡 Nội dung
-**Vulpix** (#0037 — *Fox Pokémon*, tiếng Nhật: ロコン) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen I (Kanto)**.
+**Vulpix** (#0037 — *Fox Pokémon*, tiếng Nhật: *Rokon* (ロコン)) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

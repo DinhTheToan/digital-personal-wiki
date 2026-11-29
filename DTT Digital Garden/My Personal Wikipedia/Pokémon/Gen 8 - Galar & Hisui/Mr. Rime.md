@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0866"
   - "0866"
-  - "バリコオル"
+  - "Barrikohru"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -16,7 +16,7 @@ tags:
 ![Mr. Rime](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/866.png)
 
 ## 💡 Nội dung
-**Mr. Rime** (#0866 — *Comedian Pokémon*, tiếng Nhật: バリコオル) là một Pokémon hệ **Ice (Băng) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Mr. Rime** (#0866 — *Comedian Pokémon*, tiếng Nhật: *Barrikohru* (バリコオル)) là một Pokémon hệ **Ice (Băng) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

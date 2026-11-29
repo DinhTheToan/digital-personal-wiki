@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0815"
   - "0815"
-  - "エースバーン"
+  - "Aceburn"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -15,7 +15,7 @@ tags:
 ![Cinderace](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/815.png)
 
 ## 💡 Nội dung
-**Cinderace** (#0815 — *Striker Pokémon*, tiếng Nhật: エースバーン) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Cinderace** (#0815 — *Striker Pokémon*, tiếng Nhật: *Aceburn* (エースバーン)) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

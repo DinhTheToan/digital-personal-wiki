@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0398"
   - "0398"
-  - "ムクホーク"
+  - "Mukuhawk"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +16,7 @@ tags:
 ![Staraptor](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/398.png)
 
 ## 💡 Nội dung
-**Staraptor** (#0398 — *Predator Pokémon*, tiếng Nhật: ムクホーク) là một Pokémon hệ **Normal (Thường) / Flying (Bay)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Staraptor** (#0398 — *Predator Pokémon*, tiếng Nhật: *Mukuhawk* (ムクホーク)) là một Pokémon hệ **Normal (Thường) / Flying (Bay)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

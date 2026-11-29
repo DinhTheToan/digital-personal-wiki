@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0475"
   - "0475"
-  - "エルレイド"
+  - "Erureido"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +16,7 @@ tags:
 ![Gallade](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/475.png)
 
 ## 💡 Nội dung
-**Gallade** (#0475 — *Blade Pokémon*, tiếng Nhật: エルレイド) là một Pokémon hệ **Psychic (Siêu Linh) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Gallade** (#0475 — *Blade Pokémon*, tiếng Nhật: *Erureido* (エルレイド)) là một Pokémon hệ **Psychic (Siêu Linh) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

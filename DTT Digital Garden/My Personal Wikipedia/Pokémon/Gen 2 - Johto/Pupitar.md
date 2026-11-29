@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0247"
   - "0247"
-  - "サナギラス"
+  - "Sanagiras"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +16,7 @@ tags:
 ![Pupitar](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/247.png)
 
 ## 💡 Nội dung
-**Pupitar** (#0247 — *Hard Shell Pokémon*, tiếng Nhật: サナギラス) là một Pokémon hệ **Rock (Đá) / Ground (Đất)**, được giới thiệu ở **Gen II (Johto)**.
+**Pupitar** (#0247 — *Hard Shell Pokémon*, tiếng Nhật: *Sanagiras* (サナギラス)) là một Pokémon hệ **Rock (Đá) / Ground (Đất)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

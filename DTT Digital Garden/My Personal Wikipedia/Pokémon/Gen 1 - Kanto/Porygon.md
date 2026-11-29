@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0137"
   - "0137"
-  - "ポリゴン"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +14,7 @@ tags:
 ![Porygon](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/137.png)
 
 ## 💡 Nội dung
-**Porygon** (#0137 — *Virtual Pokémon*, tiếng Nhật: ポリゴン) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen I (Kanto)**.
+**Porygon** (#0137 — *Virtual Pokémon*, tiếng Nhật: *Porygon* (ポリゴン)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0382"
   - "0382"
-  - "カイオーガ"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +15,7 @@ tags:
 ![Kyogre](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/382.png)
 
 ## 💡 Nội dung
-**Kyogre** (#0382 — *Sea Basin Pokémon*, tiếng Nhật: カイオーガ) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Kyogre** (#0382 — *Sea Basin Pokémon*, tiếng Nhật: *Kyogre* (カイオーガ)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

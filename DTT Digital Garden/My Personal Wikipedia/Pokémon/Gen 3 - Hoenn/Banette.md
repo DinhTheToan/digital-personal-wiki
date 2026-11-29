@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0354"
   - "0354"
-  - "ジュペッタ"
+  - "Juppeta"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +15,7 @@ tags:
 ![Banette](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/354.png)
 
 ## 💡 Nội dung
-**Banette** (#0354 — *Marionette Pokémon*, tiếng Nhật: ジュペッタ) là một Pokémon hệ **Ghost (Ma)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Banette** (#0354 — *Marionette Pokémon*, tiếng Nhật: *Juppeta* (ジュペッタ)) là một Pokémon hệ **Ghost (Ma)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

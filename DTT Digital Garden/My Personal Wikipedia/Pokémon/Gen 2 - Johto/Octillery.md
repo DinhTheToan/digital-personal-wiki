@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0224"
   - "0224"
-  - "オクタン"
+  - "Okutank"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -15,7 +15,7 @@ tags:
 ![Octillery](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/224.png)
 
 ## 💡 Nội dung
-**Octillery** (#0224 — *Jet Pokémon*, tiếng Nhật: オクタン) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen II (Johto)**.
+**Octillery** (#0224 — *Jet Pokémon*, tiếng Nhật: *Okutank* (オクタン)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0051"
   - "0051"
-  - "ダグトリオ"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +14,7 @@ tags:
 ![Dugtrio](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/51.png)
 
 ## 💡 Nội dung
-**Dugtrio** (#0051 — *Mole Pokémon*, tiếng Nhật: ダグトリオ) là một Pokémon hệ **Ground (Đất)**, được giới thiệu ở **Gen I (Kanto)**.
+**Dugtrio** (#0051 — *Mole Pokémon*, tiếng Nhật: *Dugtrio* (ダグトリオ)) là một Pokémon hệ **Ground (Đất)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

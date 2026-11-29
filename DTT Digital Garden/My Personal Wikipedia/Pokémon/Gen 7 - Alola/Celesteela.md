@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0797"
   - "0797"
-  - "テッカグヤ"
+  - "Tekkaguya"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +16,7 @@ tags:
 ![Celesteela](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/797.png)
 
 ## 💡 Nội dung
-**Celesteela** (#0797 — *Launch Pokémon*, tiếng Nhật: テッカグヤ) là một Pokémon hệ **Steel (Thép) / Flying (Bay)**, được giới thiệu ở **Gen VII (Alola)**.
+**Celesteela** (#0797 — *Launch Pokémon*, tiếng Nhật: *Tekkaguya* (テッカグヤ)) là một Pokémon hệ **Steel (Thép) / Flying (Bay)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

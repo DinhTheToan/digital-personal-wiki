@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0903"
   - "0903"
-  - "オオニューラ"
+  - "Ohnyula"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -16,7 +16,7 @@ tags:
 ![Sneasler](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/903.png)
 
 ## 💡 Nội dung
-**Sneasler** (#0903 — *Free Climb Pokémon*, tiếng Nhật: オオニューラ) là một Pokémon hệ **Fighting (Giác Đấu) / Poison (Độc)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Sneasler** (#0903 — *Free Climb Pokémon*, tiếng Nhật: *Ohnyula* (オオニューラ)) là một Pokémon hệ **Fighting (Giác Đấu) / Poison (Độc)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

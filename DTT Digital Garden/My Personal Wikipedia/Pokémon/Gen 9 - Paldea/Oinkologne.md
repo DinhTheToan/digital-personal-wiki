@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0916"
   - "0916"
-  - "パフュートン"
+  - "Perfuton"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -15,7 +15,7 @@ tags:
 ![Oinkologne](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/916.png)
 
 ## 💡 Nội dung
-**Oinkologne** (#0916 — *Hog Pokémon*, tiếng Nhật: パフュートン) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Oinkologne** (#0916 — *Hog Pokémon*, tiếng Nhật: *Perfuton* (パフュートン)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

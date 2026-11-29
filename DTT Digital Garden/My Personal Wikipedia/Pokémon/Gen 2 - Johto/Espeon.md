@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0196"
   - "0196"
-  - "エーフィ"
+  - "Eifie"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -15,7 +15,7 @@ tags:
 ![Espeon](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/196.png)
 
 ## 💡 Nội dung
-**Espeon** (#0196 — *Sun Pokémon*, tiếng Nhật: エーフィ) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen II (Johto)**.
+**Espeon** (#0196 — *Sun Pokémon*, tiếng Nhật: *Eifie* (エーフィ)) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0368"
   - "0368"
-  - "サクラビス"
+  - "Sakurabyss"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +15,7 @@ tags:
 ![Gorebyss](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/368.png)
 
 ## 💡 Nội dung
-**Gorebyss** (#0368 — *South Sea Pokémon*, tiếng Nhật: サクラビス) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Gorebyss** (#0368 — *South Sea Pokémon*, tiếng Nhật: *Sakurabyss* (サクラビス)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

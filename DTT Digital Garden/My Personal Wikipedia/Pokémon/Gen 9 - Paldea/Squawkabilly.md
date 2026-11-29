@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0931"
   - "0931"
-  - "イキリンコ"
+  - "Ikirinko"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Squawkabilly](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/931.png)
 
 ## 💡 Nội dung
-**Squawkabilly** (#0931 — *Parrot Pokémon*, tiếng Nhật: イキリンコ) là một Pokémon hệ **Normal (Thường) / Flying (Bay)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Squawkabilly** (#0931 — *Parrot Pokémon*, tiếng Nhật: *Ikirinko* (イキリンコ)) là một Pokémon hệ **Normal (Thường) / Flying (Bay)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

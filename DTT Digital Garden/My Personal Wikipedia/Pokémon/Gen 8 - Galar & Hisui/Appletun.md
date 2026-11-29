@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0842"
   - "0842"
-  - "タルップル"
+  - "Tarupple"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -16,7 +16,7 @@ tags:
 ![Appletun](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/842.png)
 
 ## 💡 Nội dung
-**Appletun** (#0842 — *Apple Nectar Pokémon*, tiếng Nhật: タルップル) là một Pokémon hệ **Grass (Cỏ) / Dragon (Rồng)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Appletun** (#0842 — *Apple Nectar Pokémon*, tiếng Nhật: *Tarupple* (タルップル)) là một Pokémon hệ **Grass (Cỏ) / Dragon (Rồng)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

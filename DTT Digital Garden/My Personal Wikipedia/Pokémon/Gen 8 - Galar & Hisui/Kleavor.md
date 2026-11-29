@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0900"
   - "0900"
-  - "バサギリ"
+  - "Basagiri"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -16,7 +16,7 @@ tags:
 ![Kleavor](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/900.png)
 
 ## 💡 Nội dung
-**Kleavor** (#0900 — *Axe Pokémon*, tiếng Nhật: バサギリ) là một Pokémon hệ **Bug (Côn Trùng) / Rock (Đá)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Kleavor** (#0900 — *Axe Pokémon*, tiếng Nhật: *Basagiri* (バサギリ)) là một Pokémon hệ **Bug (Côn Trùng) / Rock (Đá)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

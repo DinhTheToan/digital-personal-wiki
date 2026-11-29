@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0858"
   - "0858"
-  - "ブリムオン"
+  - "Brimuon"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -16,7 +16,7 @@ tags:
 ![Hatterene](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/858.png)
 
 ## 💡 Nội dung
-**Hatterene** (#0858 — *Silent Pokémon*, tiếng Nhật: ブリムオン) là một Pokémon hệ **Psychic (Siêu Linh) / Fairy (Tiên)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Hatterene** (#0858 — *Silent Pokémon*, tiếng Nhật: *Brimuon* (ブリムオン)) là một Pokémon hệ **Psychic (Siêu Linh) / Fairy (Tiên)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

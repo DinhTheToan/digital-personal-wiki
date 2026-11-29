@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0652"
   - "0652"
-  - "ブリガロン"
+  - "Brigarron"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -16,7 +16,7 @@ tags:
 ![Chesnaught](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/652.png)
 
 ## 💡 Nội dung
-**Chesnaught** (#0652 — *Spiny Armor Pokémon*, tiếng Nhật: ブリガロン) là một Pokémon hệ **Grass (Cỏ) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Chesnaught** (#0652 — *Spiny Armor Pokémon*, tiếng Nhật: *Brigarron* (ブリガロン)) là một Pokémon hệ **Grass (Cỏ) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

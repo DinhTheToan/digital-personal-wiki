@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0262"
   - "0262"
-  - "グラエナ"
+  - "Graena"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +15,7 @@ tags:
 ![Mightyena](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/262.png)
 
 ## 💡 Nội dung
-**Mightyena** (#0262 — *Bite Pokémon*, tiếng Nhật: グラエナ) là một Pokémon hệ **Dark (Bóng Tối)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Mightyena** (#0262 — *Bite Pokémon*, tiếng Nhật: *Graena* (グラエナ)) là một Pokémon hệ **Dark (Bóng Tối)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

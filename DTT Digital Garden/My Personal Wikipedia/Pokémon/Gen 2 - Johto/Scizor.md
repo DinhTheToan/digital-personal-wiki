@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0212"
   - "0212"
-  - "ハッサム"
+  - "Hassam"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +16,7 @@ tags:
 ![Scizor](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/212.png)
 
 ## 💡 Nội dung
-**Scizor** (#0212 — *Pincer Pokémon*, tiếng Nhật: ハッサム) là một Pokémon hệ **Bug (Côn Trùng) / Steel (Thép)**, được giới thiệu ở **Gen II (Johto)**.
+**Scizor** (#0212 — *Pincer Pokémon*, tiếng Nhật: *Hassam* (ハッサム)) là một Pokémon hệ **Bug (Côn Trùng) / Steel (Thép)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

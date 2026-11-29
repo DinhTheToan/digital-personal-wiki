@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0342"
   - "0342"
-  - "シザリガー"
+  - "Shizariger"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +16,7 @@ tags:
 ![Crawdaunt](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/342.png)
 
 ## 💡 Nội dung
-**Crawdaunt** (#0342 — *Rogue Pokémon*, tiếng Nhật: シザリガー) là một Pokémon hệ **Water (Nước) / Dark (Bóng Tối)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Crawdaunt** (#0342 — *Rogue Pokémon*, tiếng Nhật: *Shizariger* (シザリガー)) là một Pokémon hệ **Water (Nước) / Dark (Bóng Tối)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

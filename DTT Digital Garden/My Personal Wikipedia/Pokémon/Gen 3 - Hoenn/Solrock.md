@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0338"
   - "0338"
-  - "ソルロック"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +15,7 @@ tags:
 ![Solrock](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/338.png)
 
 ## 💡 Nội dung
-**Solrock** (#0338 — *Meteorite Pokémon*, tiếng Nhật: ソルロック) là một Pokémon hệ **Rock (Đá) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Solrock** (#0338 — *Meteorite Pokémon*, tiếng Nhật: *Solrock* (ソルロック)) là một Pokémon hệ **Rock (Đá) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

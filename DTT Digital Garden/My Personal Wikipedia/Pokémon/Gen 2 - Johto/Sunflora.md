@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0192"
   - "0192"
-  - "キマワリ"
+  - "Kimawari"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -15,7 +15,7 @@ tags:
 ![Sunflora](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/192.png)
 
 ## 💡 Nội dung
-**Sunflora** (#0192 — *Sun Pokémon*, tiếng Nhật: キマワリ) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen II (Johto)**.
+**Sunflora** (#0192 — *Sun Pokémon*, tiếng Nhật: *Kimawari* (キマワリ)) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

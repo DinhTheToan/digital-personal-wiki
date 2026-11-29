@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0263"
   - "0263"
-  - "ジグザグマ"
+  - "Jiguzaguma"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +15,7 @@ tags:
 ![Zigzagoon](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/263.png)
 
 ## 💡 Nội dung
-**Zigzagoon** (#0263 — *Tiny Raccoon Pokémon*, tiếng Nhật: ジグザグマ) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Zigzagoon** (#0263 — *Tiny Raccoon Pokémon*, tiếng Nhật: *Jiguzaguma* (ジグザグマ)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

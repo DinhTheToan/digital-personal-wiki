@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0580"
   - "0580"
-  - "コアルヒー"
+  - "Koaruhie"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Ducklett](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/580.png)
 
 ## 💡 Nội dung
-**Ducklett** (#0580 — *Water Bird Pokémon*, tiếng Nhật: コアルヒー) là một Pokémon hệ **Water (Nước) / Flying (Bay)**, được giới thiệu ở **Gen V (Unova)**.
+**Ducklett** (#0580 — *Water Bird Pokémon*, tiếng Nhật: *Koaruhie* (コアルヒー)) là một Pokémon hệ **Water (Nước) / Flying (Bay)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0737"
   - "0737"
-  - "デンヂムシ"
+  - "Dendimushi"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +16,7 @@ tags:
 ![Charjabug](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/737.png)
 
 ## 💡 Nội dung
-**Charjabug** (#0737 — *Battery Pokémon*, tiếng Nhật: デンヂムシ) là một Pokémon hệ **Bug (Côn Trùng) / Electric (Điện)**, được giới thiệu ở **Gen VII (Alola)**.
+**Charjabug** (#0737 — *Battery Pokémon*, tiếng Nhật: *Dendimushi* (デンヂムシ)) là một Pokémon hệ **Bug (Côn Trùng) / Electric (Điện)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

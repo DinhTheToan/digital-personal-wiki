@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0350"
   - "0350"
-  - "ミロカロス"
+  - "Milokaross"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +15,7 @@ tags:
 ![Milotic](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/350.png)
 
 ## 💡 Nội dung
-**Milotic** (#0350 — *Tender Pokémon*, tiếng Nhật: ミロカロス) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Milotic** (#0350 — *Tender Pokémon*, tiếng Nhật: *Milokaross* (ミロカロス)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0706"
   - "0706"
-  - "ヌメルゴン"
+  - "Numelgon"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -15,7 +15,7 @@ tags:
 ![Goodra](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/706.png)
 
 ## 💡 Nội dung
-**Goodra** (#0706 — *Dragon Pokémon*, tiếng Nhật: ヌメルゴン) là một Pokémon hệ **Dragon (Rồng)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Goodra** (#0706 — *Dragon Pokémon*, tiếng Nhật: *Numelgon* (ヌメルゴン)) là một Pokémon hệ **Dragon (Rồng)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

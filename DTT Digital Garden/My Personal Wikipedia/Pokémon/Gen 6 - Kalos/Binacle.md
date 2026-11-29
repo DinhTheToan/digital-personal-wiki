@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0688"
   - "0688"
-  - "カメテテ"
+  - "Kametete"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -16,7 +16,7 @@ tags:
 ![Binacle](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/688.png)
 
 ## 💡 Nội dung
-**Binacle** (#0688 — *Two-Handed Pokémon*, tiếng Nhật: カメテテ) là một Pokémon hệ **Rock (Đá) / Water (Nước)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Binacle** (#0688 — *Two-Handed Pokémon*, tiếng Nhật: *Kametete* (カメテテ)) là một Pokémon hệ **Rock (Đá) / Water (Nước)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0701"
   - "0701"
-  - "ルチャブル"
+  - "Luchabull"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -16,7 +16,7 @@ tags:
 ![Hawlucha](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/701.png)
 
 ## 💡 Nội dung
-**Hawlucha** (#0701 — *Wrestling Pokémon*, tiếng Nhật: ルチャブル) là một Pokémon hệ **Fighting (Giác Đấu) / Flying (Bay)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Hawlucha** (#0701 — *Wrestling Pokémon*, tiếng Nhật: *Luchabull* (ルチャブル)) là một Pokémon hệ **Fighting (Giác Đấu) / Flying (Bay)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

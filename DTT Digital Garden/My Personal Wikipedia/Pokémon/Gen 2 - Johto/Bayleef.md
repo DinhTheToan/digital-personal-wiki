@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0153"
   - "0153"
-  - "ベイリーフ"
+  - "Bayleaf"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -15,7 +15,7 @@ tags:
 ![Bayleef](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/153.png)
 
 ## 💡 Nội dung
-**Bayleef** (#0153 — *Leaf Pokémon*, tiếng Nhật: ベイリーフ) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen II (Johto)**.
+**Bayleef** (#0153 — *Leaf Pokémon*, tiếng Nhật: *Bayleaf* (ベイリーフ)) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

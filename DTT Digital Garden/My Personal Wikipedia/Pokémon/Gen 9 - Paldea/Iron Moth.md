@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0994"
   - "0994"
-  - "テツノドクガ"
+  - "Tetsunodokuga"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Iron Moth](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/994.png)
 
 ## 💡 Nội dung
-**Iron Moth** (#0994 — *Paradox Pokémon*, tiếng Nhật: テツノドクガ) là một Pokémon hệ **Fire (Lửa) / Poison (Độc)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Iron Moth** (#0994 — *Paradox Pokémon*, tiếng Nhật: *Tetsunodokuga* (テツノドクガ)) là một Pokémon hệ **Fire (Lửa) / Poison (Độc)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

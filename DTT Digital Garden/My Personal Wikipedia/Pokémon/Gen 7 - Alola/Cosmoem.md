@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0790"
   - "0790"
-  - "コスモウム"
+  - "Cosmovum"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +16,7 @@ tags:
 ![Cosmoem](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/790.png)
 
 ## 💡 Nội dung
-**Cosmoem** (#0790 — *Protostar Pokémon*, tiếng Nhật: コスモウム) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen VII (Alola)**.
+**Cosmoem** (#0790 — *Protostar Pokémon*, tiếng Nhật: *Cosmovum* (コスモウム)) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

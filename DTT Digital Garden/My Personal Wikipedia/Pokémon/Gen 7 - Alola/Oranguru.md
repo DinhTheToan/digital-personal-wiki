@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0765"
   - "0765"
-  - "ヤレユータン"
+  - "Yareyuutan"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +16,7 @@ tags:
 ![Oranguru](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/765.png)
 
 ## 💡 Nội dung
-**Oranguru** (#0765 — *Sage Pokémon*, tiếng Nhật: ヤレユータン) là một Pokémon hệ **Normal (Thường) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen VII (Alola)**.
+**Oranguru** (#0765 — *Sage Pokémon*, tiếng Nhật: *Yareyuutan* (ヤレユータン)) là một Pokémon hệ **Normal (Thường) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

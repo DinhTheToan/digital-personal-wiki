@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0482"
   - "0482"
-  - "アグノム"
+  - "Agnome"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +16,7 @@ tags:
 ![Azelf](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/482.png)
 
 ## 💡 Nội dung
-**Azelf** (#0482 — *Willpower Pokémon*, tiếng Nhật: アグノム) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Azelf** (#0482 — *Willpower Pokémon*, tiếng Nhật: *Agnome* (アグノム)) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

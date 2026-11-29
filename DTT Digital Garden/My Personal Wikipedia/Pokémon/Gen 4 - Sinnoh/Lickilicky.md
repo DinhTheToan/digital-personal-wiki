@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0463"
   - "0463"
-  - "ベロベルト"
+  - "Berobelt"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -15,7 +15,7 @@ tags:
 ![Lickilicky](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/463.png)
 
 ## 💡 Nội dung
-**Lickilicky** (#0463 — *Licking Pokémon*, tiếng Nhật: ベロベルト) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Lickilicky** (#0463 — *Licking Pokémon*, tiếng Nhật: *Berobelt* (ベロベルト)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

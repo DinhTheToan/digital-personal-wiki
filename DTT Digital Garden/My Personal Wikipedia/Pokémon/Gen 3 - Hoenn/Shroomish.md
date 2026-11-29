@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0285"
   - "0285"
-  - "キノココ"
+  - "Kinococo"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +15,7 @@ tags:
 ![Shroomish](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/285.png)
 
 ## 💡 Nội dung
-**Shroomish** (#0285 — *Mushroom Pokémon*, tiếng Nhật: キノココ) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Shroomish** (#0285 — *Mushroom Pokémon*, tiếng Nhật: *Kinococo* (キノココ)) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

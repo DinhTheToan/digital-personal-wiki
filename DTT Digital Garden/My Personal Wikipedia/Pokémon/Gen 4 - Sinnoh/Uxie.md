@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0480"
   - "0480"
-  - "ユクシー"
+  - "Yuxie"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +16,7 @@ tags:
 ![Uxie](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/480.png)
 
 ## 💡 Nội dung
-**Uxie** (#0480 — *Knowledge Pokémon*, tiếng Nhật: ユクシー) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Uxie** (#0480 — *Knowledge Pokémon*, tiếng Nhật: *Yuxie* (ユクシー)) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

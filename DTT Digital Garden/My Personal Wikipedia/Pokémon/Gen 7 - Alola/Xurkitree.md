@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0796"
   - "0796"
-  - "デンジュモク"
+  - "Denjyumoku"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -15,7 +15,7 @@ tags:
 ![Xurkitree](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/796.png)
 
 ## 💡 Nội dung
-**Xurkitree** (#0796 — *Glowing Pokémon*, tiếng Nhật: デンジュモク) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen VII (Alola)**.
+**Xurkitree** (#0796 — *Glowing Pokémon*, tiếng Nhật: *Denjyumoku* (デンジュモク)) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

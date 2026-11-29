@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0195"
   - "0195"
-  - "ヌオー"
+  - "Nuoh"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +16,7 @@ tags:
 ![Quagsire](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/195.png)
 
 ## 💡 Nội dung
-**Quagsire** (#0195 — *Water Fish Pokémon*, tiếng Nhật: ヌオー) là một Pokémon hệ **Water (Nước) / Ground (Đất)**, được giới thiệu ở **Gen II (Johto)**.
+**Quagsire** (#0195 — *Water Fish Pokémon*, tiếng Nhật: *Nuoh* (ヌオー)) là một Pokémon hệ **Water (Nước) / Ground (Đất)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0414"
   - "0414"
-  - "ガーメイル"
+  - "Gamale"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +16,7 @@ tags:
 ![Mothim](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/414.png)
 
 ## 💡 Nội dung
-**Mothim** (#0414 — *Moth Pokémon*, tiếng Nhật: ガーメイル) là một Pokémon hệ **Bug (Côn Trùng) / Flying (Bay)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Mothim** (#0414 — *Moth Pokémon*, tiếng Nhật: *Gamale* (ガーメイル)) là một Pokémon hệ **Bug (Côn Trùng) / Flying (Bay)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

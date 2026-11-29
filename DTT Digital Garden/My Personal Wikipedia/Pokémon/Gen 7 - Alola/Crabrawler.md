@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0739"
   - "0739"
-  - "マケンカニ"
+  - "Makenkani"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -15,7 +15,7 @@ tags:
 ![Crabrawler](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/739.png)
 
 ## 💡 Nội dung
-**Crabrawler** (#0739 — *Boxing Pokémon*, tiếng Nhật: マケンカニ) là một Pokémon hệ **Fighting (Giác Đấu)**, được giới thiệu ở **Gen VII (Alola)**.
+**Crabrawler** (#0739 — *Boxing Pokémon*, tiếng Nhật: *Makenkani* (マケンカニ)) là một Pokémon hệ **Fighting (Giác Đấu)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

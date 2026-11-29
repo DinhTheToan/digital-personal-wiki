@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0492"
   - "0492"
-  - "シェイミ"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +15,7 @@ tags:
 ![Shaymin](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/492.png)
 
 ## 💡 Nội dung
-**Shaymin** (#0492 — *Gratitude Pokémon*, tiếng Nhật: シェイミ) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Shaymin** (#0492 — *Gratitude Pokémon*, tiếng Nhật: *Shaymin* (シェイミ)) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

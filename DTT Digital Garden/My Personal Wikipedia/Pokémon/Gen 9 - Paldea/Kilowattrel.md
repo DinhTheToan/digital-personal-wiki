@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0941"
   - "0941"
-  - "タイカイデン"
+  - "Taikaiden"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Kilowattrel](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/941.png)
 
 ## 💡 Nội dung
-**Kilowattrel** (#0941 — *Frigatebird Pokémon*, tiếng Nhật: タイカイデン) là một Pokémon hệ **Electric (Điện) / Flying (Bay)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Kilowattrel** (#0941 — *Frigatebird Pokémon*, tiếng Nhật: *Taikaiden* (タイカイデン)) là một Pokémon hệ **Electric (Điện) / Flying (Bay)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0954"
   - "0954"
-  - "ベラカス"
+  - "Beracas"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Rabsca](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/954.png)
 
 ## 💡 Nội dung
-**Rabsca** (#0954 — *Rolling Pokémon*, tiếng Nhật: ベラカス) là một Pokémon hệ **Bug (Côn Trùng) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Rabsca** (#0954 — *Rolling Pokémon*, tiếng Nhật: *Beracas* (ベラカス)) là một Pokémon hệ **Bug (Côn Trùng) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

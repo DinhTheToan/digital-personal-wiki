@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0828"
   - "0828"
-  - "フォクスライ"
+  - "Foxly"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -15,7 +15,7 @@ tags:
 ![Thievul](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/828.png)
 
 ## 💡 Nội dung
-**Thievul** (#0828 — *Fox Pokémon*, tiếng Nhật: フォクスライ) là một Pokémon hệ **Dark (Bóng Tối)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Thievul** (#0828 — *Fox Pokémon*, tiếng Nhật: *Foxly* (フォクスライ)) là một Pokémon hệ **Dark (Bóng Tối)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0949"
   - "0949"
-  - "リククラゲ"
+  - "Rikukurage"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Toedscruel](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/949.png)
 
 ## 💡 Nội dung
-**Toedscruel** (#0949 — *Woodear Pokémon*, tiếng Nhật: リククラゲ) là một Pokémon hệ **Ground (Đất) / Grass (Cỏ)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Toedscruel** (#0949 — *Woodear Pokémon*, tiếng Nhật: *Rikukurage* (リククラゲ)) là một Pokémon hệ **Ground (Đất) / Grass (Cỏ)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

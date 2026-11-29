@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0933"
   - "0933"
-  - "ジオヅム"
+  - "Jiodumu"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -15,7 +15,7 @@ tags:
 ![Naclstack](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/933.png)
 
 ## 💡 Nội dung
-**Naclstack** (#0933 — *Rock Salt Pokémon*, tiếng Nhật: ジオヅム) là một Pokémon hệ **Rock (Đá)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Naclstack** (#0933 — *Rock Salt Pokémon*, tiếng Nhật: *Jiodumu* (ジオヅム)) là một Pokémon hệ **Rock (Đá)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

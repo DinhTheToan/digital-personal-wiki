@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0808"
   - "0808"
-  - "メルタン"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +15,7 @@ tags:
 ![Meltan](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/808.png)
 
 ## 💡 Nội dung
-**Meltan** (#0808 — *Hex Nut Pokémon*, tiếng Nhật: メルタン) là một Pokémon hệ **Steel (Thép)**, được giới thiệu ở **Gen VII (Alola)**.
+**Meltan** (#0808 — *Hex Nut Pokémon*, tiếng Nhật: *Meltan* (メルタン)) là một Pokémon hệ **Steel (Thép)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

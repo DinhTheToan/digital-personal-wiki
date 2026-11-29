@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0034"
   - "0034"
-  - "ニドキング"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +15,7 @@ tags:
 ![Nidoking](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/34.png)
 
 ## 💡 Nội dung
-**Nidoking** (#0034 — *Drill Pokémon*, tiếng Nhật: ニドキング) là một Pokémon hệ **Poison (Độc) / Ground (Đất)**, được giới thiệu ở **Gen I (Kanto)**.
+**Nidoking** (#0034 — *Drill Pokémon*, tiếng Nhật: *Nidoking* (ニドキング)) là một Pokémon hệ **Poison (Độc) / Ground (Đất)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

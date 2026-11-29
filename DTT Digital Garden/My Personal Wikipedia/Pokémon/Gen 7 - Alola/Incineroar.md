@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0727"
   - "0727"
-  - "ガオガエン"
+  - "Gaogaen"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +16,7 @@ tags:
 ![Incineroar](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/727.png)
 
 ## 💡 Nội dung
-**Incineroar** (#0727 — *Heel Pokémon*, tiếng Nhật: ガオガエン) là một Pokémon hệ **Fire (Lửa) / Dark (Bóng Tối)**, được giới thiệu ở **Gen VII (Alola)**.
+**Incineroar** (#0727 — *Heel Pokémon*, tiếng Nhật: *Gaogaen* (ガオガエン)) là một Pokémon hệ **Fire (Lửa) / Dark (Bóng Tối)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

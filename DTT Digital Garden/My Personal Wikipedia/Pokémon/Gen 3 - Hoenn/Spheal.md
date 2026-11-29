@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0363"
   - "0363"
-  - "タマザラシ"
+  - "Tamazarashi"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +16,7 @@ tags:
 ![Spheal](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/363.png)
 
 ## 💡 Nội dung
-**Spheal** (#0363 — *Clap Pokémon*, tiếng Nhật: タマザラシ) là một Pokémon hệ **Ice (Băng) / Water (Nước)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Spheal** (#0363 — *Clap Pokémon*, tiếng Nhật: *Tamazarashi* (タマザラシ)) là một Pokémon hệ **Ice (Băng) / Water (Nước)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

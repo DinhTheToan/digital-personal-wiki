@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0811"
   - "0811"
-  - "バチンキー"
+  - "Bachinkey"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -15,7 +15,7 @@ tags:
 ![Thwackey](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/811.png)
 
 ## 💡 Nội dung
-**Thwackey** (#0811 — *Beat Pokémon*, tiếng Nhật: バチンキー) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Thwackey** (#0811 — *Beat Pokémon*, tiếng Nhật: *Bachinkey* (バチンキー)) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

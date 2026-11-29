@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0907"
   - "0907"
-  - "ニャローテ"
+  - "Nyarote"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -15,7 +15,7 @@ tags:
 ![Floragato](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/907.png)
 
 ## 💡 Nội dung
-**Floragato** (#0907 — *Grass Cat Pokémon*, tiếng Nhật: ニャローテ) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Floragato** (#0907 — *Grass Cat Pokémon*, tiếng Nhật: *Nyarote* (ニャローテ)) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

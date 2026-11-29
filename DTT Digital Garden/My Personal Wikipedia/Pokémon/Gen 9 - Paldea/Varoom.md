@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0965"
   - "0965"
-  - "ブロロン"
+  - "Buroron"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Varoom](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/965.png)
 
 ## 💡 Nội dung
-**Varoom** (#0965 — *Single-Cyl Pokémon*, tiếng Nhật: ブロロン) là một Pokémon hệ **Steel (Thép) / Poison (Độc)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Varoom** (#0965 — *Single-Cyl Pokémon*, tiếng Nhật: *Buroron* (ブロロン)) là một Pokémon hệ **Steel (Thép) / Poison (Độc)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

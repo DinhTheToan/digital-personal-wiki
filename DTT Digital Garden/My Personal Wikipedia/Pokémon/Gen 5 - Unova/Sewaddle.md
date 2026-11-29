@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0540"
   - "0540"
-  - "クルミル"
+  - "Kurumiru"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Sewaddle](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/540.png)
 
 ## 💡 Nội dung
-**Sewaddle** (#0540 — *Sewing Pokémon*, tiếng Nhật: クルミル) là một Pokémon hệ **Bug (Côn Trùng) / Grass (Cỏ)**, được giới thiệu ở **Gen V (Unova)**.
+**Sewaddle** (#0540 — *Sewing Pokémon*, tiếng Nhật: *Kurumiru* (クルミル)) là một Pokémon hệ **Bug (Côn Trùng) / Grass (Cỏ)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

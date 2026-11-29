@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0628"
   - "0628"
-  - "ウォーグル"
+  - "Warrgle"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Braviary](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/628.png)
 
 ## 💡 Nội dung
-**Braviary** (#0628 — *Valiant Pokémon*, tiếng Nhật: ウォーグル) là một Pokémon hệ **Normal (Thường) / Flying (Bay)**, được giới thiệu ở **Gen V (Unova)**.
+**Braviary** (#0628 — *Valiant Pokémon*, tiếng Nhật: *Warrgle* (ウォーグル)) là một Pokémon hệ **Normal (Thường) / Flying (Bay)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

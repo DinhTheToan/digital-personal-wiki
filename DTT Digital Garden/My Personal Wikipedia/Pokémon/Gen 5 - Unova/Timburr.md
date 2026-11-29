@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0532"
   - "0532"
-  - "ドッコラー"
+  - "Dokkorer"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Timburr](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/532.png)
 
 ## 💡 Nội dung
-**Timburr** (#0532 — *Muscular Pokémon*, tiếng Nhật: ドッコラー) là một Pokémon hệ **Fighting (Giác Đấu)**, được giới thiệu ở **Gen V (Unova)**.
+**Timburr** (#0532 — *Muscular Pokémon*, tiếng Nhật: *Dokkorer* (ドッコラー)) là một Pokémon hệ **Fighting (Giác Đấu)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

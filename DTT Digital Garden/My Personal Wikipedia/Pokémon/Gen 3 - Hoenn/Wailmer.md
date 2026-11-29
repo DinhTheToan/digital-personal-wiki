@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0320"
   - "0320"
-  - "ホエルコ"
+  - "Hoeruko"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +15,7 @@ tags:
 ![Wailmer](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/320.png)
 
 ## 💡 Nội dung
-**Wailmer** (#0320 — *Ball Whale Pokémon*, tiếng Nhật: ホエルコ) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Wailmer** (#0320 — *Ball Whale Pokémon*, tiếng Nhật: *Hoeruko* (ホエルコ)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

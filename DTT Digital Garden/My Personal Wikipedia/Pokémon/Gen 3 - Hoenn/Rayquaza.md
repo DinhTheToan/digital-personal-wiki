@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0384"
   - "0384"
-  - "レックウザ"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -17,7 +16,7 @@ tags:
 ![Rayquaza](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/384.png)
 
 ## 💡 Nội dung
-**Rayquaza** (#0384 — *Sky High Pokémon*, tiếng Nhật: レックウザ) là một Pokémon hệ **Dragon (Rồng) / Flying (Bay)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Rayquaza** (#0384 — *Sky High Pokémon*, tiếng Nhật: *Rayquaza* (レックウザ)) là một Pokémon hệ **Dragon (Rồng) / Flying (Bay)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

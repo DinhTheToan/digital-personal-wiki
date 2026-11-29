@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0687"
   - "0687"
-  - "カラマネロ"
+  - "Calamanero"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -16,7 +16,7 @@ tags:
 ![Malamar](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/687.png)
 
 ## 💡 Nội dung
-**Malamar** (#0687 — *Overturning Pokémon*, tiếng Nhật: カラマネロ) là một Pokémon hệ **Dark (Bóng Tối) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Malamar** (#0687 — *Overturning Pokémon*, tiếng Nhật: *Calamanero* (カラマネロ)) là một Pokémon hệ **Dark (Bóng Tối) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

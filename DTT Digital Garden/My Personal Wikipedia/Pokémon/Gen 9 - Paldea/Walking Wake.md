@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#1009"
   - "1009"
-  - "ウネルミナモ"
+  - "Uneruminamo"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Walking Wake](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1009.png)
 
 ## 💡 Nội dung
-**Walking Wake** (#1009 — *Paradox Pokémon*, tiếng Nhật: ウネルミナモ) là một Pokémon hệ **Water (Nước) / Dragon (Rồng)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Walking Wake** (#1009 — *Paradox Pokémon*, tiếng Nhật: *Uneruminamo* (ウネルミナモ)) là một Pokémon hệ **Water (Nước) / Dragon (Rồng)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

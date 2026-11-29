@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0699"
   - "0699"
-  - "アマルルガ"
+  - "Amaruruga"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -16,7 +16,7 @@ tags:
 ![Aurorus](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/699.png)
 
 ## 💡 Nội dung
-**Aurorus** (#0699 — *Tundra Pokémon*, tiếng Nhật: アマルルガ) là một Pokémon hệ **Rock (Đá) / Ice (Băng)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Aurorus** (#0699 — *Tundra Pokémon*, tiếng Nhật: *Amaruruga* (アマルルガ)) là một Pokémon hệ **Rock (Đá) / Ice (Băng)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

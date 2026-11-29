@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#1010"
   - "1010"
-  - "テツノイサハ"
+  - "Tetsunoisaha"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Iron Leaves](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1010.png)
 
 ## 💡 Nội dung
-**Iron Leaves** (#1010 — *Paradox Pokémon*, tiếng Nhật: テツノイサハ) là một Pokémon hệ **Grass (Cỏ) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Iron Leaves** (#1010 — *Paradox Pokémon*, tiếng Nhật: *Tetsunoisaha* (テツノイサハ)) là một Pokémon hệ **Grass (Cỏ) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

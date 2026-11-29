@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0586"
   - "0586"
-  - "メブキジカ"
+  - "Mebukijika"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Sawsbuck](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/586.png)
 
 ## 💡 Nội dung
-**Sawsbuck** (#0586 — *Season Pokémon*, tiếng Nhật: メブキジカ) là một Pokémon hệ **Normal (Thường) / Grass (Cỏ)**, được giới thiệu ở **Gen V (Unova)**.
+**Sawsbuck** (#0586 — *Season Pokémon*, tiếng Nhật: *Mebukijika* (メブキジカ)) là một Pokémon hệ **Normal (Thường) / Grass (Cỏ)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -4,6 +4,7 @@ trạng_thái: seed
 chủ_đề: Pokémon
 aliases:
   - "Browt (Gen 10)"
+  - "Haburou"
 tags:
   - pokemon
   - pokemon/gen-10
@@ -12,7 +13,7 @@ tags:
 ---
 
 ## 💡 Nội dung
-**Browt** (*Bean Chick Pokémon*) là Pokémon khởi đầu hệ **Grass (Cỏ)** thuộc **Thế hệ X**, lần đầu được công bố vào Pokémon Day (27/02/2026) cho bộ đôi game *Pokémon Winds* và *Pokémon Waves* (Nintendo Switch 2, dự kiến phát hành năm 2027).
+**Browt** (*Bean Chick Pokémon*, tiếng Nhật: *Haburou* (ハブロウ)) là Pokémon khởi đầu hệ **Grass (Cỏ)** thuộc **Thế hệ X**, lần đầu được công bố vào Pokémon Day (27/02/2026) cho bộ đôi game *Pokémon Winds* và *Pokémon Waves* (Nintendo Switch 2, dự kiến phát hành năm 2027).
 
 ### 📋 Thông tin hiện có
 | Thuộc tính | Chi tiết |

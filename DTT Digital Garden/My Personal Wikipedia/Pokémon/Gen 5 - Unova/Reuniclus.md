@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0579"
   - "0579"
-  - "ランクルス"
+  - "Lanculus"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Reuniclus](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/579.png)
 
 ## 💡 Nội dung
-**Reuniclus** (#0579 — *Multiplying Pokémon*, tiếng Nhật: ランクルス) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen V (Unova)**.
+**Reuniclus** (#0579 — *Multiplying Pokémon*, tiếng Nhật: *Lanculus* (ランクルス)) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

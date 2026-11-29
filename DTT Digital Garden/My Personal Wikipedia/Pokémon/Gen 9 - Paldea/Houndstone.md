@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0972"
   - "0972"
-  - "ハカドッグ"
+  - "Hakadog"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -15,7 +15,7 @@ tags:
 ![Houndstone](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/972.png)
 
 ## 💡 Nội dung
-**Houndstone** (#0972 — *Ghost Dog Pokémon*, tiếng Nhật: ハカドッグ) là một Pokémon hệ **Ghost (Ma)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Houndstone** (#0972 — *Ghost Dog Pokémon*, tiếng Nhật: *Hakadog* (ハカドッグ)) là một Pokémon hệ **Ghost (Ma)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

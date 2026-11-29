@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0499"
   - "0499"
-  - "チャオブー"
+  - "Chaoboo"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Pignite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/499.png)
 
 ## 💡 Nội dung
-**Pignite** (#0499 — *Fire Pig Pokémon*, tiếng Nhật: チャオブー) là một Pokémon hệ **Fire (Lửa) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen V (Unova)**.
+**Pignite** (#0499 — *Fire Pig Pokémon*, tiếng Nhật: *Chaoboo* (チャオブー)) là một Pokémon hệ **Fire (Lửa) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

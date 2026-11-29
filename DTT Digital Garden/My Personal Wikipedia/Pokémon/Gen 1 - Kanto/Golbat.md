@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0042"
   - "0042"
-  - "ゴルバット"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +15,7 @@ tags:
 ![Golbat](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/42.png)
 
 ## 💡 Nội dung
-**Golbat** (#0042 — *Bat Pokémon*, tiếng Nhật: ゴルバット) là một Pokémon hệ **Poison (Độc) / Flying (Bay)**, được giới thiệu ở **Gen I (Kanto)**.
+**Golbat** (#0042 — *Bat Pokémon*, tiếng Nhật: *Golbat* (ゴルバット)) là một Pokémon hệ **Poison (Độc) / Flying (Bay)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

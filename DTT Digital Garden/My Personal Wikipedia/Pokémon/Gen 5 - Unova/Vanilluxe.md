@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0584"
   - "0584"
-  - "バイバニラ"
+  - "Baivanilla"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Vanilluxe](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/584.png)
 
 ## 💡 Nội dung
-**Vanilluxe** (#0584 — *Snowstorm Pokémon*, tiếng Nhật: バイバニラ) là một Pokémon hệ **Ice (Băng)**, được giới thiệu ở **Gen V (Unova)**.
+**Vanilluxe** (#0584 — *Snowstorm Pokémon*, tiếng Nhật: *Baivanilla* (バイバニラ)) là một Pokémon hệ **Ice (Băng)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

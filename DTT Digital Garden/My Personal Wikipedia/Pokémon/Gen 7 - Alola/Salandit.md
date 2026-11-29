@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0757"
   - "0757"
-  - "ヤトウモリ"
+  - "Yatoumori"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +16,7 @@ tags:
 ![Salandit](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/757.png)
 
 ## 💡 Nội dung
-**Salandit** (#0757 — *Toxic Lizard Pokémon*, tiếng Nhật: ヤトウモリ) là một Pokémon hệ **Poison (Độc) / Fire (Lửa)**, được giới thiệu ở **Gen VII (Alola)**.
+**Salandit** (#0757 — *Toxic Lizard Pokémon*, tiếng Nhật: *Yatoumori* (ヤトウモリ)) là một Pokémon hệ **Poison (Độc) / Fire (Lửa)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

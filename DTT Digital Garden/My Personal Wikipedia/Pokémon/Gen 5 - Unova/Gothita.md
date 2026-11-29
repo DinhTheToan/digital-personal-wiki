@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0574"
   - "0574"
-  - "ゴチム"
+  - "Gothimu"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Gothita](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/574.png)
 
 ## 💡 Nội dung
-**Gothita** (#0574 — *Fixation Pokémon*, tiếng Nhật: ゴチム) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen V (Unova)**.
+**Gothita** (#0574 — *Fixation Pokémon*, tiếng Nhật: *Gothimu* (ゴチム)) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0807"
   - "0807"
-  - "ゼラオラ"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +15,7 @@ tags:
 ![Zeraora](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/807.png)
 
 ## 💡 Nội dung
-**Zeraora** (#0807 — *Thunderclap Pokémon*, tiếng Nhật: ゼラオラ) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen VII (Alola)**.
+**Zeraora** (#0807 — *Thunderclap Pokémon*, tiếng Nhật: *Zeraora* (ゼラオラ)) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

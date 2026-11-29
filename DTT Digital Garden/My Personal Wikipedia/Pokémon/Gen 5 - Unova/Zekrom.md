@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0644"
   - "0644"
-  - "ゼクロム"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -17,7 +16,7 @@ tags:
 ![Zekrom](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/644.png)
 
 ## 💡 Nội dung
-**Zekrom** (#0644 — *Deep Black Pokémon*, tiếng Nhật: ゼクロム) là một Pokémon hệ **Dragon (Rồng) / Electric (Điện)**, được giới thiệu ở **Gen V (Unova)**.
+**Zekrom** (#0644 — *Deep Black Pokémon*, tiếng Nhật: *Zekrom* (ゼクロム)) là một Pokémon hệ **Dragon (Rồng) / Electric (Điện)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

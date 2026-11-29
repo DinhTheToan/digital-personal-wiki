@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0312"
   - "0312"
-  - "マイナン"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +14,7 @@ tags:
 ![Minun](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/312.png)
 
 ## 💡 Nội dung
-**Minun** (#0312 — *Cheering Pokémon*, tiếng Nhật: マイナン) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Minun** (#0312 — *Cheering Pokémon*, tiếng Nhật: *Minun* (マイナン)) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

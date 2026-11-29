@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0241"
   - "0241"
-  - "ミルタンク"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -15,7 +14,7 @@ tags:
 ![Miltank](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/241.png)
 
 ## 💡 Nội dung
-**Miltank** (#0241 — *Milk Cow Pokémon*, tiếng Nhật: ミルタンク) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen II (Johto)**.
+**Miltank** (#0241 — *Milk Cow Pokémon*, tiếng Nhật: *Miltank* (ミルタンク)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

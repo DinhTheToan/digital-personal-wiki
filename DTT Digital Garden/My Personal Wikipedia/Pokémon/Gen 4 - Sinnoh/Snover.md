@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0459"
   - "0459"
-  - "ユキカブリ"
+  - "Yukikaburi"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +16,7 @@ tags:
 ![Snover](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/459.png)
 
 ## 💡 Nội dung
-**Snover** (#0459 — *Frost Tree Pokémon*, tiếng Nhật: ユキカブリ) là một Pokémon hệ **Grass (Cỏ) / Ice (Băng)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Snover** (#0459 — *Frost Tree Pokémon*, tiếng Nhật: *Yukikaburi* (ユキカブリ)) là một Pokémon hệ **Grass (Cỏ) / Ice (Băng)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

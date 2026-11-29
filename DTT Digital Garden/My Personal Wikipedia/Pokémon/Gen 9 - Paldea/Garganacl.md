@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0934"
   - "0934"
-  - "キョジオーン"
+  - "Kyojiohn"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -15,7 +15,7 @@ tags:
 ![Garganacl](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/934.png)
 
 ## 💡 Nội dung
-**Garganacl** (#0934 — *Rock Salt Pokémon*, tiếng Nhật: キョジオーン) là một Pokémon hệ **Rock (Đá)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Garganacl** (#0934 — *Rock Salt Pokémon*, tiếng Nhật: *Kyojiohn* (キョジオーン)) là một Pokémon hệ **Rock (Đá)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

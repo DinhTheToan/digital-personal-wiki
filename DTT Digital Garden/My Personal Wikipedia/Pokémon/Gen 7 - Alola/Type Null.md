@@ -7,7 +7,7 @@ aliases:
   - "Type: Null"
   - "#0772"
   - "0772"
-  - "タイプ：ヌル"
+  - "Type:Null"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -18,7 +18,7 @@ tags:
 ![Type: Null](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/772.png)
 
 ## 💡 Nội dung
-**Type: Null** (#0772 — *Synthetic Pokémon*, tiếng Nhật: タイプ：ヌル) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen VII (Alola)**.
+**Type: Null** (#0772 — *Synthetic Pokémon*, tiếng Nhật: *Type:Null* (タイプ：ヌル)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

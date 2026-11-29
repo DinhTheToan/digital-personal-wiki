@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0596"
   - "0596"
-  - "デンチュラ"
+  - "Dentula"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Galvantula](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/596.png)
 
 ## 💡 Nội dung
-**Galvantula** (#0596 — *EleSpider Pokémon*, tiếng Nhật: デンチュラ) là một Pokémon hệ **Bug (Côn Trùng) / Electric (Điện)**, được giới thiệu ở **Gen V (Unova)**.
+**Galvantula** (#0596 — *EleSpider Pokémon*, tiếng Nhật: *Dentula* (デンチュラ)) là một Pokémon hệ **Bug (Côn Trùng) / Electric (Điện)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

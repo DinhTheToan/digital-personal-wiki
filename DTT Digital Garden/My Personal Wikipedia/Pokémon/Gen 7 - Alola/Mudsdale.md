@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0750"
   - "0750"
-  - "バンバドロ"
+  - "Banbadoro"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -15,7 +15,7 @@ tags:
 ![Mudsdale](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/750.png)
 
 ## 💡 Nội dung
-**Mudsdale** (#0750 — *Draft Horse Pokémon*, tiếng Nhật: バンバドロ) là một Pokémon hệ **Ground (Đất)**, được giới thiệu ở **Gen VII (Alola)**.
+**Mudsdale** (#0750 — *Draft Horse Pokémon*, tiếng Nhật: *Banbadoro* (バンバドロ)) là một Pokémon hệ **Ground (Đất)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0717"
   - "0717"
-  - "イベルタル"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -17,7 +16,7 @@ tags:
 ![Yveltal](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/717.png)
 
 ## 💡 Nội dung
-**Yveltal** (#0717 — *Destruction Pokémon*, tiếng Nhật: イベルタル) là một Pokémon hệ **Dark (Bóng Tối) / Flying (Bay)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Yveltal** (#0717 — *Destruction Pokémon*, tiếng Nhật: *Yveltal* (イベルタル)) là một Pokémon hệ **Dark (Bóng Tối) / Flying (Bay)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

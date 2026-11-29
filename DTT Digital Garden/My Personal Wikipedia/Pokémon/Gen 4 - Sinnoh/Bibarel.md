@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0400"
   - "0400"
-  - "ビーダル"
+  - "Beadaru"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +16,7 @@ tags:
 ![Bibarel](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/400.png)
 
 ## 💡 Nội dung
-**Bibarel** (#0400 — *Beaver Pokémon*, tiếng Nhật: ビーダル) là một Pokémon hệ **Normal (Thường) / Water (Nước)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Bibarel** (#0400 — *Beaver Pokémon*, tiếng Nhật: *Beadaru* (ビーダル)) là một Pokémon hệ **Normal (Thường) / Water (Nước)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

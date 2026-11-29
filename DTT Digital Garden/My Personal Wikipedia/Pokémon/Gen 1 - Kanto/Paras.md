@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0046"
   - "0046"
-  - "パラス"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +15,7 @@ tags:
 ![Paras](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/46.png)
 
 ## 💡 Nội dung
-**Paras** (#0046 — *Mushroom Pokémon*, tiếng Nhật: パラス) là một Pokémon hệ **Bug (Côn Trùng) / Grass (Cỏ)**, được giới thiệu ở **Gen I (Kanto)**.
+**Paras** (#0046 — *Mushroom Pokémon*, tiếng Nhật: *Paras* (パラス)) là một Pokémon hệ **Bug (Côn Trùng) / Grass (Cỏ)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

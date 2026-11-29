@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0273"
   - "0273"
-  - "タネボー"
+  - "Taneboh"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +15,7 @@ tags:
 ![Seedot](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/273.png)
 
 ## 💡 Nội dung
-**Seedot** (#0273 — *Acorn Pokémon*, tiếng Nhật: タネボー) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Seedot** (#0273 — *Acorn Pokémon*, tiếng Nhật: *Taneboh* (タネボー)) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

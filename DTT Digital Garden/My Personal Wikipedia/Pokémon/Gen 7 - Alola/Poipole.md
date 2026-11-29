@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0803"
   - "0803"
-  - "ベベノム"
+  - "Bevenom"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -15,7 +15,7 @@ tags:
 ![Poipole](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/803.png)
 
 ## 💡 Nội dung
-**Poipole** (#0803 — *Poison Pin Pokémon*, tiếng Nhật: ベベノム) là một Pokémon hệ **Poison (Độc)**, được giới thiệu ở **Gen VII (Alola)**.
+**Poipole** (#0803 — *Poison Pin Pokémon*, tiếng Nhật: *Bevenom* (ベベノム)) là một Pokémon hệ **Poison (Độc)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

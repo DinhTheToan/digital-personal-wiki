@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0517"
   - "0517"
-  - "ムンナ"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +14,7 @@ tags:
 ![Munna](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/517.png)
 
 ## 💡 Nội dung
-**Munna** (#0517 — *Dream Eater Pokémon*, tiếng Nhật: ムンナ) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen V (Unova)**.
+**Munna** (#0517 — *Dream Eater Pokémon*, tiếng Nhật: *Munna* (ムンナ)) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

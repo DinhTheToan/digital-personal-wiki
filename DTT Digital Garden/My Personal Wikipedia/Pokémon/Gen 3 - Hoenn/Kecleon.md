@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0352"
   - "0352"
-  - "カクレオン"
+  - "Kakureon"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +15,7 @@ tags:
 ![Kecleon](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/352.png)
 
 ## 💡 Nội dung
-**Kecleon** (#0352 — *Color Swap Pokémon*, tiếng Nhật: カクレオン) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Kecleon** (#0352 — *Color Swap Pokémon*, tiếng Nhật: *Kakureon* (カクレオン)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

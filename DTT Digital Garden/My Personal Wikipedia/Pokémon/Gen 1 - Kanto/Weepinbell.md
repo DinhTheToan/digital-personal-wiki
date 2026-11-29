@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0070"
   - "0070"
-  - "ウツドン"
+  - "Utsudon"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Weepinbell](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/70.png)
 
 ## 💡 Nội dung
-**Weepinbell** (#0070 — *Flycatcher Pokémon*, tiếng Nhật: ウツドン) là một Pokémon hệ **Grass (Cỏ) / Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
+**Weepinbell** (#0070 — *Flycatcher Pokémon*, tiếng Nhật: *Utsudon* (ウツドン)) là một Pokémon hệ **Grass (Cỏ) / Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

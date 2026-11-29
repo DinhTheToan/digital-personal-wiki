@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0358"
   - "0358"
-  - "チリーン"
+  - "Chirean"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +15,7 @@ tags:
 ![Chimecho](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/358.png)
 
 ## 💡 Nội dung
-**Chimecho** (#0358 — *Wind Chime Pokémon*, tiếng Nhật: チリーン) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Chimecho** (#0358 — *Wind Chime Pokémon*, tiếng Nhật: *Chirean* (チリーン)) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

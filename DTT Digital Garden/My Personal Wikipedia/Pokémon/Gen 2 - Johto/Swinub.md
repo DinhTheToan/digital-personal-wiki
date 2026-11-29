@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0220"
   - "0220"
-  - "ウリムー"
+  - "Urimoo"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +16,7 @@ tags:
 ![Swinub](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/220.png)
 
 ## 💡 Nội dung
-**Swinub** (#0220 — *Pig Pokémon*, tiếng Nhật: ウリムー) là một Pokémon hệ **Ice (Băng) / Ground (Đất)**, được giới thiệu ở **Gen II (Johto)**.
+**Swinub** (#0220 — *Pig Pokémon*, tiếng Nhật: *Urimoo* (ウリムー)) là một Pokémon hệ **Ice (Băng) / Ground (Đất)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

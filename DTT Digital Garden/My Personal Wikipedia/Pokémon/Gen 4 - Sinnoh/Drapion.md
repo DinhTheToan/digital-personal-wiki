@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0452"
   - "0452"
-  - "ドラピオン"
+  - "Dorapion"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +16,7 @@ tags:
 ![Drapion](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/452.png)
 
 ## 💡 Nội dung
-**Drapion** (#0452 — *Ogre Scorpion Pokémon*, tiếng Nhật: ドラピオン) là một Pokémon hệ **Poison (Độc) / Dark (Bóng Tối)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Drapion** (#0452 — *Ogre Scorpion Pokémon*, tiếng Nhật: *Dorapion* (ドラピオン)) là một Pokémon hệ **Poison (Độc) / Dark (Bóng Tối)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

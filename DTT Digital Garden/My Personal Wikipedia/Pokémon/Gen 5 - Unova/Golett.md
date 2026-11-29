@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0622"
   - "0622"
-  - "ゴビット"
+  - "Gobit"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Golett](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/622.png)
 
 ## 💡 Nội dung
-**Golett** (#0622 — *Automaton Pokémon*, tiếng Nhật: ゴビット) là một Pokémon hệ **Ground (Đất) / Ghost (Ma)**, được giới thiệu ở **Gen V (Unova)**.
+**Golett** (#0622 — *Automaton Pokémon*, tiếng Nhật: *Gobit* (ゴビット)) là một Pokémon hệ **Ground (Đất) / Ghost (Ma)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

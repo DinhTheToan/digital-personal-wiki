@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0775"
   - "0775"
-  - "ネッコアラ"
+  - "Nekkoara"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -15,7 +15,7 @@ tags:
 ![Komala](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/775.png)
 
 ## 💡 Nội dung
-**Komala** (#0775 — *Drowsing Pokémon*, tiếng Nhật: ネッコアラ) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen VII (Alola)**.
+**Komala** (#0775 — *Drowsing Pokémon*, tiếng Nhật: *Nekkoara* (ネッコアラ)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0897"
   - "0897"
-  - "レイスポス"
+  - "Wraithpos"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -16,7 +16,7 @@ tags:
 ![Spectrier](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/897.png)
 
 ## 💡 Nội dung
-**Spectrier** (#0897 — *Swift Horse Pokémon*, tiếng Nhật: レイスポス) là một Pokémon hệ **Ghost (Ma)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Spectrier** (#0897 — *Swift Horse Pokémon*, tiếng Nhật: *Wraithpos* (レイスポス)) là một Pokémon hệ **Ghost (Ma)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0330"
   - "0330"
-  - "フライゴン"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +15,7 @@ tags:
 ![Flygon](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/330.png)
 
 ## 💡 Nội dung
-**Flygon** (#0330 — *Mystic Pokémon*, tiếng Nhật: フライゴン) là một Pokémon hệ **Ground (Đất) / Dragon (Rồng)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Flygon** (#0330 — *Mystic Pokémon*, tiếng Nhật: *Flygon* (フライゴン)) là một Pokémon hệ **Ground (Đất) / Dragon (Rồng)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

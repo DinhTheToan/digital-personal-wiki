@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0712"
   - "0712"
-  - "カチコール"
+  - "Kachikohru"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -15,7 +15,7 @@ tags:
 ![Bergmite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/712.png)
 
 ## 💡 Nội dung
-**Bergmite** (#0712 — *Ice Chunk Pokémon*, tiếng Nhật: カチコール) là một Pokémon hệ **Ice (Băng)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Bergmite** (#0712 — *Ice Chunk Pokémon*, tiếng Nhật: *Kachikohru* (カチコール)) là một Pokémon hệ **Ice (Băng)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

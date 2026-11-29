@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0506"
   - "0506"
-  - "ヨーテリー"
+  - "Yorterrie"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Lillipup](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/506.png)
 
 ## 💡 Nội dung
-**Lillipup** (#0506 — *Puppy Pokémon*, tiếng Nhật: ヨーテリー) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen V (Unova)**.
+**Lillipup** (#0506 — *Puppy Pokémon*, tiếng Nhật: *Yorterrie* (ヨーテリー)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

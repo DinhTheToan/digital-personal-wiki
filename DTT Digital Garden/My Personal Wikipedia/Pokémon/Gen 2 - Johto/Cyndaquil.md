@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0155"
   - "0155"
-  - "ヒノアラシ"
+  - "Hinoarashi"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +16,7 @@ tags:
 ![Cyndaquil](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/155.png)
 
 ## 💡 Nội dung
-**Cyndaquil** (#0155 — *Fire Mouse Pokémon*, tiếng Nhật: ヒノアラシ) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen II (Johto)**.
+**Cyndaquil** (#0155 — *Fire Mouse Pokémon*, tiếng Nhật: *Hinoarashi* (ヒノアラシ)) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

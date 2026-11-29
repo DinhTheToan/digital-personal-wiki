@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0399"
   - "0399"
-  - "ビッパ"
+  - "Bippa"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -15,7 +15,7 @@ tags:
 ![Bidoof](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/399.png)
 
 ## 💡 Nội dung
-**Bidoof** (#0399 — *Plump Mouse Pokémon*, tiếng Nhật: ビッパ) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Bidoof** (#0399 — *Plump Mouse Pokémon*, tiếng Nhật: *Bippa* (ビッパ)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

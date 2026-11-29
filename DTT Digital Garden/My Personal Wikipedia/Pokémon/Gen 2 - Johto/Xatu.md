@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0178"
   - "0178"
-  - "ネイティオ"
+  - "Natio"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +16,7 @@ tags:
 ![Xatu](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/178.png)
 
 ## 💡 Nội dung
-**Xatu** (#0178 — *Mystic Pokémon*, tiếng Nhật: ネイティオ) là một Pokémon hệ **Psychic (Siêu Linh) / Flying (Bay)**, được giới thiệu ở **Gen II (Johto)**.
+**Xatu** (#0178 — *Mystic Pokémon*, tiếng Nhật: *Natio* (ネイティオ)) là một Pokémon hệ **Psychic (Siêu Linh) / Flying (Bay)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

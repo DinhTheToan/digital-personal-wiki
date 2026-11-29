@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0193"
   - "0193"
-  - "ヤンヤンマ"
+  - "Yanyanma"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +16,7 @@ tags:
 ![Yanma](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/193.png)
 
 ## 💡 Nội dung
-**Yanma** (#0193 — *Clear Wing Pokémon*, tiếng Nhật: ヤンヤンマ) là một Pokémon hệ **Bug (Côn Trùng) / Flying (Bay)**, được giới thiệu ở **Gen II (Johto)**.
+**Yanma** (#0193 — *Clear Wing Pokémon*, tiếng Nhật: *Yanyanma* (ヤンヤンマ)) là một Pokémon hệ **Bug (Côn Trùng) / Flying (Bay)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

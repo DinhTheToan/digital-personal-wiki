@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0545"
   - "0545"
-  - "ペンドラー"
+  - "Pendror"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Scolipede](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/545.png)
 
 ## 💡 Nội dung
-**Scolipede** (#0545 — *Megapede Pokémon*, tiếng Nhật: ペンドラー) là một Pokémon hệ **Bug (Côn Trùng) / Poison (Độc)**, được giới thiệu ở **Gen V (Unova)**.
+**Scolipede** (#0545 — *Megapede Pokémon*, tiếng Nhật: *Pendror* (ペンドラー)) là một Pokémon hệ **Bug (Côn Trùng) / Poison (Độc)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

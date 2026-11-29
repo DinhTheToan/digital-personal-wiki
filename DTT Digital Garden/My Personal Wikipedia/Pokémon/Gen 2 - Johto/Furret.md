@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0162"
   - "0162"
-  - "オオタチ"
+  - "Ootachi"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -15,7 +15,7 @@ tags:
 ![Furret](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/162.png)
 
 ## 💡 Nội dung
-**Furret** (#0162 — *Long Body Pokémon*, tiếng Nhật: オオタチ) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen II (Johto)**.
+**Furret** (#0162 — *Long Body Pokémon*, tiếng Nhật: *Ootachi* (オオタチ)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

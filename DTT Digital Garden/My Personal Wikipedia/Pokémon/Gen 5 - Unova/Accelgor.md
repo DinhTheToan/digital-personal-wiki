@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0617"
   - "0617"
-  - "アギルダー"
+  - "Agilder"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Accelgor](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/617.png)
 
 ## 💡 Nội dung
-**Accelgor** (#0617 — *Shell Out Pokémon*, tiếng Nhật: アギルダー) là một Pokémon hệ **Bug (Côn Trùng)**, được giới thiệu ở **Gen V (Unova)**.
+**Accelgor** (#0617 — *Shell Out Pokémon*, tiếng Nhật: *Agilder* (アギルダー)) là một Pokémon hệ **Bug (Côn Trùng)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

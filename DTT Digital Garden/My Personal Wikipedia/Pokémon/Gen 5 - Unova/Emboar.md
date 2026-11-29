@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0500"
   - "0500"
-  - "エンブオー"
+  - "Enbuoh"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Emboar](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/500.png)
 
 ## 💡 Nội dung
-**Emboar** (#0500 — *Mega Fire Pig Pokémon*, tiếng Nhật: エンブオー) là một Pokémon hệ **Fire (Lửa) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen V (Unova)**.
+**Emboar** (#0500 — *Mega Fire Pig Pokémon*, tiếng Nhật: *Enbuoh* (エンブオー)) là một Pokémon hệ **Fire (Lửa) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0806"
   - "0806"
-  - "ズガドーン"
+  - "Zugadoon"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +16,7 @@ tags:
 ![Blacephalon](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/806.png)
 
 ## 💡 Nội dung
-**Blacephalon** (#0806 — *Fireworks Pokémon*, tiếng Nhật: ズガドーン) là một Pokémon hệ **Fire (Lửa) / Ghost (Ma)**, được giới thiệu ở **Gen VII (Alola)**.
+**Blacephalon** (#0806 — *Fireworks Pokémon*, tiếng Nhật: *Zugadoon* (ズガドーン)) là một Pokémon hệ **Fire (Lửa) / Ghost (Ma)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0056"
   - "0056"
-  - "マンキー"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +14,7 @@ tags:
 ![Mankey](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/56.png)
 
 ## 💡 Nội dung
-**Mankey** (#0056 — *Pig Monkey Pokémon*, tiếng Nhật: マンキー) là một Pokémon hệ **Fighting (Giác Đấu)**, được giới thiệu ở **Gen I (Kanto)**.
+**Mankey** (#0056 — *Pig Monkey Pokémon*, tiếng Nhật: *Mankey* (マンキー)) là một Pokémon hệ **Fighting (Giác Đấu)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

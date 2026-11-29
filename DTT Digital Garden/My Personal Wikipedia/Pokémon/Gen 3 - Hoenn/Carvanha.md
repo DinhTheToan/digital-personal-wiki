@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0318"
   - "0318"
-  - "キバニア"
+  - "Kibanha"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +16,7 @@ tags:
 ![Carvanha](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/318.png)
 
 ## 💡 Nội dung
-**Carvanha** (#0318 — *Savage Pokémon*, tiếng Nhật: キバニア) là một Pokémon hệ **Water (Nước) / Dark (Bóng Tối)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Carvanha** (#0318 — *Savage Pokémon*, tiếng Nhật: *Kibanha* (キバニア)) là một Pokémon hệ **Water (Nước) / Dark (Bóng Tối)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

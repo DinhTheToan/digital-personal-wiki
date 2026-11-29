@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0210"
   - "0210"
-  - "グランブル"
+  - "Granbulu"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -15,7 +15,7 @@ tags:
 ![Granbull](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/210.png)
 
 ## 💡 Nội dung
-**Granbull** (#0210 — *Fairy Pokémon*, tiếng Nhật: グランブル) là một Pokémon hệ **Fairy (Tiên)**, được giới thiệu ở **Gen II (Johto)**.
+**Granbull** (#0210 — *Fairy Pokémon*, tiếng Nhật: *Granbulu* (グランブル)) là một Pokémon hệ **Fairy (Tiên)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

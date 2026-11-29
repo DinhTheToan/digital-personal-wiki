@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0970"
   - "0970"
-  - "キラフロル"
+  - "Kiraflor"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Glimmora](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/970.png)
 
 ## 💡 Nội dung
-**Glimmora** (#0970 — *Ore Pokémon*, tiếng Nhật: キラフロル) là một Pokémon hệ **Rock (Đá) / Poison (Độc)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Glimmora** (#0970 — *Ore Pokémon*, tiếng Nhật: *Kiraflor* (キラフロル)) là một Pokémon hệ **Rock (Đá) / Poison (Độc)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

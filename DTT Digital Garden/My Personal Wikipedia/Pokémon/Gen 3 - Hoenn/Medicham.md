@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0308"
   - "0308"
-  - "チャーレム"
+  - "Charem"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +16,7 @@ tags:
 ![Medicham](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/308.png)
 
 ## 💡 Nội dung
-**Medicham** (#0308 — *Meditate Pokémon*, tiếng Nhật: チャーレム) là một Pokémon hệ **Fighting (Giác Đấu) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Medicham** (#0308 — *Meditate Pokémon*, tiếng Nhật: *Charem* (チャーレム)) là một Pokémon hệ **Fighting (Giác Đấu) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

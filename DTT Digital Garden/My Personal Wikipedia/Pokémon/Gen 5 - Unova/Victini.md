@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0494"
   - "0494"
-  - "ビクティニ"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -17,7 +16,7 @@ tags:
 ![Victini](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/494.png)
 
 ## 💡 Nội dung
-**Victini** (#0494 — *Victory Pokémon*, tiếng Nhật: ビクティニ) là một Pokémon hệ **Psychic (Siêu Linh) / Fire (Lửa)**, được giới thiệu ở **Gen V (Unova)**.
+**Victini** (#0494 — *Victory Pokémon*, tiếng Nhật: *Victini* (ビクティニ)) là một Pokémon hệ **Psychic (Siêu Linh) / Fire (Lửa)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

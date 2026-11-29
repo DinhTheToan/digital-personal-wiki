@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0707"
   - "0707"
-  - "クレッフィ"
+  - "Cleffy"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -16,7 +16,7 @@ tags:
 ![Klefki](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/707.png)
 
 ## 💡 Nội dung
-**Klefki** (#0707 — *Key Ring Pokémon*, tiếng Nhật: クレッフィ) là một Pokémon hệ **Steel (Thép) / Fairy (Tiên)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Klefki** (#0707 — *Key Ring Pokémon*, tiếng Nhật: *Cleffy* (クレッフィ)) là một Pokémon hệ **Steel (Thép) / Fairy (Tiên)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

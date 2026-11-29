@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0645"
   - "0645"
-  - "ランドロス"
+  - "Landlos"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -17,7 +17,7 @@ tags:
 ![Landorus](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/645.png)
 
 ## 💡 Nội dung
-**Landorus** (#0645 — *Abundance Pokémon*, tiếng Nhật: ランドロス) là một Pokémon hệ **Ground (Đất) / Flying (Bay)**, được giới thiệu ở **Gen V (Unova)**.
+**Landorus** (#0645 — *Abundance Pokémon*, tiếng Nhật: *Landlos* (ランドロス)) là một Pokémon hệ **Ground (Đất) / Flying (Bay)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

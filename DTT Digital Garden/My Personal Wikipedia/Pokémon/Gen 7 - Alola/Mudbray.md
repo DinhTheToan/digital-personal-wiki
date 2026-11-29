@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0749"
   - "0749"
-  - "ドロバンコ"
+  - "Dorobanko"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -15,7 +15,7 @@ tags:
 ![Mudbray](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/749.png)
 
 ## 💡 Nội dung
-**Mudbray** (#0749 — *Donkey Pokémon*, tiếng Nhật: ドロバンコ) là một Pokémon hệ **Ground (Đất)**, được giới thiệu ở **Gen VII (Alola)**.
+**Mudbray** (#0749 — *Donkey Pokémon*, tiếng Nhật: *Dorobanko* (ドロバンコ)) là một Pokémon hệ **Ground (Đất)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

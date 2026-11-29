@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0705"
   - "0705"
-  - "ヌメイル"
+  - "Numeil"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -15,7 +15,7 @@ tags:
 ![Sliggoo](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/705.png)
 
 ## 💡 Nội dung
-**Sliggoo** (#0705 — *Soft Tissue Pokémon*, tiếng Nhật: ヌメイル) là một Pokémon hệ **Dragon (Rồng)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Sliggoo** (#0705 — *Soft Tissue Pokémon*, tiếng Nhật: *Numeil* (ヌメイル)) là một Pokémon hệ **Dragon (Rồng)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

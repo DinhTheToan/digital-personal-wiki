@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0266"
   - "0266"
-  - "カラサリス"
+  - "Karasalis"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +15,7 @@ tags:
 ![Silcoon](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/266.png)
 
 ## 💡 Nội dung
-**Silcoon** (#0266 — *Cocoon Pokémon*, tiếng Nhật: カラサリス) là một Pokémon hệ **Bug (Côn Trùng)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Silcoon** (#0266 — *Cocoon Pokémon*, tiếng Nhật: *Karasalis* (カラサリス)) là một Pokémon hệ **Bug (Côn Trùng)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

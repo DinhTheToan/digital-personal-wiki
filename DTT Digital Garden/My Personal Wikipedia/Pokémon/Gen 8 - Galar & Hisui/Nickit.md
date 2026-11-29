@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0827"
   - "0827"
-  - "クスネ"
+  - "Kusune"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -15,7 +15,7 @@ tags:
 ![Nickit](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/827.png)
 
 ## 💡 Nội dung
-**Nickit** (#0827 — *Fox Pokémon*, tiếng Nhật: クスネ) là một Pokémon hệ **Dark (Bóng Tối)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Nickit** (#0827 — *Fox Pokémon*, tiếng Nhật: *Kusune* (クスネ)) là một Pokémon hệ **Dark (Bóng Tối)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0118"
   - "0118"
-  - "トサキント"
+  - "Tosakinto"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Goldeen](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/118.png)
 
 ## 💡 Nội dung
-**Goldeen** (#0118 — *Goldfish Pokémon*, tiếng Nhật: トサキント) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen I (Kanto)**.
+**Goldeen** (#0118 — *Goldfish Pokémon*, tiếng Nhật: *Tosakinto* (トサキント)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

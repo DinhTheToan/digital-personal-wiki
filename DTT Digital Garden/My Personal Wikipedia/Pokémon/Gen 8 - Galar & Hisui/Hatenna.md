@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0856"
   - "0856"
-  - "ミブリム"
+  - "Mibrim"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -15,7 +15,7 @@ tags:
 ![Hatenna](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/856.png)
 
 ## 💡 Nội dung
-**Hatenna** (#0856 — *Calm Pokémon*, tiếng Nhật: ミブリム) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Hatenna** (#0856 — *Calm Pokémon*, tiếng Nhật: *Mibrim* (ミブリム)) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

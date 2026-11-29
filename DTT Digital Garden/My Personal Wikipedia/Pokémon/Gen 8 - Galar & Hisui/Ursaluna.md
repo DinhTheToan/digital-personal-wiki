@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0901"
   - "0901"
-  - "ガチグマ"
+  - "Gachiguma"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -16,7 +16,7 @@ tags:
 ![Ursaluna](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/901.png)
 
 ## 💡 Nội dung
-**Ursaluna** (#0901 — *Peat Pokémon*, tiếng Nhật: ガチグマ) là một Pokémon hệ **Ground (Đất) / Normal (Thường)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Ursaluna** (#0901 — *Peat Pokémon*, tiếng Nhật: *Gachiguma* (ガチグマ)) là một Pokémon hệ **Ground (Đất) / Normal (Thường)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

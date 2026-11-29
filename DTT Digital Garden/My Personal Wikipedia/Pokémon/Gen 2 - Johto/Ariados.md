@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0168"
   - "0168"
-  - "アリアドス"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +15,7 @@ tags:
 ![Ariados](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/168.png)
 
 ## 💡 Nội dung
-**Ariados** (#0168 — *Long Leg Pokémon*, tiếng Nhật: アリアドス) là một Pokémon hệ **Bug (Côn Trùng) / Poison (Độc)**, được giới thiệu ở **Gen II (Johto)**.
+**Ariados** (#0168 — *Long Leg Pokémon*, tiếng Nhật: *Ariados* (アリアドス)) là một Pokémon hệ **Bug (Côn Trùng) / Poison (Độc)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

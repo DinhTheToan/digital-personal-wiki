@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0101"
   - "0101"
-  - "マルマイン"
+  - "Marumine"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Electrode](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/101.png)
 
 ## 💡 Nội dung
-**Electrode** (#0101 — *Ball Pokémon*, tiếng Nhật: マルマイン) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen I (Kanto)**.
+**Electrode** (#0101 — *Ball Pokémon*, tiếng Nhật: *Marumine* (マルマイン)) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

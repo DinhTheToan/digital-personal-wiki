@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0274"
   - "0274"
-  - "コノハナ"
+  - "Konohana"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +16,7 @@ tags:
 ![Nuzleaf](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/274.png)
 
 ## 💡 Nội dung
-**Nuzleaf** (#0274 — *Wily Pokémon*, tiếng Nhật: コノハナ) là một Pokémon hệ **Grass (Cỏ) / Dark (Bóng Tối)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Nuzleaf** (#0274 — *Wily Pokémon*, tiếng Nhật: *Konohana* (コノハナ)) là một Pokémon hệ **Grass (Cỏ) / Dark (Bóng Tối)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

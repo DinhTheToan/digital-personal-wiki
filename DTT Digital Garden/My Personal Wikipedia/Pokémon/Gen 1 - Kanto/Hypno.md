@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0097"
   - "0097"
-  - "スリーパー"
+  - "Sleeper"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Hypno](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/97.png)
 
 ## 💡 Nội dung
-**Hypno** (#0097 — *Hypnosis Pokémon*, tiếng Nhật: スリーパー) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen I (Kanto)**.
+**Hypno** (#0097 — *Hypnosis Pokémon*, tiếng Nhật: *Sleeper* (スリーパー)) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

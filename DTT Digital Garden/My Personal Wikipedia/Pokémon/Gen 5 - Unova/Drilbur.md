@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0529"
   - "0529"
-  - "モグリュー"
+  - "Mogurew"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Drilbur](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/529.png)
 
 ## 💡 Nội dung
-**Drilbur** (#0529 — *Mole Pokémon*, tiếng Nhật: モグリュー) là một Pokémon hệ **Ground (Đất)**, được giới thiệu ở **Gen V (Unova)**.
+**Drilbur** (#0529 — *Mole Pokémon*, tiếng Nhật: *Mogurew* (モグリュー)) là một Pokémon hệ **Ground (Đất)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

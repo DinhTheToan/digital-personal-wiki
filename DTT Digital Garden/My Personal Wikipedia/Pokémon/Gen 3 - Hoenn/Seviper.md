@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0336"
   - "0336"
-  - "ハブネーク"
+  - "Habunake"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +15,7 @@ tags:
 ![Seviper](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/336.png)
 
 ## 💡 Nội dung
-**Seviper** (#0336 — *Fang Snake Pokémon*, tiếng Nhật: ハブネーク) là một Pokémon hệ **Poison (Độc)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Seviper** (#0336 — *Fang Snake Pokémon*, tiếng Nhật: *Habunake* (ハブネーク)) là một Pokémon hệ **Poison (Độc)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

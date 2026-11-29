@@ -4,6 +4,7 @@ trạng_thái: seed
 chủ_đề: Pokémon
 aliases:
   - "Gecqua (Gen 10)"
+  - "Miori"
 tags:
   - pokemon
   - pokemon/gen-10
@@ -12,7 +13,7 @@ tags:
 ---
 
 ## 💡 Nội dung
-**Gecqua** (*Water Gecko Pokémon*) là Pokémon khởi đầu hệ **Water (Nước)** thuộc **Thế hệ X**, lần đầu được công bố vào Pokémon Day (27/02/2026) cho bộ đôi game *Pokémon Winds* và *Pokémon Waves* (Nintendo Switch 2, dự kiến phát hành năm 2027).
+**Gecqua** (*Water Gecko Pokémon*, tiếng Nhật: *Miori* (ミオリー)) là Pokémon khởi đầu hệ **Water (Nước)** thuộc **Thế hệ X**, lần đầu được công bố vào Pokémon Day (27/02/2026) cho bộ đôi game *Pokémon Winds* và *Pokémon Waves* (Nintendo Switch 2, dự kiến phát hành năm 2027).
 
 ### 📋 Thông tin hiện có
 | Thuộc tính | Chi tiết |

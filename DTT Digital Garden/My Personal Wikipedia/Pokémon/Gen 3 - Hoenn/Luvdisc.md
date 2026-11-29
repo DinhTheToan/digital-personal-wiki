@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0370"
   - "0370"
-  - "ラブカス"
+  - "Lovecus"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +15,7 @@ tags:
 ![Luvdisc](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/370.png)
 
 ## 💡 Nội dung
-**Luvdisc** (#0370 — *Rendezvous Pokémon*, tiếng Nhật: ラブカス) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Luvdisc** (#0370 — *Rendezvous Pokémon*, tiếng Nhật: *Lovecus* (ラブカス)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

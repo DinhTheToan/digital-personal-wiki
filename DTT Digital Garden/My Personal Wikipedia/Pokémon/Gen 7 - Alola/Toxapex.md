@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0748"
   - "0748"
-  - "ドヒドイデ"
+  - "Dohidoide"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +16,7 @@ tags:
 ![Toxapex](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/748.png)
 
 ## 💡 Nội dung
-**Toxapex** (#0748 — *Brutal Star Pokémon*, tiếng Nhật: ドヒドイデ) là một Pokémon hệ **Poison (Độc) / Water (Nước)**, được giới thiệu ở **Gen VII (Alola)**.
+**Toxapex** (#0748 — *Brutal Star Pokémon*, tiếng Nhật: *Dohidoide* (ドヒドイデ)) là một Pokémon hệ **Poison (Độc) / Water (Nước)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

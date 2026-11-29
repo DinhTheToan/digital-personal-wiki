@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0546"
   - "0546"
-  - "モンメン"
+  - "Monmen"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Cottonee](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/546.png)
 
 ## 💡 Nội dung
-**Cottonee** (#0546 — *Cotton Puff Pokémon*, tiếng Nhật: モンメン) là một Pokémon hệ **Grass (Cỏ) / Fairy (Tiên)**, được giới thiệu ở **Gen V (Unova)**.
+**Cottonee** (#0546 — *Cotton Puff Pokémon*, tiếng Nhật: *Monmen* (モンメン)) là một Pokémon hệ **Grass (Cỏ) / Fairy (Tiên)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

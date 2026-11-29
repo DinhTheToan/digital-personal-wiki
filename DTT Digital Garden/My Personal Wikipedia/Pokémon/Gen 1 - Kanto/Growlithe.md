@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0058"
   - "0058"
-  - "ガーディ"
+  - "Gardie"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Growlithe](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/58.png)
 
 ## 💡 Nội dung
-**Growlithe** (#0058 — *Puppy Pokémon*, tiếng Nhật: ガーディ) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen I (Kanto)**.
+**Growlithe** (#0058 — *Puppy Pokémon*, tiếng Nhật: *Gardie* (ガーディ)) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

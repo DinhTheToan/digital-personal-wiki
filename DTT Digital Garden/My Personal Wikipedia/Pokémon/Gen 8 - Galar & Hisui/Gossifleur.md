@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0829"
   - "0829"
-  - "ヒメンカ"
+  - "Himenka"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -15,7 +15,7 @@ tags:
 ![Gossifleur](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/829.png)
 
 ## 💡 Nội dung
-**Gossifleur** (#0829 — *Flowering Pokémon*, tiếng Nhật: ヒメンカ) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Gossifleur** (#0829 — *Flowering Pokémon*, tiếng Nhật: *Himenka* (ヒメンカ)) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

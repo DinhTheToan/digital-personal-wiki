@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0845"
   - "0845"
-  - "ウッウ"
+  - "Uu"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -16,7 +16,7 @@ tags:
 ![Cramorant](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/845.png)
 
 ## 💡 Nội dung
-**Cramorant** (#0845 — *Gulp Pokémon*, tiếng Nhật: ウッウ) là một Pokémon hệ **Flying (Bay) / Water (Nước)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Cramorant** (#0845 — *Gulp Pokémon*, tiếng Nhật: *Uu* (ウッウ)) là một Pokémon hệ **Flying (Bay) / Water (Nước)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

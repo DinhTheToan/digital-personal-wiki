@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0932"
   - "0932"
-  - "コジオ"
+  - "Kojio"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -15,7 +15,7 @@ tags:
 ![Nacli](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/932.png)
 
 ## 💡 Nội dung
-**Nacli** (#0932 — *Rock Salt Pokémon*, tiếng Nhật: コジオ) là một Pokémon hệ **Rock (Đá)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Nacli** (#0932 — *Rock Salt Pokémon*, tiếng Nhật: *Kojio* (コジオ)) là một Pokémon hệ **Rock (Đá)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0441"
   - "0441"
-  - "ペラップ"
+  - "Perap"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +16,7 @@ tags:
 ![Chatot](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/441.png)
 
 ## 💡 Nội dung
-**Chatot** (#0441 — *Music Note Pokémon*, tiếng Nhật: ペラップ) là một Pokémon hệ **Normal (Thường) / Flying (Bay)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Chatot** (#0441 — *Music Note Pokémon*, tiếng Nhật: *Perap* (ペラップ)) là một Pokémon hệ **Normal (Thường) / Flying (Bay)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

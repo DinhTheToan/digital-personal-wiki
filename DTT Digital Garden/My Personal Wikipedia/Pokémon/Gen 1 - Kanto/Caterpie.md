@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0010"
   - "0010"
-  - "キャタピー"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +14,7 @@ tags:
 ![Caterpie](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10.png)
 
 ## 💡 Nội dung
-**Caterpie** (#0010 — *Worm Pokémon*, tiếng Nhật: キャタピー) là một Pokémon hệ **Bug (Côn Trùng)**, được giới thiệu ở **Gen I (Kanto)**.
+**Caterpie** (#0010 — *Worm Pokémon*, tiếng Nhật: *Caterpie* (キャタピー)) là một Pokémon hệ **Bug (Côn Trùng)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

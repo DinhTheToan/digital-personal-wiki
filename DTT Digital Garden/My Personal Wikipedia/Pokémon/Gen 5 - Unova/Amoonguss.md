@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0591"
   - "0591"
-  - "モロバレル"
+  - "Morobareru"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Amoonguss](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/591.png)
 
 ## 💡 Nội dung
-**Amoonguss** (#0591 — *Mushroom Pokémon*, tiếng Nhật: モロバレル) là một Pokémon hệ **Grass (Cỏ) / Poison (Độc)**, được giới thiệu ở **Gen V (Unova)**.
+**Amoonguss** (#0591 — *Mushroom Pokémon*, tiếng Nhật: *Morobareru* (モロバレル)) là một Pokémon hệ **Grass (Cỏ) / Poison (Độc)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

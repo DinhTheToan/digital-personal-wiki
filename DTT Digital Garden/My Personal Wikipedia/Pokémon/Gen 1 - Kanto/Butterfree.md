@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0012"
   - "0012"
-  - "バタフリー"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +15,7 @@ tags:
 ![Butterfree](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/12.png)
 
 ## 💡 Nội dung
-**Butterfree** (#0012 — *Butterfly Pokémon*, tiếng Nhật: バタフリー) là một Pokémon hệ **Bug (Côn Trùng) / Flying (Bay)**, được giới thiệu ở **Gen I (Kanto)**.
+**Butterfree** (#0012 — *Butterfly Pokémon*, tiếng Nhật: *Butterfree* (バタフリー)) là một Pokémon hệ **Bug (Côn Trùng) / Flying (Bay)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

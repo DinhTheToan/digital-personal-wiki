@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0969"
   - "0969"
-  - "キラーメ"
+  - "Kirame"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Glimmet](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/969.png)
 
 ## 💡 Nội dung
-**Glimmet** (#0969 — *Ore Pokémon*, tiếng Nhật: キラーメ) là một Pokémon hệ **Rock (Đá) / Poison (Độc)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Glimmet** (#0969 — *Ore Pokémon*, tiếng Nhật: *Kirame* (キラーメ)) là một Pokémon hệ **Rock (Đá) / Poison (Độc)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

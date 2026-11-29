@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0437"
   - "0437"
-  - "ドータクン"
+  - "Dohtakun"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +16,7 @@ tags:
 ![Bronzong](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/437.png)
 
 ## 💡 Nội dung
-**Bronzong** (#0437 — *Bronze Bell Pokémon*, tiếng Nhật: ドータクン) là một Pokémon hệ **Steel (Thép) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Bronzong** (#0437 — *Bronze Bell Pokémon*, tiếng Nhật: *Dohtakun* (ドータクン)) là một Pokémon hệ **Steel (Thép) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

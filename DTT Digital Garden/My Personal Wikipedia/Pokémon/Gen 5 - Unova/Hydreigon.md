@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0635"
   - "0635"
-  - "サザンドラ"
+  - "Sazandora"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Hydreigon](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/635.png)
 
 ## 💡 Nội dung
-**Hydreigon** (#0635 — *Brutal Pokémon*, tiếng Nhật: サザンドラ) là một Pokémon hệ **Dark (Bóng Tối) / Dragon (Rồng)**, được giới thiệu ở **Gen V (Unova)**.
+**Hydreigon** (#0635 — *Brutal Pokémon*, tiếng Nhật: *Sazandora* (サザンドラ)) là một Pokémon hệ **Dark (Bóng Tối) / Dragon (Rồng)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

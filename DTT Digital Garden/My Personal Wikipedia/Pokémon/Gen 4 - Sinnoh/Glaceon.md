@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0471"
   - "0471"
-  - "グレイシア"
+  - "Glacia"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -15,7 +15,7 @@ tags:
 ![Glaceon](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/471.png)
 
 ## 💡 Nội dung
-**Glaceon** (#0471 — *Fresh Snow Pokémon*, tiếng Nhật: グレイシア) là một Pokémon hệ **Ice (Băng)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Glaceon** (#0471 — *Fresh Snow Pokémon*, tiếng Nhật: *Glacia* (グレイシア)) là một Pokémon hệ **Ice (Băng)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

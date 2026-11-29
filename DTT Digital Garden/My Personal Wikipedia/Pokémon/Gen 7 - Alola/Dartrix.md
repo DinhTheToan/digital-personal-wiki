@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0723"
   - "0723"
-  - "フクスロー"
+  - "Fukuthrow"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +16,7 @@ tags:
 ![Dartrix](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/723.png)
 
 ## 💡 Nội dung
-**Dartrix** (#0723 — *Blade Quill Pokémon*, tiếng Nhật: フクスロー) là một Pokémon hệ **Grass (Cỏ) / Flying (Bay)**, được giới thiệu ở **Gen VII (Alola)**.
+**Dartrix** (#0723 — *Blade Quill Pokémon*, tiếng Nhật: *Fukuthrow* (フクスロー)) là một Pokémon hệ **Grass (Cỏ) / Flying (Bay)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0850"
   - "0850"
-  - "ヤクデ"
+  - "Yakude"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -16,7 +16,7 @@ tags:
 ![Sizzlipede](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/850.png)
 
 ## 💡 Nội dung
-**Sizzlipede** (#0850 — *Radiator Pokémon*, tiếng Nhật: ヤクデ) là một Pokémon hệ **Fire (Lửa) / Bug (Côn Trùng)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Sizzlipede** (#0850 — *Radiator Pokémon*, tiếng Nhật: *Yakude* (ヤクデ)) là một Pokémon hệ **Fire (Lửa) / Bug (Côn Trùng)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

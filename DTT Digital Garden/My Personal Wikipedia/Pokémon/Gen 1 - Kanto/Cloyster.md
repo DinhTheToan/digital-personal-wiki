@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0091"
   - "0091"
-  - "パルシェン"
+  - "Parshen"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Cloyster](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/91.png)
 
 ## 💡 Nội dung
-**Cloyster** (#0091 — *Bivalve Pokémon*, tiếng Nhật: パルシェン) là một Pokémon hệ **Water (Nước) / Ice (Băng)**, được giới thiệu ở **Gen I (Kanto)**.
+**Cloyster** (#0091 — *Bivalve Pokémon*, tiếng Nhật: *Parshen* (パルシェン)) là một Pokémon hệ **Water (Nước) / Ice (Băng)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

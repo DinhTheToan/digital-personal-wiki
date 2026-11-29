@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0745"
   - "0745"
-  - "ルガルガン"
+  - "Lugarugan"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -15,7 +15,7 @@ tags:
 ![Lycanroc](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/745.png)
 
 ## 💡 Nội dung
-**Lycanroc** (#0745 — *Wolf Pokémon*, tiếng Nhật: ルガルガン) là một Pokémon hệ **Rock (Đá)**, được giới thiệu ở **Gen VII (Alola)**.
+**Lycanroc** (#0745 — *Wolf Pokémon*, tiếng Nhật: *Lugarugan* (ルガルガン)) là một Pokémon hệ **Rock (Đá)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

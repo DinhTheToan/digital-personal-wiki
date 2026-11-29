@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0618"
   - "0618"
-  - "マッギョ"
+  - "Maggyo"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Stunfisk](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/618.png)
 
 ## 💡 Nội dung
-**Stunfisk** (#0618 — *Trap Pokémon*, tiếng Nhật: マッギョ) là một Pokémon hệ **Ground (Đất) / Electric (Điện)**, được giới thiệu ở **Gen V (Unova)**.
+**Stunfisk** (#0618 — *Trap Pokémon*, tiếng Nhật: *Maggyo* (マッギョ)) là một Pokémon hệ **Ground (Đất) / Electric (Điện)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

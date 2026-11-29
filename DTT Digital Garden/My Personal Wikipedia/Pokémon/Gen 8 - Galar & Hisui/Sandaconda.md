@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0844"
   - "0844"
-  - "サダイジャ"
+  - "Sadaija"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -15,7 +15,7 @@ tags:
 ![Sandaconda](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/844.png)
 
 ## 💡 Nội dung
-**Sandaconda** (#0844 — *Sand Snake Pokémon*, tiếng Nhật: サダイジャ) là một Pokémon hệ **Ground (Đất)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Sandaconda** (#0844 — *Sand Snake Pokémon*, tiếng Nhật: *Sadaija* (サダイジャ)) là một Pokémon hệ **Ground (Đất)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

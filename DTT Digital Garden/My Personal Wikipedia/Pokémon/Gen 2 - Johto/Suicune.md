@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0245"
   - "0245"
-  - "スイクン"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +15,7 @@ tags:
 ![Suicune](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/245.png)
 
 ## 💡 Nội dung
-**Suicune** (#0245 — *Aurora Pokémon*, tiếng Nhật: スイクン) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen II (Johto)**.
+**Suicune** (#0245 — *Aurora Pokémon*, tiếng Nhật: *Suicune* (スイクン)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

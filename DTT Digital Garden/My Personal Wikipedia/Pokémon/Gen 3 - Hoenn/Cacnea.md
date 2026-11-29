@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0331"
   - "0331"
-  - "サボネア"
+  - "Sabonea"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +15,7 @@ tags:
 ![Cacnea](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/331.png)
 
 ## 💡 Nội dung
-**Cacnea** (#0331 — *Cactus Pokémon*, tiếng Nhật: サボネア) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Cacnea** (#0331 — *Cactus Pokémon*, tiếng Nhật: *Sabonea* (サボネア)) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

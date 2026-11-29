@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0081"
   - "0081"
-  - "コイル"
+  - "Coil"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Magnemite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/81.png)
 
 ## 💡 Nội dung
-**Magnemite** (#0081 — *Magnet Pokémon*, tiếng Nhật: コイル) là một Pokémon hệ **Electric (Điện) / Steel (Thép)**, được giới thiệu ở **Gen I (Kanto)**.
+**Magnemite** (#0081 — *Magnet Pokémon*, tiếng Nhật: *Coil* (コイル)) là một Pokémon hệ **Electric (Điện) / Steel (Thép)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

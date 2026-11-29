@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0099"
   - "0099"
-  - "キングラー"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +14,7 @@ tags:
 ![Kingler](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/99.png)
 
 ## 💡 Nội dung
-**Kingler** (#0099 — *Pincer Pokémon*, tiếng Nhật: キングラー) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen I (Kanto)**.
+**Kingler** (#0099 — *Pincer Pokémon*, tiếng Nhật: *Kingler* (キングラー)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

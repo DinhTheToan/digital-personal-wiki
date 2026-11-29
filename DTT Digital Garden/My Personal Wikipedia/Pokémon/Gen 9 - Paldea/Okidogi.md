@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#1014"
   - "1014"
-  - "イイネイヌ"
+  - "Iineinu"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -17,7 +17,7 @@ tags:
 ![Okidogi](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1014.png)
 
 ## 💡 Nội dung
-**Okidogi** (#1014 — *Retainer Pokémon*, tiếng Nhật: イイネイヌ) là một Pokémon hệ **Poison (Độc) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Okidogi** (#1014 — *Retainer Pokémon*, tiếng Nhật: *Iineinu* (イイネイヌ)) là một Pokémon hệ **Poison (Độc) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

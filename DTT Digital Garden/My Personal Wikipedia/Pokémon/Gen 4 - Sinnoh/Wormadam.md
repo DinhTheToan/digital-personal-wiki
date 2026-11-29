@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0413"
   - "0413"
-  - "ミノマダム"
+  - "Minomadam"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +16,7 @@ tags:
 ![Wormadam](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/413.png)
 
 ## 💡 Nội dung
-**Wormadam** (#0413 — *Bagworm Pokémon*, tiếng Nhật: ミノマダム) là một Pokémon hệ **Bug (Côn Trùng) / Grass (Cỏ)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Wormadam** (#0413 — *Bagworm Pokémon*, tiếng Nhật: *Minomadam* (ミノマダム)) là một Pokémon hệ **Bug (Côn Trùng) / Grass (Cỏ)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

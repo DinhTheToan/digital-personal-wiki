@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0061"
   - "0061"
-  - "ニョロゾ"
+  - "Nyorozo"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Poliwhirl](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/61.png)
 
 ## 💡 Nội dung
-**Poliwhirl** (#0061 — *Tadpole Pokémon*, tiếng Nhật: ニョロゾ) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen I (Kanto)**.
+**Poliwhirl** (#0061 — *Tadpole Pokémon*, tiếng Nhật: *Nyorozo* (ニョロゾ)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0741"
   - "0741"
-  - "オドリドリ"
+  - "Odoridori"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +16,7 @@ tags:
 ![Oricorio](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/741.png)
 
 ## 💡 Nội dung
-**Oricorio** (#0741 — *Dancing Pokémon*, tiếng Nhật: オドリドリ) là một Pokémon hệ **Fire (Lửa) / Flying (Bay)**, được giới thiệu ở **Gen VII (Alola)**.
+**Oricorio** (#0741 — *Dancing Pokémon*, tiếng Nhật: *Odoridori* (オドリドリ)) là một Pokémon hệ **Fire (Lửa) / Flying (Bay)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

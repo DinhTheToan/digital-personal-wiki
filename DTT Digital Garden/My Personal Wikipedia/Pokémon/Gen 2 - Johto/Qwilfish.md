@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0211"
   - "0211"
-  - "ハリーセン"
+  - "Harysen"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +16,7 @@ tags:
 ![Qwilfish](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/211.png)
 
 ## 💡 Nội dung
-**Qwilfish** (#0211 — *Balloon Pokémon*, tiếng Nhật: ハリーセン) là một Pokémon hệ **Water (Nước) / Poison (Độc)**, được giới thiệu ở **Gen II (Johto)**.
+**Qwilfish** (#0211 — *Balloon Pokémon*, tiếng Nhật: *Harysen* (ハリーセン)) là một Pokémon hệ **Water (Nước) / Poison (Độc)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

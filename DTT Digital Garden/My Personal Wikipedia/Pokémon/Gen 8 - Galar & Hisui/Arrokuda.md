@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0846"
   - "0846"
-  - "サシカマス"
+  - "Sasikamasu"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -15,7 +15,7 @@ tags:
 ![Arrokuda](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/846.png)
 
 ## 💡 Nội dung
-**Arrokuda** (#0846 — *Rush Pokémon*, tiếng Nhật: サシカマス) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Arrokuda** (#0846 — *Rush Pokémon*, tiếng Nhật: *Sasikamasu* (サシカマス)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

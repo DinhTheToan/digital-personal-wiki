@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0565"
   - "0565"
-  - "アバゴーラ"
+  - "Abagoura"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Carracosta](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/565.png)
 
 ## 💡 Nội dung
-**Carracosta** (#0565 — *Prototurtle Pokémon*, tiếng Nhật: アバゴーラ) là một Pokémon hệ **Water (Nước) / Rock (Đá)**, được giới thiệu ở **Gen V (Unova)**.
+**Carracosta** (#0565 — *Prototurtle Pokémon*, tiếng Nhật: *Abagoura* (アバゴーラ)) là một Pokémon hệ **Water (Nước) / Rock (Đá)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

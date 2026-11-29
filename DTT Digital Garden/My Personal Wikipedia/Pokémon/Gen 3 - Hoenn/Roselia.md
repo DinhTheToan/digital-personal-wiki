@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0315"
   - "0315"
-  - "ロゼリア"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +15,7 @@ tags:
 ![Roselia](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/315.png)
 
 ## 💡 Nội dung
-**Roselia** (#0315 — *Thorn Pokémon*, tiếng Nhật: ロゼリア) là một Pokémon hệ **Grass (Cỏ) / Poison (Độc)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Roselia** (#0315 — *Thorn Pokémon*, tiếng Nhật: *Roselia* (ロゼリア)) là một Pokémon hệ **Grass (Cỏ) / Poison (Độc)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

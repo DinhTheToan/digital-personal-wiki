@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0702"
   - "0702"
-  - "デデンネ"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -16,7 +15,7 @@ tags:
 ![Dedenne](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/702.png)
 
 ## 💡 Nội dung
-**Dedenne** (#0702 — *Antenna Pokémon*, tiếng Nhật: デデンネ) là một Pokémon hệ **Electric (Điện) / Fairy (Tiên)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Dedenne** (#0702 — *Antenna Pokémon*, tiếng Nhật: *Dedenne* (デデンネ)) là một Pokémon hệ **Electric (Điện) / Fairy (Tiên)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

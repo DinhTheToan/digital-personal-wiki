@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0102"
   - "0102"
-  - "タマタマ"
+  - "Tamatama"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Exeggcute](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/102.png)
 
 ## 💡 Nội dung
-**Exeggcute** (#0102 — *Egg Pokémon*, tiếng Nhật: タマタマ) là một Pokémon hệ **Grass (Cỏ) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen I (Kanto)**.
+**Exeggcute** (#0102 — *Egg Pokémon*, tiếng Nhật: *Tamatama* (タマタマ)) là một Pokémon hệ **Grass (Cỏ) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

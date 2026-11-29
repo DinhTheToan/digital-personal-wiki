@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0435"
   - "0435"
-  - "スカタンク"
+  - "Skutank"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +16,7 @@ tags:
 ![Skuntank](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/435.png)
 
 ## 💡 Nội dung
-**Skuntank** (#0435 — *Skunk Pokémon*, tiếng Nhật: スカタンク) là một Pokémon hệ **Poison (Độc) / Dark (Bóng Tối)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Skuntank** (#0435 — *Skunk Pokémon*, tiếng Nhật: *Skutank* (スカタンク)) là một Pokémon hệ **Poison (Độc) / Dark (Bóng Tối)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

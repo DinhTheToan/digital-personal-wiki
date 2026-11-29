@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0766"
   - "0766"
-  - "ナゲツケサル"
+  - "Nagetukesaru"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -15,7 +15,7 @@ tags:
 ![Passimian](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/766.png)
 
 ## 💡 Nội dung
-**Passimian** (#0766 — *Teamwork Pokémon*, tiếng Nhật: ナゲツケサル) là một Pokémon hệ **Fighting (Giác Đấu)**, được giới thiệu ở **Gen VII (Alola)**.
+**Passimian** (#0766 — *Teamwork Pokémon*, tiếng Nhật: *Nagetukesaru* (ナゲツケサル)) là một Pokémon hệ **Fighting (Giác Đấu)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

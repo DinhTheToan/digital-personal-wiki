@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0759"
   - "0759"
-  - "ヌイコグマ"
+  - "Nuikoguma"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +16,7 @@ tags:
 ![Stufful](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/759.png)
 
 ## 💡 Nội dung
-**Stufful** (#0759 — *Flailing Pokémon*, tiếng Nhật: ヌイコグマ) là một Pokémon hệ **Normal (Thường) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen VII (Alola)**.
+**Stufful** (#0759 — *Flailing Pokémon*, tiếng Nhật: *Nuikoguma* (ヌイコグマ)) là một Pokémon hệ **Normal (Thường) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

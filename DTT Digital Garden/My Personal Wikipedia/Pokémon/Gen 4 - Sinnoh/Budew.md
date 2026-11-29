@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0406"
   - "0406"
-  - "スボミー"
+  - "Subomie"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -17,7 +17,7 @@ tags:
 ![Budew](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/406.png)
 
 ## 💡 Nội dung
-**Budew** (#0406 — *Bud Pokémon*, tiếng Nhật: スボミー) là một Pokémon hệ **Grass (Cỏ) / Poison (Độc)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Budew** (#0406 — *Bud Pokémon*, tiếng Nhật: *Subomie* (スボミー)) là một Pokémon hệ **Grass (Cỏ) / Poison (Độc)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

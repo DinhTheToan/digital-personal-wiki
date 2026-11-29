@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0999"
   - "0999"
-  - "コレクレー"
+  - "Collecurei"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -15,7 +15,7 @@ tags:
 ![Gimmighoul](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/999.png)
 
 ## 💡 Nội dung
-**Gimmighoul** (#0999 — *Coin Chest Pokémon*, tiếng Nhật: コレクレー) là một Pokémon hệ **Ghost (Ma)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Gimmighoul** (#0999 — *Coin Chest Pokémon*, tiếng Nhật: *Collecurei* (コレクレー)) là một Pokémon hệ **Ghost (Ma)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

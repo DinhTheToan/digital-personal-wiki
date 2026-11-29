@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0297"
   - "0297"
-  - "ハリテヤマ"
+  - "Hariteyama"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +15,7 @@ tags:
 ![Hariyama](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/297.png)
 
 ## 💡 Nội dung
-**Hariyama** (#0297 — *Arm Thrust Pokémon*, tiếng Nhật: ハリテヤマ) là một Pokémon hệ **Fighting (Giác Đấu)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Hariyama** (#0297 — *Arm Thrust Pokémon*, tiếng Nhật: *Hariteyama* (ハリテヤマ)) là một Pokémon hệ **Fighting (Giác Đấu)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

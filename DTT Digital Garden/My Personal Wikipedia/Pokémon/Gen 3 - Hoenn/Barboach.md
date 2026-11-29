@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0339"
   - "0339"
-  - "ドジョッチ"
+  - "Dojoach"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +16,7 @@ tags:
 ![Barboach](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/339.png)
 
 ## 💡 Nội dung
-**Barboach** (#0339 — *Whiskers Pokémon*, tiếng Nhật: ドジョッチ) là một Pokémon hệ **Water (Nước) / Ground (Đất)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Barboach** (#0339 — *Whiskers Pokémon*, tiếng Nhật: *Dojoach* (ドジョッチ)) là một Pokémon hệ **Water (Nước) / Ground (Đất)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

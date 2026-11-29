@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0956"
   - "0956"
-  - "クエスパトラ"
+  - "Cuespatra"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -15,7 +15,7 @@ tags:
 ![Espathra](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/956.png)
 
 ## 💡 Nội dung
-**Espathra** (#0956 — *Ostrich Pokémon*, tiếng Nhật: クエスパトラ) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Espathra** (#0956 — *Ostrich Pokémon*, tiếng Nhật: *Cuespatra* (クエスパトラ)) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

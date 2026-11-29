@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0944"
   - "0944"
-  - "シルシュルー"
+  - "Shirushrew"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Shroodle](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/944.png)
 
 ## 💡 Nội dung
-**Shroodle** (#0944 — *Toxic Mouse Pokémon*, tiếng Nhật: シルシュルー) là một Pokémon hệ **Poison (Độc) / Normal (Thường)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Shroodle** (#0944 — *Toxic Mouse Pokémon*, tiếng Nhật: *Shirushrew* (シルシュルー)) là một Pokémon hệ **Poison (Độc) / Normal (Thường)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

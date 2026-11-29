@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0973"
   - "0973"
-  - "カラミンゴ"
+  - "Karamingo"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Flamigo](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/973.png)
 
 ## 💡 Nội dung
-**Flamigo** (#0973 — *Synchronize Pokémon*, tiếng Nhật: カラミンゴ) là một Pokémon hệ **Flying (Bay) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Flamigo** (#0973 — *Synchronize Pokémon*, tiếng Nhật: *Karamingo* (カラミンゴ)) là một Pokémon hệ **Flying (Bay) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

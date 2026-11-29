@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0648"
   - "0648"
-  - "メロエッタ"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -17,7 +16,7 @@ tags:
 ![Meloetta](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/648.png)
 
 ## 💡 Nội dung
-**Meloetta** (#0648 — *Melody Pokémon*, tiếng Nhật: メロエッタ) là một Pokémon hệ **Normal (Thường) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen V (Unova)**.
+**Meloetta** (#0648 — *Melody Pokémon*, tiếng Nhật: *Meloetta* (メロエッタ)) là một Pokémon hệ **Normal (Thường) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

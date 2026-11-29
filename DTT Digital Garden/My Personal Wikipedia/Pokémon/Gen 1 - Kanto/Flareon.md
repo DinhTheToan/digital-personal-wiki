@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0136"
   - "0136"
-  - "ブースター"
+  - "Booster"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Flareon](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/136.png)
 
 ## 💡 Nội dung
-**Flareon** (#0136 — *Flame Pokémon*, tiếng Nhật: ブースター) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen I (Kanto)**.
+**Flareon** (#0136 — *Flame Pokémon*, tiếng Nhật: *Booster* (ブースター)) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

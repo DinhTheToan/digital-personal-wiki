@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0522"
   - "0522"
-  - "シママ"
+  - "Shimama"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Blitzle](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/522.png)
 
 ## 💡 Nội dung
-**Blitzle** (#0522 — *Electrified Pokémon*, tiếng Nhật: シママ) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen V (Unova)**.
+**Blitzle** (#0522 — *Electrified Pokémon*, tiếng Nhật: *Shimama* (シママ)) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

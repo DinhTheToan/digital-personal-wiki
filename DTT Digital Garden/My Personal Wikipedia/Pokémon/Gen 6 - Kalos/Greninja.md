@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0658"
   - "0658"
-  - "ゲッコウガ"
+  - "Gekkouga"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -16,7 +16,7 @@ tags:
 ![Greninja](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/658.png)
 
 ## 💡 Nội dung
-**Greninja** (#0658 — *Ninja Pokémon*, tiếng Nhật: ゲッコウガ) là một Pokémon hệ **Water (Nước) / Dark (Bóng Tối)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Greninja** (#0658 — *Ninja Pokémon*, tiếng Nhật: *Gekkouga* (ゲッコウガ)) là một Pokémon hệ **Water (Nước) / Dark (Bóng Tối)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

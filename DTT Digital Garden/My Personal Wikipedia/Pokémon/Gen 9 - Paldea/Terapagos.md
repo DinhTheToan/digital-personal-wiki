@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#1024"
   - "1024"
-  - "テラパゴス"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +15,7 @@ tags:
 ![Terapagos](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1024.png)
 
 ## 💡 Nội dung
-**Terapagos** (#1024 — *Tera Pokémon*, tiếng Nhật: テラパゴス) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Terapagos** (#1024 — *Tera Pokémon*, tiếng Nhật: *Terapagos* (テラパゴス)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

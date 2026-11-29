@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0172"
   - "0172"
-  - "ピチュー"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +15,7 @@ tags:
 ![Pichu](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/172.png)
 
 ## 💡 Nội dung
-**Pichu** (#0172 — *Tiny Mouse Pokémon*, tiếng Nhật: ピチュー) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen II (Johto)**.
+**Pichu** (#0172 — *Tiny Mouse Pokémon*, tiếng Nhật: *Pichu* (ピチュー)) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

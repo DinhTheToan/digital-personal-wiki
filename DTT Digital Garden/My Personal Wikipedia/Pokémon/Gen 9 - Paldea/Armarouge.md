@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0936"
   - "0936"
-  - "グレンアルマ"
+  - "Gurenarma"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Armarouge](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/936.png)
 
 ## 💡 Nội dung
-**Armarouge** (#0936 — *Fire Warrior Pokémon*, tiếng Nhật: グレンアルマ) là một Pokémon hệ **Fire (Lửa) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Armarouge** (#0936 — *Fire Warrior Pokémon*, tiếng Nhật: *Gurenarma* (グレンアルマ)) là một Pokémon hệ **Fire (Lửa) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

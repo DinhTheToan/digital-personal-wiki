@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0588"
   - "0588"
-  - "カブルモ"
+  - "Kaburumo"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Karrablast](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/588.png)
 
 ## 💡 Nội dung
-**Karrablast** (#0588 — *Clamping Pokémon*, tiếng Nhật: カブルモ) là một Pokémon hệ **Bug (Côn Trùng)**, được giới thiệu ở **Gen V (Unova)**.
+**Karrablast** (#0588 — *Clamping Pokémon*, tiếng Nhật: *Kaburumo* (カブルモ)) là một Pokémon hệ **Bug (Côn Trùng)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

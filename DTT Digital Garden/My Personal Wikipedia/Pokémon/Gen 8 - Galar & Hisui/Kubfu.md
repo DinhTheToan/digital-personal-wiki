@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0891"
   - "0891"
-  - "ダクマ"
+  - "Dakuma"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -16,7 +16,7 @@ tags:
 ![Kubfu](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/891.png)
 
 ## 💡 Nội dung
-**Kubfu** (#0891 — *Wushu Pokémon*, tiếng Nhật: ダクマ) là một Pokémon hệ **Fighting (Giác Đấu)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Kubfu** (#0891 — *Wushu Pokémon*, tiếng Nhật: *Dakuma* (ダクマ)) là một Pokémon hệ **Fighting (Giác Đấu)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

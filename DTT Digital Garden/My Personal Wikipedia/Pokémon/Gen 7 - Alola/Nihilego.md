@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0793"
   - "0793"
-  - "ウツロイド"
+  - "Uturoid"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +16,7 @@ tags:
 ![Nihilego](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/793.png)
 
 ## 💡 Nội dung
-**Nihilego** (#0793 — *Parasite Pokémon*, tiếng Nhật: ウツロイド) là một Pokémon hệ **Rock (Đá) / Poison (Độc)**, được giới thiệu ở **Gen VII (Alola)**.
+**Nihilego** (#0793 — *Parasite Pokémon*, tiếng Nhật: *Uturoid* (ウツロイド)) là một Pokémon hệ **Rock (Đá) / Poison (Độc)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

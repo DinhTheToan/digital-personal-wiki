@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0119"
   - "0119"
-  - "アズマオウ"
+  - "Azumao"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Seaking](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/119.png)
 
 ## 💡 Nội dung
-**Seaking** (#0119 — *Goldfish Pokémon*, tiếng Nhật: アズマオウ) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen I (Kanto)**.
+**Seaking** (#0119 — *Goldfish Pokémon*, tiếng Nhật: *Azumao* (アズマオウ)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

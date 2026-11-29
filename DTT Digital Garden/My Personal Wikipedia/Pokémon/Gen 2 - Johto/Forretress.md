@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0205"
   - "0205"
-  - "フォレトス"
+  - "Foretos"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +16,7 @@ tags:
 ![Forretress](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/205.png)
 
 ## 💡 Nội dung
-**Forretress** (#0205 — *Bagworm Pokémon*, tiếng Nhật: フォレトス) là một Pokémon hệ **Bug (Côn Trùng) / Steel (Thép)**, được giới thiệu ở **Gen II (Johto)**.
+**Forretress** (#0205 — *Bagworm Pokémon*, tiếng Nhật: *Foretos* (フォレトス)) là một Pokémon hệ **Bug (Côn Trùng) / Steel (Thép)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

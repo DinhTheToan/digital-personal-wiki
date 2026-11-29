@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0902"
   - "0902"
-  - "イダイトウ"
+  - "Idaitou"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -16,7 +16,7 @@ tags:
 ![Basculegion](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/902.png)
 
 ## 💡 Nội dung
-**Basculegion** (#0902 — *Big Fish Pokémon*, tiếng Nhật: イダイトウ) là một Pokémon hệ **Water (Nước) / Ghost (Ma)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Basculegion** (#0902 — *Big Fish Pokémon*, tiếng Nhật: *Idaitou* (イダイトウ)) là một Pokémon hệ **Water (Nước) / Ghost (Ma)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

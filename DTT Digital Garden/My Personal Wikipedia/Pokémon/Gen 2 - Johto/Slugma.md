@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0218"
   - "0218"
-  - "マグマッグ"
+  - "Magmag"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -15,7 +15,7 @@ tags:
 ![Slugma](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/218.png)
 
 ## 💡 Nội dung
-**Slugma** (#0218 — *Lava Pokémon*, tiếng Nhật: マグマッグ) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen II (Johto)**.
+**Slugma** (#0218 — *Lava Pokémon*, tiếng Nhật: *Magmag* (マグマッグ)) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

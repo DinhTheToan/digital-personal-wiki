@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0979"
   - "0979"
-  - "コノヨザル"
+  - "Konoyozaru"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Annihilape](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/979.png)
 
 ## 💡 Nội dung
-**Annihilape** (#0979 — *Rage Monkey Pokémon*, tiếng Nhật: コノヨザル) là một Pokémon hệ **Fighting (Giác Đấu) / Ghost (Ma)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Annihilape** (#0979 — *Rage Monkey Pokémon*, tiếng Nhật: *Konoyozaru* (コノヨザル)) là một Pokémon hệ **Fighting (Giác Đấu) / Ghost (Ma)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

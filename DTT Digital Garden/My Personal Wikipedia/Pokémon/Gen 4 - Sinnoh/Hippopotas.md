@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0449"
   - "0449"
-  - "ヒポポタス"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -15,7 +14,7 @@ tags:
 ![Hippopotas](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/449.png)
 
 ## 💡 Nội dung
-**Hippopotas** (#0449 — *Hippo Pokémon*, tiếng Nhật: ヒポポタス) là một Pokémon hệ **Ground (Đất)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Hippopotas** (#0449 — *Hippo Pokémon*, tiếng Nhật: *Hippopotas* (ヒポポタス)) là một Pokémon hệ **Ground (Đất)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

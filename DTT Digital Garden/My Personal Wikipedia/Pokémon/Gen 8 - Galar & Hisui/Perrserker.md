@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0863"
   - "0863"
-  - "ニャイキング"
+  - "Nyaiking"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -15,7 +15,7 @@ tags:
 ![Perrserker](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/863.png)
 
 ## 💡 Nội dung
-**Perrserker** (#0863 — *Viking Pokémon*, tiếng Nhật: ニャイキング) là một Pokémon hệ **Steel (Thép)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Perrserker** (#0863 — *Viking Pokémon*, tiếng Nhật: *Nyaiking* (ニャイキング)) là một Pokémon hệ **Steel (Thép)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

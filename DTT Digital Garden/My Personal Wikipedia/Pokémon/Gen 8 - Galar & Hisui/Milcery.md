@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0868"
   - "0868"
-  - "マホミル"
+  - "Mahomil"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -15,7 +15,7 @@ tags:
 ![Milcery](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/868.png)
 
 ## 💡 Nội dung
-**Milcery** (#0868 — *Cream Pokémon*, tiếng Nhật: マホミル) là một Pokémon hệ **Fairy (Tiên)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Milcery** (#0868 — *Cream Pokémon*, tiếng Nhật: *Mahomil* (マホミル)) là một Pokémon hệ **Fairy (Tiên)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

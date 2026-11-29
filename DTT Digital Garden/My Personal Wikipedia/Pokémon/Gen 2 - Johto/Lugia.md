@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0249"
   - "0249"
-  - "ルギア"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -17,7 +16,7 @@ tags:
 ![Lugia](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/249.png)
 
 ## 💡 Nội dung
-**Lugia** (#0249 — *Diving Pokémon*, tiếng Nhật: ルギア) là một Pokémon hệ **Psychic (Siêu Linh) / Flying (Bay)**, được giới thiệu ở **Gen II (Johto)**.
+**Lugia** (#0249 — *Diving Pokémon*, tiếng Nhật: *Lugia* (ルギア)) là một Pokémon hệ **Psychic (Siêu Linh) / Flying (Bay)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

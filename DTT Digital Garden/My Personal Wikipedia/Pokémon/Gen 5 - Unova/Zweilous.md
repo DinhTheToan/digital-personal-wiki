@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0634"
   - "0634"
-  - "ジヘッド"
+  - "Dihead"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Zweilous](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/634.png)
 
 ## 💡 Nội dung
-**Zweilous** (#0634 — *Hostile Pokémon*, tiếng Nhật: ジヘッド) là một Pokémon hệ **Dark (Bóng Tối) / Dragon (Rồng)**, được giới thiệu ở **Gen V (Unova)**.
+**Zweilous** (#0634 — *Hostile Pokémon*, tiếng Nhật: *Dihead* (ジヘッド)) là một Pokémon hệ **Dark (Bóng Tối) / Dragon (Rồng)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

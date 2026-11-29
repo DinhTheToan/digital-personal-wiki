@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0038"
   - "0038"
-  - "キュウコン"
+  - "Kyukon"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Ninetales](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/38.png)
 
 ## 💡 Nội dung
-**Ninetales** (#0038 — *Fox Pokémon*, tiếng Nhật: キュウコン) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen I (Kanto)**.
+**Ninetales** (#0038 — *Fox Pokémon*, tiếng Nhật: *Kyukon* (キュウコン)) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

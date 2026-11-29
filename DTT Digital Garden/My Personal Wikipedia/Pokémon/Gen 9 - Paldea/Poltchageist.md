@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#1012"
   - "1012"
-  - "チャデス"
+  - "Chadeath"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Poltchageist](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1012.png)
 
 ## 💡 Nội dung
-**Poltchageist** (#1012 — *Matcha Pokémon*, tiếng Nhật: チャデス) là một Pokémon hệ **Grass (Cỏ) / Ghost (Ma)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Poltchageist** (#1012 — *Matcha Pokémon*, tiếng Nhật: *Chadeath* (チャデス)) là một Pokémon hệ **Grass (Cỏ) / Ghost (Ma)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

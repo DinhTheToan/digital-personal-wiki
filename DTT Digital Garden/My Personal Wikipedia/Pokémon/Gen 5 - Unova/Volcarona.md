@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0637"
   - "0637"
-  - "ウルガモス"
+  - "Ulgamoth"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Volcarona](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/637.png)
 
 ## 💡 Nội dung
-**Volcarona** (#0637 — *Sun Pokémon*, tiếng Nhật: ウルガモス) là một Pokémon hệ **Bug (Côn Trùng) / Fire (Lửa)**, được giới thiệu ở **Gen V (Unova)**.
+**Volcarona** (#0637 — *Sun Pokémon*, tiếng Nhật: *Ulgamoth* (ウルガモス)) là một Pokémon hệ **Bug (Côn Trùng) / Fire (Lửa)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

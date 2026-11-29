@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0228"
   - "0228"
-  - "デルビル"
+  - "Delvil"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +16,7 @@ tags:
 ![Houndour](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/228.png)
 
 ## 💡 Nội dung
-**Houndour** (#0228 — *Dark Pokémon*, tiếng Nhật: デルビル) là một Pokémon hệ **Dark (Bóng Tối) / Fire (Lửa)**, được giới thiệu ở **Gen II (Johto)**.
+**Houndour** (#0228 — *Dark Pokémon*, tiếng Nhật: *Delvil* (デルビル)) là một Pokémon hệ **Dark (Bóng Tối) / Fire (Lửa)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0725"
   - "0725"
-  - "ニャビー"
+  - "Nyabby"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +16,7 @@ tags:
 ![Litten](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/725.png)
 
 ## 💡 Nội dung
-**Litten** (#0725 — *Fire Cat Pokémon*, tiếng Nhật: ニャビー) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen VII (Alola)**.
+**Litten** (#0725 — *Fire Cat Pokémon*, tiếng Nhật: *Nyabby* (ニャビー)) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

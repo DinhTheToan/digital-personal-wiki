@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0963"
   - "0963"
-  - "ナミイルカ"
+  - "Namiiruka"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -15,7 +15,7 @@ tags:
 ![Finizen](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/963.png)
 
 ## 💡 Nội dung
-**Finizen** (#0963 — *Dolphin Pokémon*, tiếng Nhật: ナミイルカ) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Finizen** (#0963 — *Dolphin Pokémon*, tiếng Nhật: *Namiiruka* (ナミイルカ)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

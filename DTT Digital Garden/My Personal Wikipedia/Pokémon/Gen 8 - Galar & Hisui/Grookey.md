@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0810"
   - "0810"
-  - "サルノリ"
+  - "Sarunori"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -16,7 +16,7 @@ tags:
 ![Grookey](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/810.png)
 
 ## 💡 Nội dung
-**Grookey** (#0810 — *Chimp Pokémon*, tiếng Nhật: サルノリ) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Grookey** (#0810 — *Chimp Pokémon*, tiếng Nhật: *Sarunori* (サルノリ)) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

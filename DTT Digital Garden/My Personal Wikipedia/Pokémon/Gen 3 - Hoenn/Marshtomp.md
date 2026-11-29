@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0259"
   - "0259"
-  - "ヌマクロー"
+  - "Numacraw"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +16,7 @@ tags:
 ![Marshtomp](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/259.png)
 
 ## 💡 Nội dung
-**Marshtomp** (#0259 — *Mud Fish Pokémon*, tiếng Nhật: ヌマクロー) là một Pokémon hệ **Water (Nước) / Ground (Đất)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Marshtomp** (#0259 — *Mud Fish Pokémon*, tiếng Nhật: *Numacraw* (ヌマクロー)) là một Pokémon hệ **Water (Nước) / Ground (Đất)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

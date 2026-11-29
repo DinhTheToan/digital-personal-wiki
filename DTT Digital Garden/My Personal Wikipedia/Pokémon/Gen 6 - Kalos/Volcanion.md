@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0721"
   - "0721"
-  - "ボルケニオン"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -17,7 +16,7 @@ tags:
 ![Volcanion](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/721.png)
 
 ## 💡 Nội dung
-**Volcanion** (#0721 — *Steam Pokémon*, tiếng Nhật: ボルケニオン) là một Pokémon hệ **Fire (Lửa) / Water (Nước)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Volcanion** (#0721 — *Steam Pokémon*, tiếng Nhật: *Volcanion* (ボルケニオン)) là một Pokémon hệ **Fire (Lửa) / Water (Nước)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

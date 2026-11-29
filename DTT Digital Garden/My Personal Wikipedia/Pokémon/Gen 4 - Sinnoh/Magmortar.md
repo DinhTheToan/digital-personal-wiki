@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0467"
   - "0467"
-  - "ブーバーン"
+  - "Booburn"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -15,7 +15,7 @@ tags:
 ![Magmortar](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/467.png)
 
 ## 💡 Nội dung
-**Magmortar** (#0467 — *Blast Pokémon*, tiếng Nhật: ブーバーン) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Magmortar** (#0467 — *Blast Pokémon*, tiếng Nhật: *Booburn* (ブーバーン)) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

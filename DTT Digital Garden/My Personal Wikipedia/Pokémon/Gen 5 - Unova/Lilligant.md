@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0549"
   - "0549"
-  - "ドレディア"
+  - "Dredear"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Lilligant](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/549.png)
 
 ## 💡 Nội dung
-**Lilligant** (#0549 — *Flowering Pokémon*, tiếng Nhật: ドレディア) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen V (Unova)**.
+**Lilligant** (#0549 — *Flowering Pokémon*, tiếng Nhật: *Dredear* (ドレディア)) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

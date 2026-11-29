@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0968"
   - "0968"
-  - "ミミズズ"
+  - "Mimizuzu"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -15,7 +15,7 @@ tags:
 ![Orthworm](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/968.png)
 
 ## 💡 Nội dung
-**Orthworm** (#0968 — *Earthworm Pokémon*, tiếng Nhật: ミミズズ) là một Pokémon hệ **Steel (Thép)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Orthworm** (#0968 — *Earthworm Pokémon*, tiếng Nhật: *Mimizuzu* (ミミズズ)) là một Pokémon hệ **Steel (Thép)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

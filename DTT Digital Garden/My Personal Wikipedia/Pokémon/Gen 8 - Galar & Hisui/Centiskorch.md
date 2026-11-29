@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0851"
   - "0851"
-  - "マルヤクデ"
+  - "Maruyakude"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -16,7 +16,7 @@ tags:
 ![Centiskorch](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/851.png)
 
 ## 💡 Nội dung
-**Centiskorch** (#0851 — *Radiator Pokémon*, tiếng Nhật: マルヤクデ) là một Pokémon hệ **Fire (Lửa) / Bug (Côn Trùng)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Centiskorch** (#0851 — *Radiator Pokémon*, tiếng Nhật: *Maruyakude* (マルヤクデ)) là một Pokémon hệ **Fire (Lửa) / Bug (Côn Trùng)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

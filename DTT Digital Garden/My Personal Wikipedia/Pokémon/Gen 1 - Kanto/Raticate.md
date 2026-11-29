@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0020"
   - "0020"
-  - "ラッタ"
+  - "Ratta"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Raticate](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/20.png)
 
 ## 💡 Nội dung
-**Raticate** (#0020 — *Mouse Pokémon*, tiếng Nhật: ラッタ) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen I (Kanto)**.
+**Raticate** (#0020 — *Mouse Pokémon*, tiếng Nhật: *Ratta* (ラッタ)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

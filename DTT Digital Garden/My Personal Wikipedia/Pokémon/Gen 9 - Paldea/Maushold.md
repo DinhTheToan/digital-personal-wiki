@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0925"
   - "0925"
-  - "イッカネズミ"
+  - "Ikkanezumi"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -15,7 +15,7 @@ tags:
 ![Maushold](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/925.png)
 
 ## 💡 Nội dung
-**Maushold** (#0925 — *Family Pokémon*, tiếng Nhật: イッカネズミ) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Maushold** (#0925 — *Family Pokémon*, tiếng Nhật: *Ikkanezumi* (イッカネズミ)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

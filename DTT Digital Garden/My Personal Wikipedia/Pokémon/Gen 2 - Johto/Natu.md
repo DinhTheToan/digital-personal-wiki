@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0177"
   - "0177"
-  - "ネイティ"
+  - "Naty"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +16,7 @@ tags:
 ![Natu](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/177.png)
 
 ## 💡 Nội dung
-**Natu** (#0177 — *Tiny Bird Pokémon*, tiếng Nhật: ネイティ) là một Pokémon hệ **Psychic (Siêu Linh) / Flying (Bay)**, được giới thiệu ở **Gen II (Johto)**.
+**Natu** (#0177 — *Tiny Bird Pokémon*, tiếng Nhật: *Naty* (ネイティ)) là một Pokémon hệ **Psychic (Siêu Linh) / Flying (Bay)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

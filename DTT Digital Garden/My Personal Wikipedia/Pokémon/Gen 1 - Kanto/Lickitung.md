@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0108"
   - "0108"
-  - "ベロリンガ"
+  - "Beroringa"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Lickitung](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/108.png)
 
 ## 💡 Nội dung
-**Lickitung** (#0108 — *Licking Pokémon*, tiếng Nhật: ベロリンガ) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen I (Kanto)**.
+**Lickitung** (#0108 — *Licking Pokémon*, tiếng Nhật: *Beroringa* (ベロリンガ)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

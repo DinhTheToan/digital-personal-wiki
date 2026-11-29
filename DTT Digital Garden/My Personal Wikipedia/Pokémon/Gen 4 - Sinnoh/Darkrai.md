@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0491"
   - "0491"
-  - "ダークライ"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +15,7 @@ tags:
 ![Darkrai](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/491.png)
 
 ## 💡 Nội dung
-**Darkrai** (#0491 — *Pitch-Black Pokémon*, tiếng Nhật: ダークライ) là một Pokémon hệ **Dark (Bóng Tối)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Darkrai** (#0491 — *Pitch-Black Pokémon*, tiếng Nhật: *Darkrai* (ダークライ)) là một Pokémon hệ **Dark (Bóng Tối)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

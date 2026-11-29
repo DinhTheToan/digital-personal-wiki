@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0755"
   - "0755"
-  - "ネマシュ"
+  - "Nemasyu"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +16,7 @@ tags:
 ![Morelull](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/755.png)
 
 ## 💡 Nội dung
-**Morelull** (#0755 — *Illuminating Pokémon*, tiếng Nhật: ネマシュ) là một Pokémon hệ **Grass (Cỏ) / Fairy (Tiên)**, được giới thiệu ở **Gen VII (Alola)**.
+**Morelull** (#0755 — *Illuminating Pokémon*, tiếng Nhật: *Nemasyu* (ネマシュ)) là một Pokémon hệ **Grass (Cỏ) / Fairy (Tiên)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

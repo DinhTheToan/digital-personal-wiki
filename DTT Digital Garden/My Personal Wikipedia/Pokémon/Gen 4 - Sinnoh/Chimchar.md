@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0390"
   - "0390"
-  - "ヒコザル"
+  - "Hikozaru"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +16,7 @@ tags:
 ![Chimchar](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/390.png)
 
 ## 💡 Nội dung
-**Chimchar** (#0390 — *Chimp Pokémon*, tiếng Nhật: ヒコザル) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Chimchar** (#0390 — *Chimp Pokémon*, tiếng Nhật: *Hikozaru* (ヒコザル)) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0109"
   - "0109"
-  - "ドガース"
+  - "Dogars"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Koffing](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/109.png)
 
 ## 💡 Nội dung
-**Koffing** (#0109 — *Poison Gas Pokémon*, tiếng Nhật: ドガース) là một Pokémon hệ **Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
+**Koffing** (#0109 — *Poison Gas Pokémon*, tiếng Nhật: *Dogars* (ドガース)) là một Pokémon hệ **Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0397"
   - "0397"
-  - "ムクバード"
+  - "Mukubird"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +16,7 @@ tags:
 ![Staravia](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/397.png)
 
 ## 💡 Nội dung
-**Staravia** (#0397 — *Starling Pokémon*, tiếng Nhật: ムクバード) là một Pokémon hệ **Normal (Thường) / Flying (Bay)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Staravia** (#0397 — *Starling Pokémon*, tiếng Nhật: *Mukubird* (ムクバード)) là một Pokémon hệ **Normal (Thường) / Flying (Bay)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

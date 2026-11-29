@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0365"
   - "0365"
-  - "トドゼルガ"
+  - "Todoseruga"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +16,7 @@ tags:
 ![Walrein](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/365.png)
 
 ## 💡 Nội dung
-**Walrein** (#0365 — *Ice Break Pokémon*, tiếng Nhật: トドゼルガ) là một Pokémon hệ **Ice (Băng) / Water (Nước)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Walrein** (#0365 — *Ice Break Pokémon*, tiếng Nhật: *Todoseruga* (トドゼルガ)) là một Pokémon hệ **Ice (Băng) / Water (Nước)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

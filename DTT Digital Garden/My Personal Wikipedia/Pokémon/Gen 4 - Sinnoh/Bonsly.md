@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0438"
   - "0438"
-  - "ウソハチ"
+  - "Usohachi"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +16,7 @@ tags:
 ![Bonsly](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/438.png)
 
 ## 💡 Nội dung
-**Bonsly** (#0438 — *Bonsai Pokémon*, tiếng Nhật: ウソハチ) là một Pokémon hệ **Rock (Đá)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Bonsly** (#0438 — *Bonsai Pokémon*, tiếng Nhật: *Usohachi* (ウソハチ)) là một Pokémon hệ **Rock (Đá)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0008"
   - "0008"
-  - "カメール"
+  - "Kameil"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Wartortle](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/8.png)
 
 ## 💡 Nội dung
-**Wartortle** (#0008 — *Turtle Pokémon*, tiếng Nhật: カメール) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen I (Kanto)**.
+**Wartortle** (#0008 — *Turtle Pokémon*, tiếng Nhật: *Kameil* (カメール)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

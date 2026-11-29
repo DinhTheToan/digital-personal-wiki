@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0783"
   - "0783"
-  - "ジャランゴ"
+  - "Jyarango"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +16,7 @@ tags:
 ![Hakamo-o](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/783.png)
 
 ## 💡 Nội dung
-**Hakamo-o** (#0783 — *Scaly Pokémon*, tiếng Nhật: ジャランゴ) là một Pokémon hệ **Dragon (Rồng) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen VII (Alola)**.
+**Hakamo-o** (#0783 — *Scaly Pokémon*, tiếng Nhật: *Jyarango* (ジャランゴ)) là một Pokémon hệ **Dragon (Rồng) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

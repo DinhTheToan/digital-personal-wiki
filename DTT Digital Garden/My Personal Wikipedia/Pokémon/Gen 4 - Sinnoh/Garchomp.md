@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0445"
   - "0445"
-  - "ガブリアス"
+  - "Gaburias"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +16,7 @@ tags:
 ![Garchomp](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/445.png)
 
 ## 💡 Nội dung
-**Garchomp** (#0445 — *Mach Pokémon*, tiếng Nhật: ガブリアス) là một Pokémon hệ **Dragon (Rồng) / Ground (Đất)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Garchomp** (#0445 — *Mach Pokémon*, tiếng Nhật: *Gaburias* (ガブリアス)) là một Pokémon hệ **Dragon (Rồng) / Ground (Đất)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

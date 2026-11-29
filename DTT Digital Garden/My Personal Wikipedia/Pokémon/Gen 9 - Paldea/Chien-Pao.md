@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#1002"
   - "1002"
-  - "パオジアン"
+  - "Paojian"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -17,7 +17,7 @@ tags:
 ![Chien-Pao](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1002.png)
 
 ## 💡 Nội dung
-**Chien-Pao** (#1002 — *Ruinous Pokémon*, tiếng Nhật: パオジアン) là một Pokémon hệ **Dark (Bóng Tối) / Ice (Băng)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Chien-Pao** (#1002 — *Ruinous Pokémon*, tiếng Nhật: *Paojian* (パオジアン)) là một Pokémon hệ **Dark (Bóng Tối) / Ice (Băng)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

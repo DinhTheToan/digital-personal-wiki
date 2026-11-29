@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0888"
   - "0888"
-  - "ザシアン"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -16,7 +15,7 @@ tags:
 ![Zacian](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/888.png)
 
 ## 💡 Nội dung
-**Zacian** (#0888 — *Warrior Pokémon*, tiếng Nhật: ザシアン) là một Pokémon hệ **Fairy (Tiên)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Zacian** (#0888 — *Warrior Pokémon*, tiếng Nhật: *Zacian* (ザシアン)) là một Pokémon hệ **Fairy (Tiên)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

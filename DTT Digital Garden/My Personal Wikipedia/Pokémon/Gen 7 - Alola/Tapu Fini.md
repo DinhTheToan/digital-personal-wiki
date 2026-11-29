@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0788"
   - "0788"
-  - "カプ・レヒレ"
+  - "Kapu-Rehire"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -17,7 +17,7 @@ tags:
 ![Tapu Fini](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/788.png)
 
 ## 💡 Nội dung
-**Tapu Fini** (#0788 — *Land Spirit Pokémon*, tiếng Nhật: カプ・レヒレ) là một Pokémon hệ **Water (Nước) / Fairy (Tiên)**, được giới thiệu ở **Gen VII (Alola)**.
+**Tapu Fini** (#0788 — *Land Spirit Pokémon*, tiếng Nhật: *Kapu-Rehire* (カプ・レヒレ)) là một Pokémon hệ **Water (Nước) / Fairy (Tiên)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

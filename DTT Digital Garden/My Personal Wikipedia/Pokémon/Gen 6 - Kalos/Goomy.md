@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0704"
   - "0704"
-  - "ヌメラ"
+  - "Numera"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -15,7 +15,7 @@ tags:
 ![Goomy](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/704.png)
 
 ## 💡 Nội dung
-**Goomy** (#0704 — *Soft Tissue Pokémon*, tiếng Nhật: ヌメラ) là một Pokémon hệ **Dragon (Rồng)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Goomy** (#0704 — *Soft Tissue Pokémon*, tiếng Nhật: *Numera* (ヌメラ)) là một Pokémon hệ **Dragon (Rồng)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

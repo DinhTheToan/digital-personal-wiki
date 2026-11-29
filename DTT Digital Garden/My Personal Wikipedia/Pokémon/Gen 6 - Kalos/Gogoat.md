@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0673"
   - "0673"
-  - "ゴーゴート"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -15,7 +14,7 @@ tags:
 ![Gogoat](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/673.png)
 
 ## 💡 Nội dung
-**Gogoat** (#0673 — *Mount Pokémon*, tiếng Nhật: ゴーゴート) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Gogoat** (#0673 — *Mount Pokémon*, tiếng Nhật: *Gogoat* (ゴーゴート)) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

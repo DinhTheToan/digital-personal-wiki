@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0599"
   - "0599"
-  - "ギアル"
+  - "Giaru"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Klink](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/599.png)
 
 ## 💡 Nội dung
-**Klink** (#0599 — *Gear Pokémon*, tiếng Nhật: ギアル) là một Pokémon hệ **Steel (Thép)**, được giới thiệu ở **Gen V (Unova)**.
+**Klink** (#0599 — *Gear Pokémon*, tiếng Nhật: *Giaru* (ギアル)) là một Pokémon hệ **Steel (Thép)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

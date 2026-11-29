@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0394"
   - "0394"
-  - "ポッタイシ"
+  - "Pottaishi"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -15,7 +15,7 @@ tags:
 ![Prinplup](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/394.png)
 
 ## 💡 Nội dung
-**Prinplup** (#0394 — *Penguin Pokémon*, tiếng Nhật: ポッタイシ) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Prinplup** (#0394 — *Penguin Pokémon*, tiếng Nhật: *Pottaishi* (ポッタイシ)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

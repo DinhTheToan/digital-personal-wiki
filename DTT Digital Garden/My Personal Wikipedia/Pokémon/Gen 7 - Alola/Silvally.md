@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0773"
   - "0773"
-  - "シルヴァディ"
+  - "Silvady"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +16,7 @@ tags:
 ![Silvally](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/773.png)
 
 ## 💡 Nội dung
-**Silvally** (#0773 — *Synthetic Pokémon*, tiếng Nhật: シルヴァディ) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen VII (Alola)**.
+**Silvally** (#0773 — *Synthetic Pokémon*, tiếng Nhật: *Silvady* (シルヴァディ)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

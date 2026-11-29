@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0689"
   - "0689"
-  - "ガメノデス"
+  - "Gamenodes"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -16,7 +16,7 @@ tags:
 ![Barbaracle](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/689.png)
 
 ## 💡 Nội dung
-**Barbaracle** (#0689 — *Collective Pokémon*, tiếng Nhật: ガメノデス) là một Pokémon hệ **Rock (Đá) / Water (Nước)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Barbaracle** (#0689 — *Collective Pokémon*, tiếng Nhật: *Gamenodes* (ガメノデス)) là một Pokémon hệ **Rock (Đá) / Water (Nước)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

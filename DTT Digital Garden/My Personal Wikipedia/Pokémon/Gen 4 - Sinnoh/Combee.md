@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0415"
   - "0415"
-  - "ミツハニー"
+  - "Mitsuhoney"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +16,7 @@ tags:
 ![Combee](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/415.png)
 
 ## 💡 Nội dung
-**Combee** (#0415 — *Tiny Bee Pokémon*, tiếng Nhật: ミツハニー) là một Pokémon hệ **Bug (Côn Trùng) / Flying (Bay)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Combee** (#0415 — *Tiny Bee Pokémon*, tiếng Nhật: *Mitsuhoney* (ミツハニー)) là một Pokémon hệ **Bug (Côn Trùng) / Flying (Bay)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

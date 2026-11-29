@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0789"
   - "0789"
-  - "コスモッグ"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +15,7 @@ tags:
 ![Cosmog](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/789.png)
 
 ## 💡 Nội dung
-**Cosmog** (#0789 — *Nebula Pokémon*, tiếng Nhật: コスモッグ) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen VII (Alola)**.
+**Cosmog** (#0789 — *Nebula Pokémon*, tiếng Nhật: *Cosmog* (コスモッグ)) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

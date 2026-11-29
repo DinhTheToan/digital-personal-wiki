@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0831"
   - "0831"
-  - "ウールー"
+  - "Wooluu"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -15,7 +15,7 @@ tags:
 ![Wooloo](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/831.png)
 
 ## 💡 Nội dung
-**Wooloo** (#0831 — *Sheep Pokémon*, tiếng Nhật: ウールー) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Wooloo** (#0831 — *Sheep Pokémon*, tiếng Nhật: *Wooluu* (ウールー)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

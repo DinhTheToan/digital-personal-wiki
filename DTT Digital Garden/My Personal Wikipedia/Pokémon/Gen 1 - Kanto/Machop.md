@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0066"
   - "0066"
-  - "ワンリキー"
+  - "Wanriky"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Machop](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/66.png)
 
 ## 💡 Nội dung
-**Machop** (#0066 — *Superpower Pokémon*, tiếng Nhật: ワンリキー) là một Pokémon hệ **Fighting (Giác Đấu)**, được giới thiệu ở **Gen I (Kanto)**.
+**Machop** (#0066 — *Superpower Pokémon*, tiếng Nhật: *Wanriky* (ワンリキー)) là một Pokémon hệ **Fighting (Giác Đấu)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

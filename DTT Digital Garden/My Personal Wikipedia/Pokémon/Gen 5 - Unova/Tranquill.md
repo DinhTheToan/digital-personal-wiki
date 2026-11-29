@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0520"
   - "0520"
-  - "ハトーボー"
+  - "Hatoboh"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Tranquill](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/520.png)
 
 ## 💡 Nội dung
-**Tranquill** (#0520 — *Wild Pigeon Pokémon*, tiếng Nhật: ハトーボー) là một Pokémon hệ **Normal (Thường) / Flying (Bay)**, được giới thiệu ở **Gen V (Unova)**.
+**Tranquill** (#0520 — *Wild Pigeon Pokémon*, tiếng Nhật: *Hatoboh* (ハトーボー)) là một Pokémon hệ **Normal (Thường) / Flying (Bay)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

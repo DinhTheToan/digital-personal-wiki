@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0134"
   - "0134"
-  - "シャワーズ"
+  - "Showers"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Vaporeon](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/134.png)
 
 ## 💡 Nội dung
-**Vaporeon** (#0134 — *Bubble Jet Pokémon*, tiếng Nhật: シャワーズ) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen I (Kanto)**.
+**Vaporeon** (#0134 — *Bubble Jet Pokémon*, tiếng Nhật: *Showers* (シャワーズ)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

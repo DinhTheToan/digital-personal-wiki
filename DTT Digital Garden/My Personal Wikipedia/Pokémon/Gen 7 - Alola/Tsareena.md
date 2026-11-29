@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0763"
   - "0763"
-  - "アマージョ"
+  - "Amajo"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -15,7 +15,7 @@ tags:
 ![Tsareena](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/763.png)
 
 ## 💡 Nội dung
-**Tsareena** (#0763 — *Fruit Pokémon*, tiếng Nhật: アマージョ) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen VII (Alola)**.
+**Tsareena** (#0763 — *Fruit Pokémon*, tiếng Nhật: *Amajo* (アマージョ)) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

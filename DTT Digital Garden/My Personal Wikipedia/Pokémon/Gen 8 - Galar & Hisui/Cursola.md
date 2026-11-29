@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0864"
   - "0864"
-  - "サニゴーン"
+  - "Sunigoon"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -15,7 +15,7 @@ tags:
 ![Cursola](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/864.png)
 
 ## 💡 Nội dung
-**Cursola** (#0864 — *Coral Pokémon*, tiếng Nhật: サニゴーン) là một Pokémon hệ **Ghost (Ma)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Cursola** (#0864 — *Coral Pokémon*, tiếng Nhật: *Sunigoon* (サニゴーン)) là một Pokémon hệ **Ghost (Ma)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

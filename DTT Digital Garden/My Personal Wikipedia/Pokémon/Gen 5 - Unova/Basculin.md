@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0550"
   - "0550"
-  - "バスラオ"
+  - "Bassrao"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Basculin](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/550.png)
 
 ## 💡 Nội dung
-**Basculin** (#0550 — *Hostile Pokémon*, tiếng Nhật: バスラオ) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen V (Unova)**.
+**Basculin** (#0550 — *Hostile Pokémon*, tiếng Nhật: *Bassrao* (バスラオ)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

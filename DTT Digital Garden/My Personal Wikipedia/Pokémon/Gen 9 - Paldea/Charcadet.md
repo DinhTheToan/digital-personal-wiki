@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0935"
   - "0935"
-  - "カルボウ"
+  - "Carbou"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -15,7 +15,7 @@ tags:
 ![Charcadet](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/935.png)
 
 ## 💡 Nội dung
-**Charcadet** (#0935 — *Fire Child Pokémon*, tiếng Nhật: カルボウ) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Charcadet** (#0935 — *Fire Child Pokémon*, tiếng Nhật: *Carbou* (カルボウ)) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0444"
   - "0444"
-  - "ガバイト"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +15,7 @@ tags:
 ![Gabite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/444.png)
 
 ## 💡 Nội dung
-**Gabite** (#0444 — *Cave Pokémon*, tiếng Nhật: ガバイト) là một Pokémon hệ **Dragon (Rồng) / Ground (Đất)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Gabite** (#0444 — *Cave Pokémon*, tiếng Nhật: *Gabite* (ガバイト)) là một Pokémon hệ **Dragon (Rồng) / Ground (Đất)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

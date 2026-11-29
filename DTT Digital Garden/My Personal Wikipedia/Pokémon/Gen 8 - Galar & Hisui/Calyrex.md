@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0898"
   - "0898"
-  - "バドレックス"
+  - "Budrex"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -17,7 +17,7 @@ tags:
 ![Calyrex](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/898.png)
 
 ## 💡 Nội dung
-**Calyrex** (#0898 — *King Pokémon*, tiếng Nhật: バドレックス) là một Pokémon hệ **Psychic (Siêu Linh) / Grass (Cỏ)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Calyrex** (#0898 — *King Pokémon*, tiếng Nhật: *Budrex* (バドレックス)) là một Pokémon hệ **Psychic (Siêu Linh) / Grass (Cỏ)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

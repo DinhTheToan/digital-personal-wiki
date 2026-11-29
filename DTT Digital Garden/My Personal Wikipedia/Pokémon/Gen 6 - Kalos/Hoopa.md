@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0720"
   - "0720"
-  - "フーパ"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -17,7 +16,7 @@ tags:
 ![Hoopa](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/720.png)
 
 ## 💡 Nội dung
-**Hoopa** (#0720 — *Mischief Pokémon*, tiếng Nhật: フーパ) là một Pokémon hệ **Psychic (Siêu Linh) / Ghost (Ma)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Hoopa** (#0720 — *Mischief Pokémon*, tiếng Nhật: *Hoopa* (フーパ)) là một Pokémon hệ **Psychic (Siêu Linh) / Ghost (Ma)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

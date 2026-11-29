@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0123"
   - "0123"
-  - "ストライク"
+  - "Strike"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Scyther](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/123.png)
 
 ## 💡 Nội dung
-**Scyther** (#0123 — *Mantis Pokémon*, tiếng Nhật: ストライク) là một Pokémon hệ **Bug (Côn Trùng) / Flying (Bay)**, được giới thiệu ở **Gen I (Kanto)**.
+**Scyther** (#0123 — *Mantis Pokémon*, tiếng Nhật: *Strike* (ストライク)) là một Pokémon hệ **Bug (Côn Trùng) / Flying (Bay)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

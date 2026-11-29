@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0631"
   - "0631"
-  - "クイタラン"
+  - "Kuitaran"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Heatmor](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/631.png)
 
 ## 💡 Nội dung
-**Heatmor** (#0631 — *Anteater Pokémon*, tiếng Nhật: クイタラン) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen V (Unova)**.
+**Heatmor** (#0631 — *Anteater Pokémon*, tiếng Nhật: *Kuitaran* (クイタラン)) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

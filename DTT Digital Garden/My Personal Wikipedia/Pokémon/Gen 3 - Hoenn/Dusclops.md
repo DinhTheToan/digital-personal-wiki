@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0356"
   - "0356"
-  - "サマヨール"
+  - "Samayouru"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +15,7 @@ tags:
 ![Dusclops](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/356.png)
 
 ## 💡 Nội dung
-**Dusclops** (#0356 — *Beckon Pokémon*, tiếng Nhật: サマヨール) là một Pokémon hệ **Ghost (Ma)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Dusclops** (#0356 — *Beckon Pokémon*, tiếng Nhật: *Samayouru* (サマヨール)) là một Pokémon hệ **Ghost (Ma)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

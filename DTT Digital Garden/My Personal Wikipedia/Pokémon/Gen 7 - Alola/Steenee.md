@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0762"
   - "0762"
-  - "アママイコ"
+  - "Amamaiko"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -15,7 +15,7 @@ tags:
 ![Steenee](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/762.png)
 
 ## 💡 Nội dung
-**Steenee** (#0762 — *Fruit Pokémon*, tiếng Nhật: アママイコ) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen VII (Alola)**.
+**Steenee** (#0762 — *Fruit Pokémon*, tiếng Nhật: *Amamaiko* (アママイコ)) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

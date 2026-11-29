@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0264"
   - "0264"
-  - "マッスグマ"
+  - "Massuguma"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +15,7 @@ tags:
 ![Linoone](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/264.png)
 
 ## 💡 Nội dung
-**Linoone** (#0264 — *Rushing Pokémon*, tiếng Nhật: マッスグマ) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Linoone** (#0264 — *Rushing Pokémon*, tiếng Nhật: *Massuguma* (マッスグマ)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

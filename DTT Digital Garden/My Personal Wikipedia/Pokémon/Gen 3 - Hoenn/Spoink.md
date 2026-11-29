@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0325"
   - "0325"
-  - "バネブー"
+  - "Baneboo"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +15,7 @@ tags:
 ![Spoink](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/325.png)
 
 ## 💡 Nội dung
-**Spoink** (#0325 — *Bounce Pokémon*, tiếng Nhật: バネブー) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Spoink** (#0325 — *Bounce Pokémon*, tiếng Nhật: *Baneboo* (バネブー)) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

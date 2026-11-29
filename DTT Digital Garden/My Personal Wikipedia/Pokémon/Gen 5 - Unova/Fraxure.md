@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0611"
   - "0611"
-  - "オノンド"
+  - "Onondo"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Fraxure](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/611.png)
 
 ## 💡 Nội dung
-**Fraxure** (#0611 — *Axe Jaw Pokémon*, tiếng Nhật: オノンド) là một Pokémon hệ **Dragon (Rồng)**, được giới thiệu ở **Gen V (Unova)**.
+**Fraxure** (#0611 — *Axe Jaw Pokémon*, tiếng Nhật: *Onondo* (オノンド)) là một Pokémon hệ **Dragon (Rồng)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

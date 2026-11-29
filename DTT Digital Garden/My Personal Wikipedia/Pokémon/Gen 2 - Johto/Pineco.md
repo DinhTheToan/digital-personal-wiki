@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0204"
   - "0204"
-  - "クヌギダマ"
+  - "Kunugidama"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -15,7 +15,7 @@ tags:
 ![Pineco](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/204.png)
 
 ## 💡 Nội dung
-**Pineco** (#0204 — *Bagworm Pokémon*, tiếng Nhật: クヌギダマ) là một Pokémon hệ **Bug (Côn Trùng)**, được giới thiệu ở **Gen II (Johto)**.
+**Pineco** (#0204 — *Bagworm Pokémon*, tiếng Nhật: *Kunugidama* (クヌギダマ)) là một Pokémon hệ **Bug (Côn Trùng)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

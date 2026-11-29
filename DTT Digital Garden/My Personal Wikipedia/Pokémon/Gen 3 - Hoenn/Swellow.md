@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0277"
   - "0277"
-  - "オオスバメ"
+  - "Ohsubame"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +16,7 @@ tags:
 ![Swellow](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/277.png)
 
 ## 💡 Nội dung
-**Swellow** (#0277 — *Swallow Pokémon*, tiếng Nhật: オオスバメ) là một Pokémon hệ **Normal (Thường) / Flying (Bay)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Swellow** (#0277 — *Swallow Pokémon*, tiếng Nhật: *Ohsubame* (オオスバメ)) là một Pokémon hệ **Normal (Thường) / Flying (Bay)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0369"
   - "0369"
-  - "ジーランス"
+  - "Glanth"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +16,7 @@ tags:
 ![Relicanth](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/369.png)
 
 ## 💡 Nội dung
-**Relicanth** (#0369 — *Longevity Pokémon*, tiếng Nhật: ジーランス) là một Pokémon hệ **Water (Nước) / Rock (Đá)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Relicanth** (#0369 — *Longevity Pokémon*, tiếng Nhật: *Glanth* (ジーランス)) là một Pokémon hệ **Water (Nước) / Rock (Đá)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0694"
   - "0694"
-  - "エリキテル"
+  - "Erikiteru"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -16,7 +16,7 @@ tags:
 ![Helioptile](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/694.png)
 
 ## 💡 Nội dung
-**Helioptile** (#0694 — *Generator Pokémon*, tiếng Nhật: エリキテル) là một Pokémon hệ **Electric (Điện) / Normal (Thường)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Helioptile** (#0694 — *Generator Pokémon*, tiếng Nhật: *Erikiteru* (エリキテル)) là một Pokémon hệ **Electric (Điện) / Normal (Thường)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

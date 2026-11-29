@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0298"
   - "0298"
-  - "ルリリ"
+  - "Ruriri"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -17,7 +17,7 @@ tags:
 ![Azurill](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/298.png)
 
 ## 💡 Nội dung
-**Azurill** (#0298 — *Polka Dot Pokémon*, tiếng Nhật: ルリリ) là một Pokémon hệ **Normal (Thường) / Fairy (Tiên)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Azurill** (#0298 — *Polka Dot Pokémon*, tiếng Nhật: *Ruriri* (ルリリ)) là một Pokémon hệ **Normal (Thường) / Fairy (Tiên)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

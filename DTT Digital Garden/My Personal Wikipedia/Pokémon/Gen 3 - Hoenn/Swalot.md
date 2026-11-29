@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0317"
   - "0317"
-  - "マルノーム"
+  - "Marunoom"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +15,7 @@ tags:
 ![Swalot](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/317.png)
 
 ## 💡 Nội dung
-**Swalot** (#0317 — *Poison Bag Pokémon*, tiếng Nhật: マルノーム) là một Pokémon hệ **Poison (Độc)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Swalot** (#0317 — *Poison Bag Pokémon*, tiếng Nhật: *Marunoom* (マルノーム)) là một Pokémon hệ **Poison (Độc)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

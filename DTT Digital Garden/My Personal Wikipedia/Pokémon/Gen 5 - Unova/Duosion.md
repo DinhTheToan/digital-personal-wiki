@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0578"
   - "0578"
-  - "ダブラン"
+  - "Doublan"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Duosion](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/578.png)
 
 ## 💡 Nội dung
-**Duosion** (#0578 — *Mitosis Pokémon*, tiếng Nhật: ダブラン) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen V (Unova)**.
+**Duosion** (#0578 — *Mitosis Pokémon*, tiếng Nhật: *Doublan* (ダブラン)) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

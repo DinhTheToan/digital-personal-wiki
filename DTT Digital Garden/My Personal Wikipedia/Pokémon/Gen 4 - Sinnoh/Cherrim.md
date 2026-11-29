@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0421"
   - "0421"
-  - "チェリム"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -15,7 +14,7 @@ tags:
 ![Cherrim](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/421.png)
 
 ## 💡 Nội dung
-**Cherrim** (#0421 — *Blossom Pokémon*, tiếng Nhật: チェリム) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Cherrim** (#0421 — *Blossom Pokémon*, tiếng Nhật: *Cherrim* (チェリム)) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

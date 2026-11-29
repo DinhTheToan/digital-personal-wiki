@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0121"
   - "0121"
-  - "スターミー"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +15,7 @@ tags:
 ![Starmie](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/121.png)
 
 ## 💡 Nội dung
-**Starmie** (#0121 — *Mysterious Pokémon*, tiếng Nhật: スターミー) là một Pokémon hệ **Water (Nước) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen I (Kanto)**.
+**Starmie** (#0121 — *Mysterious Pokémon*, tiếng Nhật: *Starmie* (スターミー)) là một Pokémon hệ **Water (Nước) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

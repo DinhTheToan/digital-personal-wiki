@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0472"
   - "0472"
-  - "グライオン"
+  - "Glion"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +16,7 @@ tags:
 ![Gliscor](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/472.png)
 
 ## 💡 Nội dung
-**Gliscor** (#0472 — *Fang Scorpion Pokémon*, tiếng Nhật: グライオン) là một Pokémon hệ **Ground (Đất) / Flying (Bay)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Gliscor** (#0472 — *Fang Scorpion Pokémon*, tiếng Nhật: *Glion* (グライオン)) là một Pokémon hệ **Ground (Đất) / Flying (Bay)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0718"
   - "0718"
-  - "ジガルデ"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -17,7 +16,7 @@ tags:
 ![Zygarde](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/718.png)
 
 ## 💡 Nội dung
-**Zygarde** (#0718 — *Order Pokémon*, tiếng Nhật: ジガルデ) là một Pokémon hệ **Dragon (Rồng) / Ground (Đất)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Zygarde** (#0718 — *Order Pokémon*, tiếng Nhật: *Zygarde* (ジガルデ)) là một Pokémon hệ **Dragon (Rồng) / Ground (Đất)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

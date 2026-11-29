@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0095"
   - "0095"
-  - "イワーク"
+  - "Iwark"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Onix](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/95.png)
 
 ## 💡 Nội dung
-**Onix** (#0095 — *Rock Snake Pokémon*, tiếng Nhật: イワーク) là một Pokémon hệ **Rock (Đá) / Ground (Đất)**, được giới thiệu ở **Gen I (Kanto)**.
+**Onix** (#0095 — *Rock Snake Pokémon*, tiếng Nhật: *Iwark* (イワーク)) là một Pokémon hệ **Rock (Đá) / Ground (Đất)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

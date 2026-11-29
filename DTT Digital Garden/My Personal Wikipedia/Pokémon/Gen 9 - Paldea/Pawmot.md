@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0923"
   - "0923"
-  - "パーモット"
+  - "Parmot"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Pawmot](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/923.png)
 
 ## 💡 Nội dung
-**Pawmot** (#0923 — *Hands-On Pokémon*, tiếng Nhật: パーモット) là một Pokémon hệ **Electric (Điện) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Pawmot** (#0923 — *Hands-On Pokémon*, tiếng Nhật: *Parmot* (パーモット)) là một Pokémon hệ **Electric (Điện) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0910"
   - "0910"
-  - "アチゲータ"
+  - "Achigator"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -15,7 +15,7 @@ tags:
 ![Crocalor](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/910.png)
 
 ## 💡 Nội dung
-**Crocalor** (#0910 — *Fire Croc Pokémon*, tiếng Nhật: アチゲータ) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Crocalor** (#0910 — *Fire Croc Pokémon*, tiếng Nhật: *Achigator* (アチゲータ)) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0594"
   - "0594"
-  - "ママンボウ"
+  - "Mamanbou"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Alomomola](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/594.png)
 
 ## 💡 Nội dung
-**Alomomola** (#0594 — *Caring Pokémon*, tiếng Nhật: ママンボウ) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen V (Unova)**.
+**Alomomola** (#0594 — *Caring Pokémon*, tiếng Nhật: *Mamanbou* (ママンボウ)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

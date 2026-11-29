@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0761"
   - "0761"
-  - "アマカジ"
+  - "Amakaji"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -15,7 +15,7 @@ tags:
 ![Bounsweet](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/761.png)
 
 ## 💡 Nội dung
-**Bounsweet** (#0761 — *Fruit Pokémon*, tiếng Nhật: アマカジ) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen VII (Alola)**.
+**Bounsweet** (#0761 — *Fruit Pokémon*, tiếng Nhật: *Amakaji* (アマカジ)) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

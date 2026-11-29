@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0678"
   - "0678"
-  - "ニャオニクス"
+  - "Nyaonix"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -15,7 +15,7 @@ tags:
 ![Meowstic](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/678.png)
 
 ## 💡 Nội dung
-**Meowstic** (#0678 — *Constraint Pokémon*, tiếng Nhật: ニャオニクス) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Meowstic** (#0678 — *Constraint Pokémon*, tiếng Nhật: *Nyaonix* (ニャオニクス)) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0566"
   - "0566"
-  - "アーケン"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +15,7 @@ tags:
 ![Archen](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/566.png)
 
 ## 💡 Nội dung
-**Archen** (#0566 — *First Bird Pokémon*, tiếng Nhật: アーケン) là một Pokémon hệ **Rock (Đá) / Flying (Bay)**, được giới thiệu ở **Gen V (Unova)**.
+**Archen** (#0566 — *First Bird Pokémon*, tiếng Nhật: *Archen* (アーケン)) là một Pokémon hệ **Rock (Đá) / Flying (Bay)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

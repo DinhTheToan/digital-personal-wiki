@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0143"
   - "0143"
-  - "カビゴン"
+  - "Kabigon"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Snorlax](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/143.png)
 
 ## 💡 Nội dung
-**Snorlax** (#0143 — *Sleeping Pokémon*, tiếng Nhật: カビゴン) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen I (Kanto)**.
+**Snorlax** (#0143 — *Sleeping Pokémon*, tiếng Nhật: *Kabigon* (カビゴン)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

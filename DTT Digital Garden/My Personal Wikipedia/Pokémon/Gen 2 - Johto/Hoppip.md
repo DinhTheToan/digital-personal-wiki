@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0187"
   - "0187"
-  - "ハネッコ"
+  - "Hanecco"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +16,7 @@ tags:
 ![Hoppip](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/187.png)
 
 ## 💡 Nội dung
-**Hoppip** (#0187 — *Cottonweed Pokémon*, tiếng Nhật: ハネッコ) là một Pokémon hệ **Grass (Cỏ) / Flying (Bay)**, được giới thiệu ở **Gen II (Johto)**.
+**Hoppip** (#0187 — *Cottonweed Pokémon*, tiếng Nhật: *Hanecco* (ハネッコ)) là một Pokémon hệ **Grass (Cỏ) / Flying (Bay)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

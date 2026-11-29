@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0960"
   - "0960"
-  - "ウミディグダ"
+  - "Umidigda"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -15,7 +15,7 @@ tags:
 ![Wiglett](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/960.png)
 
 ## 💡 Nội dung
-**Wiglett** (#0960 — *Garden Eel Pokémon*, tiếng Nhật: ウミディグダ) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Wiglett** (#0960 — *Garden Eel Pokémon*, tiếng Nhật: *Umidigda* (ウミディグダ)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

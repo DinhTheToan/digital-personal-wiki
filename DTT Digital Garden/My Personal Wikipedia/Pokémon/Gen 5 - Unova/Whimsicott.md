@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0547"
   - "0547"
-  - "エルフーン"
+  - "Elfuun"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Whimsicott](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/547.png)
 
 ## 💡 Nội dung
-**Whimsicott** (#0547 — *Windveiled Pokémon*, tiếng Nhật: エルフーン) là một Pokémon hệ **Grass (Cỏ) / Fairy (Tiên)**, được giới thiệu ở **Gen V (Unova)**.
+**Whimsicott** (#0547 — *Windveiled Pokémon*, tiếng Nhật: *Elfuun* (エルフーン)) là một Pokémon hệ **Grass (Cỏ) / Fairy (Tiên)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

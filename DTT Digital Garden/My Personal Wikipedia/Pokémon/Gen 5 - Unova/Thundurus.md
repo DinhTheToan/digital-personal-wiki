@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0642"
   - "0642"
-  - "ボルトロス"
+  - "Voltolos"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -17,7 +17,7 @@ tags:
 ![Thundurus](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/642.png)
 
 ## 💡 Nội dung
-**Thundurus** (#0642 — *Bolt Strike Pokémon*, tiếng Nhật: ボルトロス) là một Pokémon hệ **Electric (Điện) / Flying (Bay)**, được giới thiệu ở **Gen V (Unova)**.
+**Thundurus** (#0642 — *Bolt Strike Pokémon*, tiếng Nhật: *Voltolos* (ボルトロス)) là một Pokémon hệ **Electric (Điện) / Flying (Bay)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

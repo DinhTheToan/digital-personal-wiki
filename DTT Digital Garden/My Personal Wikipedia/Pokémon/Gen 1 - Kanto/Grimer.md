@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0088"
   - "0088"
-  - "ベトベター"
+  - "Betbeter"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Grimer](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/88.png)
 
 ## 💡 Nội dung
-**Grimer** (#0088 — *Sludge Pokémon*, tiếng Nhật: ベトベター) là một Pokémon hệ **Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
+**Grimer** (#0088 — *Sludge Pokémon*, tiếng Nhật: *Betbeter* (ベトベター)) là một Pokémon hệ **Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0726"
   - "0726"
-  - "ニャヒート"
+  - "Nyaheat"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -15,7 +15,7 @@ tags:
 ![Torracat](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/726.png)
 
 ## 💡 Nội dung
-**Torracat** (#0726 — *Fire Cat Pokémon*, tiếng Nhật: ニャヒート) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen VII (Alola)**.
+**Torracat** (#0726 — *Fire Cat Pokémon*, tiếng Nhật: *Nyaheat* (ニャヒート)) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

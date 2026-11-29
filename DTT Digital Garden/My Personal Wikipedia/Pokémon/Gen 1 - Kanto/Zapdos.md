@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0145"
   - "0145"
-  - "サンダー"
+  - "Thunder"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -17,7 +17,7 @@ tags:
 ![Zapdos](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/145.png)
 
 ## 💡 Nội dung
-**Zapdos** (#0145 — *Electric Pokémon*, tiếng Nhật: サンダー) là một Pokémon hệ **Electric (Điện) / Flying (Bay)**, được giới thiệu ở **Gen I (Kanto)**.
+**Zapdos** (#0145 — *Electric Pokémon*, tiếng Nhật: *Thunder* (サンダー)) là một Pokémon hệ **Electric (Điện) / Flying (Bay)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

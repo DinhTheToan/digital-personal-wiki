@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0014"
   - "0014"
-  - "コクーン"
+  - "Cocoon"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Kakuna](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/14.png)
 
 ## 💡 Nội dung
-**Kakuna** (#0014 — *Cocoon Pokémon*, tiếng Nhật: コクーン) là một Pokémon hệ **Bug (Côn Trùng) / Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
+**Kakuna** (#0014 — *Cocoon Pokémon*, tiếng Nhật: *Cocoon* (コクーン)) là một Pokémon hệ **Bug (Côn Trùng) / Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

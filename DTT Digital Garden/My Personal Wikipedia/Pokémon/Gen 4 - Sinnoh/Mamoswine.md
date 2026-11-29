@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0473"
   - "0473"
-  - "マンムー"
+  - "Mammoo"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +16,7 @@ tags:
 ![Mamoswine](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/473.png)
 
 ## 💡 Nội dung
-**Mamoswine** (#0473 — *Twin Tusk Pokémon*, tiếng Nhật: マンムー) là một Pokémon hệ **Ice (Băng) / Ground (Đất)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Mamoswine** (#0473 — *Twin Tusk Pokémon*, tiếng Nhật: *Mammoo* (マンムー)) là một Pokémon hệ **Ice (Băng) / Ground (Đất)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#1021"
   - "1021"
-  - "タケルライコ"
+  - "Takeruraiko"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Raging Bolt](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1021.png)
 
 ## 💡 Nội dung
-**Raging Bolt** (#1021 — *Paradox Pokémon*, tiếng Nhật: タケルライコ) là một Pokémon hệ **Electric (Điện) / Dragon (Rồng)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Raging Bolt** (#1021 — *Paradox Pokémon*, tiếng Nhật: *Takeruraiko* (タケルライコ)) là một Pokémon hệ **Electric (Điện) / Dragon (Rồng)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

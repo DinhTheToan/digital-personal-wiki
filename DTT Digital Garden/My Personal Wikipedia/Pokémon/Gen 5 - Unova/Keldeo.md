@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0647"
   - "0647"
-  - "ケルディオ"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -17,7 +16,7 @@ tags:
 ![Keldeo](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/647.png)
 
 ## 💡 Nội dung
-**Keldeo** (#0647 — *Colt Pokémon*, tiếng Nhật: ケルディオ) là một Pokémon hệ **Water (Nước) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen V (Unova)**.
+**Keldeo** (#0647 — *Colt Pokémon*, tiếng Nhật: *Keldeo* (ケルディオ)) là một Pokémon hệ **Water (Nước) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

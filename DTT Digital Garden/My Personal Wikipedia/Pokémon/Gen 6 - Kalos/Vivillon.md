@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0666"
   - "0666"
-  - "ビビヨン"
+  - "Viviyon"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -16,7 +16,7 @@ tags:
 ![Vivillon](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/666.png)
 
 ## 💡 Nội dung
-**Vivillon** (#0666 — *Scale Pokémon*, tiếng Nhật: ビビヨン) là một Pokémon hệ **Bug (Côn Trùng) / Flying (Bay)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Vivillon** (#0666 — *Scale Pokémon*, tiếng Nhật: *Viviyon* (ビビヨン)) là một Pokémon hệ **Bug (Côn Trùng) / Flying (Bay)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

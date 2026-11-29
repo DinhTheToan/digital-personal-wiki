@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0176"
   - "0176"
-  - "トゲチック"
+  - "Togechick"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +16,7 @@ tags:
 ![Togetic](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/176.png)
 
 ## 💡 Nội dung
-**Togetic** (#0176 — *Happiness Pokémon*, tiếng Nhật: トゲチック) là một Pokémon hệ **Fairy (Tiên) / Flying (Bay)**, được giới thiệu ở **Gen II (Johto)**.
+**Togetic** (#0176 — *Happiness Pokémon*, tiếng Nhật: *Togechick* (トゲチック)) là một Pokémon hệ **Fairy (Tiên) / Flying (Bay)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

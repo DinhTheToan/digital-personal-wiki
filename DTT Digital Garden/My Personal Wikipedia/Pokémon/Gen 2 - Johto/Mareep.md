@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0179"
   - "0179"
-  - "メリープ"
+  - "Merriep"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -15,7 +15,7 @@ tags:
 ![Mareep](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/179.png)
 
 ## 💡 Nội dung
-**Mareep** (#0179 — *Wool Pokémon*, tiếng Nhật: メリープ) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen II (Johto)**.
+**Mareep** (#0179 — *Wool Pokémon*, tiếng Nhật: *Merriep* (メリープ)) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

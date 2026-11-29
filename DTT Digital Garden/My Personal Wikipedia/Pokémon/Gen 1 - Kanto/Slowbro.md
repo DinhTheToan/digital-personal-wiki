@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0080"
   - "0080"
-  - "ヤドラン"
+  - "Yadoran"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Slowbro](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/80.png)
 
 ## 💡 Nội dung
-**Slowbro** (#0080 — *Hermit Crab Pokémon*, tiếng Nhật: ヤドラン) là một Pokémon hệ **Water (Nước) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen I (Kanto)**.
+**Slowbro** (#0080 — *Hermit Crab Pokémon*, tiếng Nhật: *Yadoran* (ヤドラン)) là một Pokémon hệ **Water (Nước) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

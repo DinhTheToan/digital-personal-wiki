@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#1013"
   - "1013"
-  - "ヤバソチャ"
+  - "Yabasocha"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Sinistcha](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1013.png)
 
 ## 💡 Nội dung
-**Sinistcha** (#1013 — *Matcha Pokémon*, tiếng Nhật: ヤバソチャ) là một Pokémon hệ **Grass (Cỏ) / Ghost (Ma)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Sinistcha** (#1013 — *Matcha Pokémon*, tiếng Nhật: *Yabasocha* (ヤバソチャ)) là một Pokémon hệ **Grass (Cỏ) / Ghost (Ma)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

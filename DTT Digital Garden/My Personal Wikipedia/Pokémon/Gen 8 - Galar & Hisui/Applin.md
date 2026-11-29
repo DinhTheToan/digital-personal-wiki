@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0840"
   - "0840"
-  - "カジッチュ"
+  - "Kajicchu"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -16,7 +16,7 @@ tags:
 ![Applin](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/840.png)
 
 ## 💡 Nội dung
-**Applin** (#0840 — *Apple Core Pokémon*, tiếng Nhật: カジッチュ) là một Pokémon hệ **Grass (Cỏ) / Dragon (Rồng)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Applin** (#0840 — *Apple Core Pokémon*, tiếng Nhật: *Kajicchu* (カジッチュ)) là một Pokémon hệ **Grass (Cỏ) / Dragon (Rồng)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

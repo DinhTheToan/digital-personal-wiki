@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0124"
   - "0124"
-  - "ルージュラ"
+  - "Rougela"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Jynx](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/124.png)
 
 ## 💡 Nội dung
-**Jynx** (#0124 — *Human Shape Pokémon*, tiếng Nhật: ルージュラ) là một Pokémon hệ **Ice (Băng) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen I (Kanto)**.
+**Jynx** (#0124 — *Human Shape Pokémon*, tiếng Nhật: *Rougela* (ルージュラ)) là một Pokémon hệ **Ice (Băng) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0433"
   - "0433"
-  - "リーシャン"
+  - "Lisyan"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +16,7 @@ tags:
 ![Chingling](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/433.png)
 
 ## 💡 Nội dung
-**Chingling** (#0433 — *Bell Pokémon*, tiếng Nhật: リーシャン) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Chingling** (#0433 — *Bell Pokémon*, tiếng Nhật: *Lisyan* (リーシャン)) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

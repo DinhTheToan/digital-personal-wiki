@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0659"
   - "0659"
-  - "ホルビー"
+  - "Horubee"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -15,7 +15,7 @@ tags:
 ![Bunnelby](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/659.png)
 
 ## 💡 Nội dung
-**Bunnelby** (#0659 — *Digging Pokémon*, tiếng Nhật: ホルビー) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Bunnelby** (#0659 — *Digging Pokémon*, tiếng Nhật: *Horubee* (ホルビー)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

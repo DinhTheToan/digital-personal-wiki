@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0693"
   - "0693"
-  - "ブロスター"
+  - "Bloster"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -15,7 +15,7 @@ tags:
 ![Clawitzer](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/693.png)
 
 ## 💡 Nội dung
-**Clawitzer** (#0693 — *Howitzer Pokémon*, tiếng Nhật: ブロスター) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Clawitzer** (#0693 — *Howitzer Pokémon*, tiếng Nhật: *Bloster* (ブロスター)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

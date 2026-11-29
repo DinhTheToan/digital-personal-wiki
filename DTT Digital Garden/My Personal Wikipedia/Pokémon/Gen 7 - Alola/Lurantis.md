@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0754"
   - "0754"
-  - "ラランテス"
+  - "Lalantes"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -15,7 +15,7 @@ tags:
 ![Lurantis](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/754.png)
 
 ## 💡 Nội dung
-**Lurantis** (#0754 — *Bloom Sickle Pokémon*, tiếng Nhật: ラランテス) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen VII (Alola)**.
+**Lurantis** (#0754 — *Bloom Sickle Pokémon*, tiếng Nhật: *Lalantes* (ラランテス)) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

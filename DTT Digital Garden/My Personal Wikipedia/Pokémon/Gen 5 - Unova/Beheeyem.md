@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0606"
   - "0606"
-  - "オーベム"
+  - "Ohbem"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Beheeyem](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/606.png)
 
 ## 💡 Nội dung
-**Beheeyem** (#0606 — *Cerebral Pokémon*, tiếng Nhật: オーベム) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen V (Unova)**.
+**Beheeyem** (#0606 — *Cerebral Pokémon*, tiếng Nhật: *Ohbem* (オーベム)) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

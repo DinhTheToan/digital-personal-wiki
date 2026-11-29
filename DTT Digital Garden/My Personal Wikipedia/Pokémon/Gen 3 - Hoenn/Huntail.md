@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0367"
   - "0367"
-  - "ハンテール"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +14,7 @@ tags:
 ![Huntail](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/367.png)
 
 ## 💡 Nội dung
-**Huntail** (#0367 — *Deep Sea Pokémon*, tiếng Nhật: ハンテール) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Huntail** (#0367 — *Deep Sea Pokémon*, tiếng Nhật: *Huntail* (ハンテール)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

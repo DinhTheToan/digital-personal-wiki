@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0686"
   - "0686"
-  - "マーイーカ"
+  - "Maaiika"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -16,7 +16,7 @@ tags:
 ![Inkay](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/686.png)
 
 ## 💡 Nội dung
-**Inkay** (#0686 — *Revolving Pokémon*, tiếng Nhật: マーイーカ) là một Pokémon hệ **Dark (Bóng Tối) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Inkay** (#0686 — *Revolving Pokémon*, tiếng Nhật: *Maaiika* (マーイーカ)) là một Pokémon hệ **Dark (Bóng Tối) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

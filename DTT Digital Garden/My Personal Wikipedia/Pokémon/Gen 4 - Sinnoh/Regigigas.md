@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0486"
   - "0486"
-  - "レジギガス"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +15,7 @@ tags:
 ![Regigigas](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/486.png)
 
 ## 💡 Nội dung
-**Regigigas** (#0486 — *Colossal Pokémon*, tiếng Nhật: レジギガス) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Regigigas** (#0486 — *Colossal Pokémon*, tiếng Nhật: *Regigigas* (レジギガス)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

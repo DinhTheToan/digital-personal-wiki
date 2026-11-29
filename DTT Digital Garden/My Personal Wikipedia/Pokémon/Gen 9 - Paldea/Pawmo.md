@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0922"
   - "0922"
-  - "パモット"
+  - "Pamot"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Pawmo](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/922.png)
 
 ## 💡 Nội dung
-**Pawmo** (#0922 — *Mouse Pokémon*, tiếng Nhật: パモット) là một Pokémon hệ **Electric (Điện) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Pawmo** (#0922 — *Mouse Pokémon*, tiếng Nhật: *Pamot* (パモット)) là một Pokémon hệ **Electric (Điện) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

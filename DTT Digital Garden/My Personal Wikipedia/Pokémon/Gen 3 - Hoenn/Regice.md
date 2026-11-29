@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0378"
   - "0378"
-  - "レジアイス"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +15,7 @@ tags:
 ![Regice](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/378.png)
 
 ## 💡 Nội dung
-**Regice** (#0378 — *Iceberg Pokémon*, tiếng Nhật: レジアイス) là một Pokémon hệ **Ice (Băng)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Regice** (#0378 — *Iceberg Pokémon*, tiếng Nhật: *Regice* (レジアイス)) là một Pokémon hệ **Ice (Băng)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

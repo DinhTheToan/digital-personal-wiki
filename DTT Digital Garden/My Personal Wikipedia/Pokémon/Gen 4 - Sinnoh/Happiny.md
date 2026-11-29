@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0440"
   - "0440"
-  - "ピンプク"
+  - "Pinpuku"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +16,7 @@ tags:
 ![Happiny](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/440.png)
 
 ## 💡 Nội dung
-**Happiny** (#0440 — *Playhouse Pokémon*, tiếng Nhật: ピンプク) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Happiny** (#0440 — *Playhouse Pokémon*, tiếng Nhật: *Pinpuku* (ピンプク)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0959"
   - "0959"
-  - "デカヌチャン"
+  - "Dekanuchan"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Tinkaton](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/959.png)
 
 ## 💡 Nội dung
-**Tinkaton** (#0959 — *Hammer Pokémon*, tiếng Nhật: デカヌチャン) là một Pokémon hệ **Fairy (Tiên) / Steel (Thép)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Tinkaton** (#0959 — *Hammer Pokémon*, tiếng Nhật: *Dekanuchan* (デカヌチャン)) là một Pokémon hệ **Fairy (Tiên) / Steel (Thép)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

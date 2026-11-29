@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0484"
   - "0484"
-  - "パルキア"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -17,7 +16,7 @@ tags:
 ![Palkia](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/484.png)
 
 ## 💡 Nội dung
-**Palkia** (#0484 — *Spatial Pokémon*, tiếng Nhật: パルキア) là một Pokémon hệ **Water (Nước) / Dragon (Rồng)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Palkia** (#0484 — *Spatial Pokémon*, tiếng Nhật: *Palkia* (パルキア)) là một Pokémon hệ **Water (Nước) / Dragon (Rồng)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0239"
   - "0239"
-  - "エレキッド"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +15,7 @@ tags:
 ![Elekid](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/239.png)
 
 ## 💡 Nội dung
-**Elekid** (#0239 — *Electric Pokémon*, tiếng Nhật: エレキッド) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen II (Johto)**.
+**Elekid** (#0239 — *Electric Pokémon*, tiếng Nhật: *Elekid* (エレキッド)) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

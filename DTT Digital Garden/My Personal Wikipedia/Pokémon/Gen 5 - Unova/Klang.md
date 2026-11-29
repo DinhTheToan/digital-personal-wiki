@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0600"
   - "0600"
-  - "ギギアル"
+  - "Gigiaru"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Klang](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/600.png)
 
 ## 💡 Nội dung
-**Klang** (#0600 — *Gear Pokémon*, tiếng Nhật: ギギアル) là một Pokémon hệ **Steel (Thép)**, được giới thiệu ở **Gen V (Unova)**.
+**Klang** (#0600 — *Gear Pokémon*, tiếng Nhật: *Gigiaru* (ギギアル)) là một Pokémon hệ **Steel (Thép)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

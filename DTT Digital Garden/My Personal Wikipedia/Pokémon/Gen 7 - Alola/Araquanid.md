@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0752"
   - "0752"
-  - "オニシズクモ"
+  - "Onishizukumo"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +16,7 @@ tags:
 ![Araquanid](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/752.png)
 
 ## 💡 Nội dung
-**Araquanid** (#0752 — *Water Bubble Pokémon*, tiếng Nhật: オニシズクモ) là một Pokémon hệ **Water (Nước) / Bug (Côn Trùng)**, được giới thiệu ở **Gen VII (Alola)**.
+**Araquanid** (#0752 — *Water Bubble Pokémon*, tiếng Nhật: *Onishizukumo* (オニシズクモ)) là một Pokémon hệ **Water (Nước) / Bug (Côn Trùng)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

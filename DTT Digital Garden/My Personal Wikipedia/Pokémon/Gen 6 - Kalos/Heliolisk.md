@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0695"
   - "0695"
-  - "エレザード"
+  - "Elezard"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -16,7 +16,7 @@ tags:
 ![Heliolisk](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/695.png)
 
 ## 💡 Nội dung
-**Heliolisk** (#0695 — *Generator Pokémon*, tiếng Nhật: エレザード) là một Pokémon hệ **Electric (Điện) / Normal (Thường)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Heliolisk** (#0695 — *Generator Pokémon*, tiếng Nhật: *Elezard* (エレザード)) là một Pokémon hệ **Electric (Điện) / Normal (Thường)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

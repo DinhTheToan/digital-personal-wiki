@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0929"
   - "0929"
-  - "オリーニョ"
+  - "Olinyo"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Dolliv](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/929.png)
 
 ## 💡 Nội dung
-**Dolliv** (#0929 — *Olive Pokémon*, tiếng Nhật: オリーニョ) là một Pokémon hệ **Grass (Cỏ) / Normal (Thường)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Dolliv** (#0929 — *Olive Pokémon*, tiếng Nhật: *Olinyo* (オリーニョ)) là một Pokémon hệ **Grass (Cỏ) / Normal (Thường)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#1001"
   - "1001"
-  - "チオンジェン"
+  - "Chionjen"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -17,7 +17,7 @@ tags:
 ![Wo-Chien](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1001.png)
 
 ## 💡 Nội dung
-**Wo-Chien** (#1001 — *Ruinous Pokémon*, tiếng Nhật: チオンジェン) là một Pokémon hệ **Dark (Bóng Tối) / Grass (Cỏ)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Wo-Chien** (#1001 — *Ruinous Pokémon*, tiếng Nhật: *Chionjen* (チオンジェン)) là một Pokémon hệ **Dark (Bóng Tối) / Grass (Cỏ)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

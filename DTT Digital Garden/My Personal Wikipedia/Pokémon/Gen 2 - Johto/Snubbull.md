@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0209"
   - "0209"
-  - "ブルー"
+  - "Bulu"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -15,7 +15,7 @@ tags:
 ![Snubbull](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/209.png)
 
 ## 💡 Nội dung
-**Snubbull** (#0209 — *Fairy Pokémon*, tiếng Nhật: ブルー) là một Pokémon hệ **Fairy (Tiên)**, được giới thiệu ở **Gen II (Johto)**.
+**Snubbull** (#0209 — *Fairy Pokémon*, tiếng Nhật: *Bulu* (ブルー)) là một Pokémon hệ **Fairy (Tiên)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

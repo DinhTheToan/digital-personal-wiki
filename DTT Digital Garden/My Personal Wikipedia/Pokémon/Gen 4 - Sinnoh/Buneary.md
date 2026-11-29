@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0427"
   - "0427"
-  - "ミミロル"
+  - "Mimirol"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -15,7 +15,7 @@ tags:
 ![Buneary](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/427.png)
 
 ## 💡 Nội dung
-**Buneary** (#0427 — *Rabbit Pokémon*, tiếng Nhật: ミミロル) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Buneary** (#0427 — *Rabbit Pokémon*, tiếng Nhật: *Mimirol* (ミミロル)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

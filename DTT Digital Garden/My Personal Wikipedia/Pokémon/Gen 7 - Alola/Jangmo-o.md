@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0782"
   - "0782"
-  - "ジャラコ"
+  - "Jyarako"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -15,7 +15,7 @@ tags:
 ![Jangmo-o](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/782.png)
 
 ## 💡 Nội dung
-**Jangmo-o** (#0782 — *Scaly Pokémon*, tiếng Nhật: ジャラコ) là một Pokémon hệ **Dragon (Rồng)**, được giới thiệu ở **Gen VII (Alola)**.
+**Jangmo-o** (#0782 — *Scaly Pokémon*, tiếng Nhật: *Jyarako* (ジャラコ)) là một Pokémon hệ **Dragon (Rồng)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#1022"
   - "1022"
-  - "テツノイワオ"
+  - "Tetsunoiwao"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Iron Boulder](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1022.png)
 
 ## 💡 Nội dung
-**Iron Boulder** (#1022 — *Paradox Pokémon*, tiếng Nhật: テツノイワオ) là một Pokémon hệ **Rock (Đá) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Iron Boulder** (#1022 — *Paradox Pokémon*, tiếng Nhật: *Tetsunoiwao* (テツノイワオ)) là một Pokémon hệ **Rock (Đá) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

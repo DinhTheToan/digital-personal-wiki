@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0884"
   - "0884"
-  - "ジュラルドン"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -16,7 +15,7 @@ tags:
 ![Duraludon](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/884.png)
 
 ## 💡 Nội dung
-**Duraludon** (#0884 — *Alloy Pokémon*, tiếng Nhật: ジュラルドン) là một Pokémon hệ **Steel (Thép) / Dragon (Rồng)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Duraludon** (#0884 — *Alloy Pokémon*, tiếng Nhật: *Duraludon* (ジュラルドン)) là một Pokémon hệ **Steel (Thép) / Dragon (Rồng)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

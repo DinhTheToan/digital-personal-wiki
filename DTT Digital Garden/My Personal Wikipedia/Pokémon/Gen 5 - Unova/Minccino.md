@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0572"
   - "0572"
-  - "チラーミィ"
+  - "Chillarmy"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Minccino](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/572.png)
 
 ## 💡 Nội dung
-**Minccino** (#0572 — *Chinchilla Pokémon*, tiếng Nhật: チラーミィ) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen V (Unova)**.
+**Minccino** (#0572 — *Chinchilla Pokémon*, tiếng Nhật: *Chillarmy* (チラーミィ)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

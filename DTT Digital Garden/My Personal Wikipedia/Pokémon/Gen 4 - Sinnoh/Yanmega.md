@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0469"
   - "0469"
-  - "メガヤンマ"
+  - "Megayanma"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +16,7 @@ tags:
 ![Yanmega](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/469.png)
 
 ## 💡 Nội dung
-**Yanmega** (#0469 — *Ogre Darner Pokémon*, tiếng Nhật: メガヤンマ) là một Pokémon hệ **Bug (Côn Trùng) / Flying (Bay)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Yanmega** (#0469 — *Ogre Darner Pokémon*, tiếng Nhật: *Megayanma* (メガヤンマ)) là một Pokémon hệ **Bug (Côn Trùng) / Flying (Bay)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

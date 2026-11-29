@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0071"
   - "0071"
-  - "ウツボット"
+  - "Utsubot"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Victreebel](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/71.png)
 
 ## 💡 Nội dung
-**Victreebel** (#0071 — *Flycatcher Pokémon*, tiếng Nhật: ウツボット) là một Pokémon hệ **Grass (Cỏ) / Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
+**Victreebel** (#0071 — *Flycatcher Pokémon*, tiếng Nhật: *Utsubot* (ウツボット)) là một Pokémon hệ **Grass (Cỏ) / Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0278"
   - "0278"
-  - "キャモメ"
+  - "Camome"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +16,7 @@ tags:
 ![Wingull](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/278.png)
 
 ## 💡 Nội dung
-**Wingull** (#0278 — *Seagull Pokémon*, tiếng Nhật: キャモメ) là một Pokémon hệ **Water (Nước) / Flying (Bay)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Wingull** (#0278 — *Seagull Pokémon*, tiếng Nhật: *Camome* (キャモメ)) là một Pokémon hệ **Water (Nước) / Flying (Bay)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

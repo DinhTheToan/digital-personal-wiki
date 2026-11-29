@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0656"
   - "0656"
-  - "ケロマツ"
+  - "Keromatsu"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -16,7 +16,7 @@ tags:
 ![Froakie](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/656.png)
 
 ## 💡 Nội dung
-**Froakie** (#0656 — *Bubble Frog Pokémon*, tiếng Nhật: ケロマツ) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Froakie** (#0656 — *Bubble Frog Pokémon*, tiếng Nhật: *Keromatsu* (ケロマツ)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

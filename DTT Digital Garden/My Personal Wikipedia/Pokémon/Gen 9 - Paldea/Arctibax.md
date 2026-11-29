@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0997"
   - "0997"
-  - "セゴール"
+  - "Segohru"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Arctibax](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/997.png)
 
 ## 💡 Nội dung
-**Arctibax** (#0997 — *Ice Fin Pokémon*, tiếng Nhật: セゴール) là một Pokémon hệ **Dragon (Rồng) / Ice (Băng)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Arctibax** (#0997 — *Ice Fin Pokémon*, tiếng Nhật: *Segohru* (セゴール)) là một Pokémon hệ **Dragon (Rồng) / Ice (Băng)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

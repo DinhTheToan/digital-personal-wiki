@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0483"
   - "0483"
-  - "ディアルガ"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -17,7 +16,7 @@ tags:
 ![Dialga](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/483.png)
 
 ## 💡 Nội dung
-**Dialga** (#0483 — *Temporal Pokémon*, tiếng Nhật: ディアルガ) là một Pokémon hệ **Steel (Thép) / Dragon (Rồng)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Dialga** (#0483 — *Temporal Pokémon*, tiếng Nhật: *Dialga* (ディアルガ)) là một Pokémon hệ **Steel (Thép) / Dragon (Rồng)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

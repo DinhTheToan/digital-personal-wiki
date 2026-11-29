@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0653"
   - "0653"
-  - "フォッコ"
+  - "Fokko"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -16,7 +16,7 @@ tags:
 ![Fennekin](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/653.png)
 
 ## 💡 Nội dung
-**Fennekin** (#0653 — *Fox Pokémon*, tiếng Nhật: フォッコ) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Fennekin** (#0653 — *Fox Pokémon*, tiếng Nhật: *Fokko* (フォッコ)) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

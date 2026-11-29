@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0614"
   - "0614"
-  - "ツンベアー"
+  - "Tunbear"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Beartic](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/614.png)
 
 ## 💡 Nội dung
-**Beartic** (#0614 — *Freezing Pokémon*, tiếng Nhật: ツンベアー) là một Pokémon hệ **Ice (Băng)**, được giới thiệu ở **Gen V (Unova)**.
+**Beartic** (#0614 — *Freezing Pokémon*, tiếng Nhật: *Tunbear* (ツンベアー)) là một Pokémon hệ **Ice (Băng)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

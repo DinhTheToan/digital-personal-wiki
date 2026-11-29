@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0651"
   - "0651"
-  - "ハリボーグ"
+  - "Hariborg"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -15,7 +15,7 @@ tags:
 ![Quilladin](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/651.png)
 
 ## 💡 Nội dung
-**Quilladin** (#0651 — *Spiny Armor Pokémon*, tiếng Nhật: ハリボーグ) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Quilladin** (#0651 — *Spiny Armor Pokémon*, tiếng Nhật: *Hariborg* (ハリボーグ)) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

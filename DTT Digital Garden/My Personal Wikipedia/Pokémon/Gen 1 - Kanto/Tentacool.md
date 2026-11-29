@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0072"
   - "0072"
-  - "メノクラゲ"
+  - "Menokurage"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Tentacool](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/72.png)
 
 ## 💡 Nội dung
-**Tentacool** (#0072 — *Jellyfish Pokémon*, tiếng Nhật: メノクラゲ) là một Pokémon hệ **Water (Nước) / Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
+**Tentacool** (#0072 — *Jellyfish Pokémon*, tiếng Nhật: *Menokurage* (メノクラゲ)) là một Pokémon hệ **Water (Nước) / Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

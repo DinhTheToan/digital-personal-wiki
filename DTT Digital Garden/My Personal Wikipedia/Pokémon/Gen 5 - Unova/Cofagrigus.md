@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0563"
   - "0563"
-  - "デスカーン"
+  - "Desukarn"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Cofagrigus](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/563.png)
 
 ## 💡 Nội dung
-**Cofagrigus** (#0563 — *Coffin Pokémon*, tiếng Nhật: デスカーン) là một Pokémon hệ **Ghost (Ma)**, được giới thiệu ở **Gen V (Unova)**.
+**Cofagrigus** (#0563 — *Coffin Pokémon*, tiếng Nhật: *Desukarn* (デスカーン)) là một Pokémon hệ **Ghost (Ma)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

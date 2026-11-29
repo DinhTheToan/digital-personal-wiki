@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0709"
   - "0709"
-  - "オーロット"
+  - "Ohrot"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -16,7 +16,7 @@ tags:
 ![Trevenant](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/709.png)
 
 ## 💡 Nội dung
-**Trevenant** (#0709 — *Elder Tree Pokémon*, tiếng Nhật: オーロット) là một Pokémon hệ **Ghost (Ma) / Grass (Cỏ)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Trevenant** (#0709 — *Elder Tree Pokémon*, tiếng Nhật: *Ohrot* (オーロット)) là một Pokémon hệ **Ghost (Ma) / Grass (Cỏ)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

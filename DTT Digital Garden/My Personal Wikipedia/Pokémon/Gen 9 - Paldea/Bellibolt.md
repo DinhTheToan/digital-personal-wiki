@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0939"
   - "0939"
-  - "ハラバリー"
+  - "Harabarie"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -15,7 +15,7 @@ tags:
 ![Bellibolt](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/939.png)
 
 ## 💡 Nội dung
-**Bellibolt** (#0939 — *EleFrog Pokémon*, tiếng Nhật: ハラバリー) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Bellibolt** (#0939 — *EleFrog Pokémon*, tiếng Nhật: *Harabarie* (ハラバリー)) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

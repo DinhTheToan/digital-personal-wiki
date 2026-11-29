@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0410"
   - "0410"
-  - "タテトプス"
+  - "Tatetops"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +16,7 @@ tags:
 ![Shieldon](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/410.png)
 
 ## 💡 Nội dung
-**Shieldon** (#0410 — *Shield Pokémon*, tiếng Nhật: タテトプス) là một Pokémon hệ **Rock (Đá) / Steel (Thép)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Shieldon** (#0410 — *Shield Pokémon*, tiếng Nhật: *Tatetops* (タテトプス)) là một Pokémon hệ **Rock (Đá) / Steel (Thép)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0111"
   - "0111"
-  - "サイホーン"
+  - "Sihorn"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Rhyhorn](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/111.png)
 
 ## 💡 Nội dung
-**Rhyhorn** (#0111 — *Spikes Pokémon*, tiếng Nhật: サイホーン) là một Pokémon hệ **Ground (Đất) / Rock (Đá)**, được giới thiệu ở **Gen I (Kanto)**.
+**Rhyhorn** (#0111 — *Spikes Pokémon*, tiếng Nhật: *Sihorn* (サイホーン)) là một Pokémon hệ **Ground (Đất) / Rock (Đá)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0862"
   - "0862"
-  - "タチフサグマ"
+  - "Tachifusaguma"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -16,7 +16,7 @@ tags:
 ![Obstagoon](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/862.png)
 
 ## 💡 Nội dung
-**Obstagoon** (#0862 — *Blocking Pokémon*, tiếng Nhật: タチフサグマ) là một Pokémon hệ **Dark (Bóng Tối) / Normal (Thường)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Obstagoon** (#0862 — *Blocking Pokémon*, tiếng Nhật: *Tachifusaguma* (タチフサグマ)) là một Pokémon hệ **Dark (Bóng Tối) / Normal (Thường)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0275"
   - "0275"
-  - "ダーテング"
+  - "Dirteng"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +16,7 @@ tags:
 ![Shiftry](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/275.png)
 
 ## 💡 Nội dung
-**Shiftry** (#0275 — *Wicked Pokémon*, tiếng Nhật: ダーテング) là một Pokémon hệ **Grass (Cỏ) / Dark (Bóng Tối)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Shiftry** (#0275 — *Wicked Pokémon*, tiếng Nhật: *Dirteng* (ダーテング)) là một Pokémon hệ **Grass (Cỏ) / Dark (Bóng Tối)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

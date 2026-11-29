@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0657"
   - "0657"
-  - "ゲコガシラ"
+  - "Gekogashira"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -15,7 +15,7 @@ tags:
 ![Frogadier](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/657.png)
 
 ## 💡 Nội dung
-**Frogadier** (#0657 — *Bubble Frog Pokémon*, tiếng Nhật: ゲコガシラ) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Frogadier** (#0657 — *Bubble Frog Pokémon*, tiếng Nhật: *Gekogashira* (ゲコガシラ)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

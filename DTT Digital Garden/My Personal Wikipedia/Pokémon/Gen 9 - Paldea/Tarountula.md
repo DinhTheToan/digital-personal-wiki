@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0917"
   - "0917"
-  - "タマンチュラ"
+  - "Tamantula"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -15,7 +15,7 @@ tags:
 ![Tarountula](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/917.png)
 
 ## 💡 Nội dung
-**Tarountula** (#0917 — *String Ball Pokémon*, tiếng Nhật: タマンチュラ) là một Pokémon hệ **Bug (Côn Trùng)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Tarountula** (#0917 — *String Ball Pokémon*, tiếng Nhật: *Tamantula* (タマンチュラ)) là một Pokémon hệ **Bug (Côn Trùng)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0908"
   - "0908"
-  - "マスカーニャ"
+  - "Masquernya"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Meowscarada](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/908.png)
 
 ## 💡 Nội dung
-**Meowscarada** (#0908 — *Magician Pokémon*, tiếng Nhật: マスカーニャ) là một Pokémon hệ **Grass (Cỏ) / Dark (Bóng Tối)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Meowscarada** (#0908 — *Magician Pokémon*, tiếng Nhật: *Masquernya* (マスカーニャ)) là một Pokémon hệ **Grass (Cỏ) / Dark (Bóng Tối)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

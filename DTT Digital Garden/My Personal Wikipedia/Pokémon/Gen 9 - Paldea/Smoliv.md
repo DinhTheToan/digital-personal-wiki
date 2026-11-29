@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0928"
   - "0928"
-  - "ミニーブ"
+  - "Minive"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Smoliv](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/928.png)
 
 ## 💡 Nội dung
-**Smoliv** (#0928 — *Olive Pokémon*, tiếng Nhật: ミニーブ) là một Pokémon hệ **Grass (Cỏ) / Normal (Thường)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Smoliv** (#0928 — *Olive Pokémon*, tiếng Nhật: *Minive* (ミニーブ)) là một Pokémon hệ **Grass (Cỏ) / Normal (Thường)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

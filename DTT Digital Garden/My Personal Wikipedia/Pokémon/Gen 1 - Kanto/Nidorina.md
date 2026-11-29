@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0030"
   - "0030"
-  - "ニドリーナ"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +14,7 @@ tags:
 ![Nidorina](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/30.png)
 
 ## 💡 Nội dung
-**Nidorina** (#0030 — *Poison Pin Pokémon*, tiếng Nhật: ニドリーナ) là một Pokémon hệ **Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
+**Nidorina** (#0030 — *Poison Pin Pokémon*, tiếng Nhật: *Nidorina* (ニドリーナ)) là một Pokémon hệ **Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

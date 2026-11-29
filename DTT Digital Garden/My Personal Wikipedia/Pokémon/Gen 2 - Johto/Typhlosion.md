@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0157"
   - "0157"
-  - "バクフーン"
+  - "Bakphoon"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -15,7 +15,7 @@ tags:
 ![Typhlosion](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/157.png)
 
 ## 💡 Nội dung
-**Typhlosion** (#0157 — *Volcano Pokémon*, tiếng Nhật: バクフーン) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen II (Johto)**.
+**Typhlosion** (#0157 — *Volcano Pokémon*, tiếng Nhật: *Bakphoon* (バクフーン)) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

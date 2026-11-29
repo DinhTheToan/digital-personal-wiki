@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0409"
   - "0409"
-  - "ラムパルド"
+  - "Rampald"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -15,7 +15,7 @@ tags:
 ![Rampardos](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/409.png)
 
 ## 💡 Nội dung
-**Rampardos** (#0409 — *Head Butt Pokémon*, tiếng Nhật: ラムパルド) là một Pokémon hệ **Rock (Đá)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Rampardos** (#0409 — *Head Butt Pokémon*, tiếng Nhật: *Rampald* (ラムパルド)) là một Pokémon hệ **Rock (Đá)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0853"
   - "0853"
-  - "オトスパス"
+  - "Otosupus"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -15,7 +15,7 @@ tags:
 ![Grapploct](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/853.png)
 
 ## 💡 Nội dung
-**Grapploct** (#0853 — *Jujitsu Pokémon*, tiếng Nhật: オトスパス) là một Pokémon hệ **Fighting (Giác Đấu)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Grapploct** (#0853 — *Jujitsu Pokémon*, tiếng Nhật: *Otosupus* (オトスパス)) là một Pokémon hệ **Fighting (Giác Đấu)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

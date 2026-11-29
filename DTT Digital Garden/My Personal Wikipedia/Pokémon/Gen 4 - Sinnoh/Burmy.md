@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0412"
   - "0412"
-  - "ミノムッチ"
+  - "Minomucchi"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -15,7 +15,7 @@ tags:
 ![Burmy](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/412.png)
 
 ## 💡 Nội dung
-**Burmy** (#0412 — *Bagworm Pokémon*, tiếng Nhật: ミノムッチ) là một Pokémon hệ **Bug (Côn Trùng)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Burmy** (#0412 — *Bagworm Pokémon*, tiếng Nhật: *Minomucchi* (ミノムッチ)) là một Pokémon hệ **Bug (Côn Trùng)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

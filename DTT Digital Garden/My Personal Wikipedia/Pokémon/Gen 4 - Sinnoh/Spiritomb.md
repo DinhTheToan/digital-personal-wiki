@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0442"
   - "0442"
-  - "ミカルゲ"
+  - "Mikaruge"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +16,7 @@ tags:
 ![Spiritomb](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/442.png)
 
 ## 💡 Nội dung
-**Spiritomb** (#0442 — *Forbidden Pokémon*, tiếng Nhật: ミカルゲ) là một Pokémon hệ **Ghost (Ma) / Dark (Bóng Tối)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Spiritomb** (#0442 — *Forbidden Pokémon*, tiếng Nhật: *Mikaruge* (ミカルゲ)) là một Pokémon hệ **Ghost (Ma) / Dark (Bóng Tối)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

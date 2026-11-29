@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0194"
   - "0194"
-  - "ウパー"
+  - "Upah"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +16,7 @@ tags:
 ![Wooper](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/194.png)
 
 ## 💡 Nội dung
-**Wooper** (#0194 — *Water Fish Pokémon*, tiếng Nhật: ウパー) là một Pokémon hệ **Water (Nước) / Ground (Đất)**, được giới thiệu ở **Gen II (Johto)**.
+**Wooper** (#0194 — *Water Fish Pokémon*, tiếng Nhật: *Upah* (ウパー)) là một Pokémon hệ **Water (Nước) / Ground (Đất)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

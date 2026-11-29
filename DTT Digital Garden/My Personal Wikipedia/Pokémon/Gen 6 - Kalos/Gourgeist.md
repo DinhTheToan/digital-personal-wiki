@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0711"
   - "0711"
-  - "パンプジン"
+  - "Pumpjin"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -16,7 +16,7 @@ tags:
 ![Gourgeist](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/711.png)
 
 ## 💡 Nội dung
-**Gourgeist** (#0711 — *Pumpkin Pokémon*, tiếng Nhật: パンプジン) là một Pokémon hệ **Ghost (Ma) / Grass (Cỏ)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Gourgeist** (#0711 — *Pumpkin Pokémon*, tiếng Nhật: *Pumpjin* (パンプジン)) là một Pokémon hệ **Ghost (Ma) / Grass (Cỏ)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0477"
   - "0477"
-  - "ヨノワール"
+  - "Yonoir"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -15,7 +15,7 @@ tags:
 ![Dusknoir](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/477.png)
 
 ## 💡 Nội dung
-**Dusknoir** (#0477 — *Gripper Pokémon*, tiếng Nhật: ヨノワール) là một Pokémon hệ **Ghost (Ma)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Dusknoir** (#0477 — *Gripper Pokémon*, tiếng Nhật: *Yonoir* (ヨノワール)) là một Pokémon hệ **Ghost (Ma)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0809"
   - "0809"
-  - "メルメタル"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +15,7 @@ tags:
 ![Melmetal](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/809.png)
 
 ## 💡 Nội dung
-**Melmetal** (#0809 — *Hex Nut Pokémon*, tiếng Nhật: メルメタル) là một Pokémon hệ **Steel (Thép)**, được giới thiệu ở **Gen VII (Alola)**.
+**Melmetal** (#0809 — *Hex Nut Pokémon*, tiếng Nhật: *Melmetal* (メルメタル)) là một Pokémon hệ **Steel (Thép)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

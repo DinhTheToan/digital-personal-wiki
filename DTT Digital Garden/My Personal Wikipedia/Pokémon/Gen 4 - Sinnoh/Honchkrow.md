@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0430"
   - "0430"
-  - "ドンカラス"
+  - "Dongkarasu"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +16,7 @@ tags:
 ![Honchkrow](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/430.png)
 
 ## 💡 Nội dung
-**Honchkrow** (#0430 — *Big Boss Pokémon*, tiếng Nhật: ドンカラス) là một Pokémon hệ **Dark (Bóng Tối) / Flying (Bay)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Honchkrow** (#0430 — *Big Boss Pokémon*, tiếng Nhật: *Dongkarasu* (ドンカラス)) là một Pokémon hệ **Dark (Bóng Tối) / Flying (Bay)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

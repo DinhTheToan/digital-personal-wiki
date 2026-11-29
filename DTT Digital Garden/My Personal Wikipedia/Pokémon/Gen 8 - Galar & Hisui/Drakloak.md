@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0886"
   - "0886"
-  - "ドロンチ"
+  - "Doronch"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -16,7 +16,7 @@ tags:
 ![Drakloak](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/886.png)
 
 ## 💡 Nội dung
-**Drakloak** (#0886 — *Caretaker Pokémon*, tiếng Nhật: ドロンチ) là một Pokémon hệ **Dragon (Rồng) / Ghost (Ma)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Drakloak** (#0886 — *Caretaker Pokémon*, tiếng Nhật: *Doronch* (ドロンチ)) là một Pokémon hệ **Dragon (Rồng) / Ghost (Ma)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0041"
   - "0041"
-  - "ズバット"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +15,7 @@ tags:
 ![Zubat](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/41.png)
 
 ## 💡 Nội dung
-**Zubat** (#0041 — *Bat Pokémon*, tiếng Nhật: ズバット) là một Pokémon hệ **Poison (Độc) / Flying (Bay)**, được giới thiệu ở **Gen I (Kanto)**.
+**Zubat** (#0041 — *Bat Pokémon*, tiếng Nhật: *Zubat* (ズバット)) là một Pokémon hệ **Poison (Độc) / Flying (Bay)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

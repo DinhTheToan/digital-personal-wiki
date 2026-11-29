@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0508"
   - "0508"
-  - "ムーランド"
+  - "Mooland"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Stoutland](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/508.png)
 
 ## 💡 Nội dung
-**Stoutland** (#0508 — *Big-Hearted Pokémon*, tiếng Nhật: ムーランド) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen V (Unova)**.
+**Stoutland** (#0508 — *Big-Hearted Pokémon*, tiếng Nhật: *Mooland* (ムーランド)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

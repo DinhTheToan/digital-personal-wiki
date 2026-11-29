@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0536"
   - "0536"
-  - "ガマガル"
+  - "Gamagaru"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Palpitoad](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/536.png)
 
 ## 💡 Nội dung
-**Palpitoad** (#0536 — *Vibration Pokémon*, tiếng Nhật: ガマガル) là một Pokémon hệ **Water (Nước) / Ground (Đất)**, được giới thiệu ở **Gen V (Unova)**.
+**Palpitoad** (#0536 — *Vibration Pokémon*, tiếng Nhật: *Gamagaru* (ガマガル)) là một Pokémon hệ **Water (Nước) / Ground (Đất)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0510"
   - "0510"
-  - "レパルダス"
+  - "Lepardas"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Liepard](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/510.png)
 
 ## 💡 Nội dung
-**Liepard** (#0510 — *Cruel Pokémon*, tiếng Nhật: レパルダス) là một Pokémon hệ **Dark (Bóng Tối)**, được giới thiệu ở **Gen V (Unova)**.
+**Liepard** (#0510 — *Cruel Pokémon*, tiếng Nhật: *Lepardas* (レパルダス)) là một Pokémon hệ **Dark (Bóng Tối)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

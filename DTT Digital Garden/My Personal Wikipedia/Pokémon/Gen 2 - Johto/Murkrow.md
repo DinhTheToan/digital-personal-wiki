@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0198"
   - "0198"
-  - "ヤミカラス"
+  - "Yamikarasu"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +16,7 @@ tags:
 ![Murkrow](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/198.png)
 
 ## 💡 Nội dung
-**Murkrow** (#0198 — *Darkness Pokémon*, tiếng Nhật: ヤミカラス) là một Pokémon hệ **Dark (Bóng Tối) / Flying (Bay)**, được giới thiệu ở **Gen II (Johto)**.
+**Murkrow** (#0198 — *Darkness Pokémon*, tiếng Nhật: *Yamikarasu* (ヤミカラス)) là một Pokémon hệ **Dark (Bóng Tối) / Flying (Bay)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

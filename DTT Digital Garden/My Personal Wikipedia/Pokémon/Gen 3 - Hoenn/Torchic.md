@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0255"
   - "0255"
-  - "アチャモ"
+  - "Achamo"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +16,7 @@ tags:
 ![Torchic](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/255.png)
 
 ## 💡 Nội dung
-**Torchic** (#0255 — *Chick Pokémon*, tiếng Nhật: アチャモ) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Torchic** (#0255 — *Chick Pokémon*, tiếng Nhật: *Achamo* (アチャモ)) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

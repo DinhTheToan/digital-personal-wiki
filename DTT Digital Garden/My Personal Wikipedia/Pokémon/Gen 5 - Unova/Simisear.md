@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0514"
   - "0514"
-  - "バオッキー"
+  - "Baokkie"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Simisear](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/514.png)
 
 ## 💡 Nội dung
-**Simisear** (#0514 — *Ember Pokémon*, tiếng Nhật: バオッキー) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen V (Unova)**.
+**Simisear** (#0514 — *Ember Pokémon*, tiếng Nhật: *Baokkie* (バオッキー)) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

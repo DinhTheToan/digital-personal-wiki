@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0679"
   - "0679"
-  - "ヒトツキ"
+  - "Hitotsuki"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -16,7 +16,7 @@ tags:
 ![Honedge](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/679.png)
 
 ## 💡 Nội dung
-**Honedge** (#0679 — *Sword Pokémon*, tiếng Nhật: ヒトツキ) là một Pokémon hệ **Steel (Thép) / Ghost (Ma)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Honedge** (#0679 — *Sword Pokémon*, tiếng Nhật: *Hitotsuki* (ヒトツキ)) là một Pokémon hệ **Steel (Thép) / Ghost (Ma)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

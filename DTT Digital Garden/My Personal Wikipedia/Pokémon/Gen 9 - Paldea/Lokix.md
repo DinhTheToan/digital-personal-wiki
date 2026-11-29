@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0920"
   - "0920"
-  - "エクスレッグ"
+  - "Exleg"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Lokix](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/920.png)
 
 ## 💡 Nội dung
-**Lokix** (#0920 — *Grasshopper Pokémon*, tiếng Nhật: エクスレッグ) là một Pokémon hệ **Bug (Côn Trùng) / Dark (Bóng Tối)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Lokix** (#0920 — *Grasshopper Pokémon*, tiếng Nhật: *Exleg* (エクスレッグ)) là một Pokémon hệ **Bug (Côn Trùng) / Dark (Bóng Tối)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

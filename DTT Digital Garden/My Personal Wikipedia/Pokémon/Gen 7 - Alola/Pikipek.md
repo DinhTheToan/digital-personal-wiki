@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0731"
   - "0731"
-  - "ツツケラ"
+  - "Tsutsukera"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +16,7 @@ tags:
 ![Pikipek](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/731.png)
 
 ## 💡 Nội dung
-**Pikipek** (#0731 — *Woodpecker Pokémon*, tiếng Nhật: ツツケラ) là một Pokémon hệ **Normal (Thường) / Flying (Bay)**, được giới thiệu ở **Gen VII (Alola)**.
+**Pikipek** (#0731 — *Woodpecker Pokémon*, tiếng Nhật: *Tsutsukera* (ツツケラ)) là một Pokémon hệ **Normal (Thường) / Flying (Bay)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

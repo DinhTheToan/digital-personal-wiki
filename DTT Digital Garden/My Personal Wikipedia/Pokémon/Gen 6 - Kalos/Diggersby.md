@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0660"
   - "0660"
-  - "ホルード"
+  - "Horudo"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -16,7 +16,7 @@ tags:
 ![Diggersby](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/660.png)
 
 ## 💡 Nội dung
-**Diggersby** (#0660 — *Digging Pokémon*, tiếng Nhật: ホルード) là một Pokémon hệ **Normal (Thường) / Ground (Đất)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Diggersby** (#0660 — *Digging Pokémon*, tiếng Nhật: *Horudo* (ホルード)) là một Pokémon hệ **Normal (Thường) / Ground (Đất)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

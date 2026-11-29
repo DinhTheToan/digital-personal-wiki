@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0624"
   - "0624"
-  - "コマタナ"
+  - "Komatana"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Pawniard](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/624.png)
 
 ## 💡 Nội dung
-**Pawniard** (#0624 — *Sharp Blade Pokémon*, tiếng Nhật: コマタナ) là một Pokémon hệ **Dark (Bóng Tối) / Steel (Thép)**, được giới thiệu ở **Gen V (Unova)**.
+**Pawniard** (#0624 — *Sharp Blade Pokémon*, tiếng Nhật: *Komatana* (コマタナ)) là một Pokémon hệ **Dark (Bóng Tối) / Steel (Thép)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

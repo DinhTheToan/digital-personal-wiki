@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0511"
   - "0511"
-  - "ヤナップ"
+  - "Yanappu"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Pansage](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/511.png)
 
 ## 💡 Nội dung
-**Pansage** (#0511 — *Grass Monkey Pokémon*, tiếng Nhật: ヤナップ) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen V (Unova)**.
+**Pansage** (#0511 — *Grass Monkey Pokémon*, tiếng Nhật: *Yanappu* (ヤナップ)) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

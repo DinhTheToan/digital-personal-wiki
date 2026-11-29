@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0538"
   - "0538"
-  - "ナゲキ"
+  - "Nageki"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Throh](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/538.png)
 
 ## 💡 Nội dung
-**Throh** (#0538 — *Judo Pokémon*, tiếng Nhật: ナゲキ) là một Pokémon hệ **Fighting (Giác Đấu)**, được giới thiệu ở **Gen V (Unova)**.
+**Throh** (#0538 — *Judo Pokémon*, tiếng Nhật: *Nageki* (ナゲキ)) là một Pokémon hệ **Fighting (Giác Đấu)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

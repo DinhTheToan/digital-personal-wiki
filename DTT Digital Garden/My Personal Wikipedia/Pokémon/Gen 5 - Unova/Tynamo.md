@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0602"
   - "0602"
-  - "シビシラス"
+  - "Shibishirasu"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Tynamo](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/602.png)
 
 ## 💡 Nội dung
-**Tynamo** (#0602 — *EleFish Pokémon*, tiếng Nhật: シビシラス) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen V (Unova)**.
+**Tynamo** (#0602 — *EleFish Pokémon*, tiếng Nhật: *Shibishirasu* (シビシラス)) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

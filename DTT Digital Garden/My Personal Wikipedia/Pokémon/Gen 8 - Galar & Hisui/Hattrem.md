@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0857"
   - "0857"
-  - "テブリム"
+  - "Tebrim"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -15,7 +15,7 @@ tags:
 ![Hattrem](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/857.png)
 
 ## 💡 Nội dung
-**Hattrem** (#0857 — *Serene Pokémon*, tiếng Nhật: テブリム) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Hattrem** (#0857 — *Serene Pokémon*, tiếng Nhật: *Tebrim* (テブリム)) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

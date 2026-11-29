@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0612"
   - "0612"
-  - "オノノクス"
+  - "Ononokus"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Haxorus](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/612.png)
 
 ## 💡 Nội dung
-**Haxorus** (#0612 — *Axe Jaw Pokémon*, tiếng Nhật: オノノクス) là một Pokémon hệ **Dragon (Rồng)**, được giới thiệu ở **Gen V (Unova)**.
+**Haxorus** (#0612 — *Axe Jaw Pokémon*, tiếng Nhật: *Ononokus* (オノノクス)) là một Pokémon hệ **Dragon (Rồng)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

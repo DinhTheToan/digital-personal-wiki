@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0434"
   - "0434"
-  - "スカンプー"
+  - "Skunpuu"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +16,7 @@ tags:
 ![Stunky](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/434.png)
 
 ## 💡 Nội dung
-**Stunky** (#0434 — *Skunk Pokémon*, tiếng Nhật: スカンプー) là một Pokémon hệ **Poison (Độc) / Dark (Bóng Tối)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Stunky** (#0434 — *Skunk Pokémon*, tiếng Nhật: *Skunpuu* (スカンプー)) là một Pokémon hệ **Poison (Độc) / Dark (Bóng Tối)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0764"
   - "0764"
-  - "キュワワー"
+  - "Cuwawa"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -15,7 +15,7 @@ tags:
 ![Comfey](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/764.png)
 
 ## 💡 Nội dung
-**Comfey** (#0764 — *Posy Picker Pokémon*, tiếng Nhật: キュワワー) là một Pokémon hệ **Fairy (Tiên)**, được giới thiệu ở **Gen VII (Alola)**.
+**Comfey** (#0764 — *Posy Picker Pokémon*, tiếng Nhật: *Cuwawa* (キュワワー)) là một Pokémon hệ **Fairy (Tiên)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

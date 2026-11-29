@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0361"
   - "0361"
-  - "ユキワラシ"
+  - "Yukiwarashi"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +15,7 @@ tags:
 ![Snorunt](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/361.png)
 
 ## 💡 Nội dung
-**Snorunt** (#0361 — *Snow Hat Pokémon*, tiếng Nhật: ユキワラシ) là một Pokémon hệ **Ice (Băng)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Snorunt** (#0361 — *Snow Hat Pokémon*, tiếng Nhật: *Yukiwarashi* (ユキワラシ)) là một Pokémon hệ **Ice (Băng)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0877"
   - "0877"
-  - "モルペコ"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -16,7 +15,7 @@ tags:
 ![Morpeko](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/877.png)
 
 ## 💡 Nội dung
-**Morpeko** (#0877 — *Two-Sided Pokémon*, tiếng Nhật: モルペコ) là một Pokémon hệ **Electric (Điện) / Dark (Bóng Tối)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Morpeko** (#0877 — *Two-Sided Pokémon*, tiếng Nhật: *Morpeko* (モルペコ)) là một Pokémon hệ **Electric (Điện) / Dark (Bóng Tối)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

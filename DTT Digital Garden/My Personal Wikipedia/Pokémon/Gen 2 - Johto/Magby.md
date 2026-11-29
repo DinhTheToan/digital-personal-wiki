@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0240"
   - "0240"
-  - "ブビィ"
+  - "Buby"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +16,7 @@ tags:
 ![Magby](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/240.png)
 
 ## 💡 Nội dung
-**Magby** (#0240 — *Live Coal Pokémon*, tiếng Nhật: ブビィ) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen II (Johto)**.
+**Magby** (#0240 — *Live Coal Pokémon*, tiếng Nhật: *Buby* (ブビィ)) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

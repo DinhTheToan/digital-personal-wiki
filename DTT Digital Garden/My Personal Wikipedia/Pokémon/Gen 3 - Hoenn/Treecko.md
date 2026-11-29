@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0252"
   - "0252"
-  - "キモリ"
+  - "Kimori"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +16,7 @@ tags:
 ![Treecko](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/252.png)
 
 ## 💡 Nội dung
-**Treecko** (#0252 — *Wood Gecko Pokémon*, tiếng Nhật: キモリ) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Treecko** (#0252 — *Wood Gecko Pokémon*, tiếng Nhật: *Kimori* (キモリ)) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

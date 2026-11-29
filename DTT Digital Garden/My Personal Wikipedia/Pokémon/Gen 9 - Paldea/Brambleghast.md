@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0947"
   - "0947"
-  - "アノホラグサ"
+  - "Anohoragusa"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Brambleghast](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/947.png)
 
 ## 💡 Nội dung
-**Brambleghast** (#0947 — *Tumbleweed Pokémon*, tiếng Nhật: アノホラグサ) là một Pokémon hệ **Grass (Cỏ) / Ghost (Ma)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Brambleghast** (#0947 — *Tumbleweed Pokémon*, tiếng Nhật: *Anohoragusa* (アノホラグサ)) là một Pokémon hệ **Grass (Cỏ) / Ghost (Ma)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0951"
   - "0951"
-  - "カプサイジ"
+  - "Capsaiji"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -15,7 +15,7 @@ tags:
 ![Capsakid](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/951.png)
 
 ## 💡 Nội dung
-**Capsakid** (#0951 — *Spicy Pepper Pokémon*, tiếng Nhật: カプサイジ) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Capsakid** (#0951 — *Spicy Pepper Pokémon*, tiếng Nhật: *Capsaiji* (カプサイジ)) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0028"
   - "0028"
-  - "サンドパン"
+  - "Sandpan"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Sandslash](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/28.png)
 
 ## 💡 Nội dung
-**Sandslash** (#0028 — *Mouse Pokémon*, tiếng Nhật: サンドパン) là một Pokémon hệ **Ground (Đất)**, được giới thiệu ở **Gen I (Kanto)**.
+**Sandslash** (#0028 — *Mouse Pokémon*, tiếng Nhật: *Sandpan* (サンドパン)) là một Pokémon hệ **Ground (Đất)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

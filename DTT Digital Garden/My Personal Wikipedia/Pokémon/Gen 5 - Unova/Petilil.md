@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0548"
   - "0548"
-  - "チュリネ"
+  - "Churine"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Petilil](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/548.png)
 
 ## 💡 Nội dung
-**Petilil** (#0548 — *Bulb Pokémon*, tiếng Nhật: チュリネ) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen V (Unova)**.
+**Petilil** (#0548 — *Bulb Pokémon*, tiếng Nhật: *Churine* (チュリネ)) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

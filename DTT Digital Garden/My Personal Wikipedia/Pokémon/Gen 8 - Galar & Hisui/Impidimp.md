@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0859"
   - "0859"
-  - "ベロバー"
+  - "Beroba"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -16,7 +16,7 @@ tags:
 ![Impidimp](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/859.png)
 
 ## 💡 Nội dung
-**Impidimp** (#0859 — *Wily Pokémon*, tiếng Nhật: ベロバー) là một Pokémon hệ **Dark (Bóng Tối) / Fairy (Tiên)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Impidimp** (#0859 — *Wily Pokémon*, tiếng Nhật: *Beroba* (ベロバー)) là một Pokémon hệ **Dark (Bóng Tối) / Fairy (Tiên)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

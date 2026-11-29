@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0636"
   - "0636"
-  - "メラルバ"
+  - "Merlarva"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Larvesta](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/636.png)
 
 ## 💡 Nội dung
-**Larvesta** (#0636 — *Torch Pokémon*, tiếng Nhật: メラルバ) là một Pokémon hệ **Bug (Côn Trùng) / Fire (Lửa)**, được giới thiệu ở **Gen V (Unova)**.
+**Larvesta** (#0636 — *Torch Pokémon*, tiếng Nhật: *Merlarva* (メラルバ)) là một Pokémon hệ **Bug (Côn Trùng) / Fire (Lửa)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0836"
   - "0836"
-  - "パルスワン"
+  - "Pulsewan"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -15,7 +15,7 @@ tags:
 ![Boltund](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/836.png)
 
 ## 💡 Nội dung
-**Boltund** (#0836 — *Dog Pokémon*, tiếng Nhật: パルスワン) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Boltund** (#0836 — *Dog Pokémon*, tiếng Nhật: *Pulsewan* (パルスワン)) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

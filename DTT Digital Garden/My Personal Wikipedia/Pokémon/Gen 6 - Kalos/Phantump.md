@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0708"
   - "0708"
-  - "ボクレー"
+  - "Bokurei"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -16,7 +16,7 @@ tags:
 ![Phantump](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/708.png)
 
 ## 💡 Nội dung
-**Phantump** (#0708 — *Stump Pokémon*, tiếng Nhật: ボクレー) là một Pokémon hệ **Ghost (Ma) / Grass (Cỏ)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Phantump** (#0708 — *Stump Pokémon*, tiếng Nhật: *Bokurei* (ボクレー)) là một Pokémon hệ **Ghost (Ma) / Grass (Cỏ)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

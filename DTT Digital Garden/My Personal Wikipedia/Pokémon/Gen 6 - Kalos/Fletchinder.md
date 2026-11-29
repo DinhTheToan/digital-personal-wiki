@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0662"
   - "0662"
-  - "ヒノヤコマ"
+  - "Hinoyakoma"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -16,7 +16,7 @@ tags:
 ![Fletchinder](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/662.png)
 
 ## 💡 Nội dung
-**Fletchinder** (#0662 — *Ember Pokémon*, tiếng Nhật: ヒノヤコマ) là một Pokémon hệ **Fire (Lửa) / Flying (Bay)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Fletchinder** (#0662 — *Ember Pokémon*, tiếng Nhật: *Hinoyakoma* (ヒノヤコマ)) là một Pokémon hệ **Fire (Lửa) / Flying (Bay)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

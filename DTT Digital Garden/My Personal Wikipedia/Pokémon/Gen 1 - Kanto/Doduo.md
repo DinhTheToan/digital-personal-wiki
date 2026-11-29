@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0084"
   - "0084"
-  - "ドードー"
+  - "Dodo"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Doduo](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/84.png)
 
 ## 💡 Nội dung
-**Doduo** (#0084 — *Twin Bird Pokémon*, tiếng Nhật: ドードー) là một Pokémon hệ **Normal (Thường) / Flying (Bay)**, được giới thiệu ở **Gen I (Kanto)**.
+**Doduo** (#0084 — *Twin Bird Pokémon*, tiếng Nhật: *Dodo* (ドードー)) là một Pokémon hệ **Normal (Thường) / Flying (Bay)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

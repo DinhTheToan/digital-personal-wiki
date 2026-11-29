@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0698"
   - "0698"
-  - "アマルス"
+  - "Amarus"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -16,7 +16,7 @@ tags:
 ![Amaura](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/698.png)
 
 ## 💡 Nội dung
-**Amaura** (#0698 — *Tundra Pokémon*, tiếng Nhật: アマルス) là một Pokémon hệ **Rock (Đá) / Ice (Băng)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Amaura** (#0698 — *Tundra Pokémon*, tiếng Nhật: *Amarus* (アマルス)) là một Pokémon hệ **Rock (Đá) / Ice (Băng)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

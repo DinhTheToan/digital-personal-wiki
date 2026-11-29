@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0812"
   - "0812"
-  - "ゴリランダー"
+  - "Gorirander"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -15,7 +15,7 @@ tags:
 ![Rillaboom](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/812.png)
 
 ## 💡 Nội dung
-**Rillaboom** (#0812 — *Drummer Pokémon*, tiếng Nhật: ゴリランダー) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Rillaboom** (#0812 — *Drummer Pokémon*, tiếng Nhật: *Gorirander* (ゴリランダー)) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

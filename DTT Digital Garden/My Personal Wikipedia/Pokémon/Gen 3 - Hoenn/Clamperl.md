@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0366"
   - "0366"
-  - "パールル"
+  - "Pearlulu"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +15,7 @@ tags:
 ![Clamperl](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/366.png)
 
 ## 💡 Nội dung
-**Clamperl** (#0366 — *Bivalve Pokémon*, tiếng Nhật: パールル) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Clamperl** (#0366 — *Bivalve Pokémon*, tiếng Nhật: *Pearlulu* (パールル)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

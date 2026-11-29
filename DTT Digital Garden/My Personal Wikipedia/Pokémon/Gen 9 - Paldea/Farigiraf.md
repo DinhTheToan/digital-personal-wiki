@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0981"
   - "0981"
-  - "リキキリン"
+  - "Rikikirin"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Farigiraf](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/981.png)
 
 ## 💡 Nội dung
-**Farigiraf** (#0981 — *Long Neck Pokémon*, tiếng Nhật: リキキリン) là một Pokémon hệ **Normal (Thường) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Farigiraf** (#0981 — *Long Neck Pokémon*, tiếng Nhật: *Rikikirin* (リキキリン)) là một Pokémon hệ **Normal (Thường) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0804"
   - "0804"
-  - "アーゴヨン"
+  - "Agoyon"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +16,7 @@ tags:
 ![Naganadel](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/804.png)
 
 ## 💡 Nội dung
-**Naganadel** (#0804 — *Poison Pin Pokémon*, tiếng Nhật: アーゴヨン) là một Pokémon hệ **Poison (Độc) / Dragon (Rồng)**, được giới thiệu ở **Gen VII (Alola)**.
+**Naganadel** (#0804 — *Poison Pin Pokémon*, tiếng Nhật: *Agoyon* (アーゴヨン)) là một Pokémon hệ **Poison (Độc) / Dragon (Rồng)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

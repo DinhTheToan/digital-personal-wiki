@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0799"
   - "0799"
-  - "アクジキング"
+  - "Akuziking"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +16,7 @@ tags:
 ![Guzzlord](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/799.png)
 
 ## 💡 Nội dung
-**Guzzlord** (#0799 — *Junkivore Pokémon*, tiếng Nhật: アクジキング) là một Pokémon hệ **Dark (Bóng Tối) / Dragon (Rồng)**, được giới thiệu ở **Gen VII (Alola)**.
+**Guzzlord** (#0799 — *Junkivore Pokémon*, tiếng Nhật: *Akuziking* (アクジキング)) là một Pokémon hệ **Dark (Bóng Tối) / Dragon (Rồng)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

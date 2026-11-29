@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0643"
   - "0643"
-  - "レシラム"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -17,7 +16,7 @@ tags:
 ![Reshiram](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/643.png)
 
 ## 💡 Nội dung
-**Reshiram** (#0643 — *Vast White Pokémon*, tiếng Nhật: レシラム) là một Pokémon hệ **Dragon (Rồng) / Fire (Lửa)**, được giới thiệu ở **Gen V (Unova)**.
+**Reshiram** (#0643 — *Vast White Pokémon*, tiếng Nhật: *Reshiram* (レシラム)) là một Pokémon hệ **Dragon (Rồng) / Fire (Lửa)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

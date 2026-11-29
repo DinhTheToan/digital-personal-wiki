@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0610"
   - "0610"
-  - "キバゴ"
+  - "Kibago"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Axew](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/610.png)
 
 ## 💡 Nội dung
-**Axew** (#0610 — *Tusk Pokémon*, tiếng Nhật: キバゴ) là một Pokémon hệ **Dragon (Rồng)**, được giới thiệu ở **Gen V (Unova)**.
+**Axew** (#0610 — *Tusk Pokémon*, tiếng Nhật: *Kibago* (キバゴ)) là một Pokémon hệ **Dragon (Rồng)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

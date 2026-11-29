@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0022"
   - "0022"
-  - "オニドリル"
+  - "Onidrill"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Fearow](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/22.png)
 
 ## 💡 Nội dung
-**Fearow** (#0022 — *Beak Pokémon*, tiếng Nhật: オニドリル) là một Pokémon hệ **Normal (Thường) / Flying (Bay)**, được giới thiệu ở **Gen I (Kanto)**.
+**Fearow** (#0022 — *Beak Pokémon*, tiếng Nhật: *Onidrill* (オニドリル)) là một Pokémon hệ **Normal (Thường) / Flying (Bay)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

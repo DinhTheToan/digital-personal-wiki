@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0120"
   - "0120"
-  - "ヒトデマン"
+  - "Hitodeman"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Staryu](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/120.png)
 
 ## 💡 Nội dung
-**Staryu** (#0120 — *Star Shape Pokémon*, tiếng Nhật: ヒトデマン) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen I (Kanto)**.
+**Staryu** (#0120 — *Star Shape Pokémon*, tiếng Nhật: *Hitodeman* (ヒトデマン)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

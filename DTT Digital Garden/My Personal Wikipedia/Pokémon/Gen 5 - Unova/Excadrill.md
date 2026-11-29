@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0530"
   - "0530"
-  - "ドリュウズ"
+  - "Doryuzu"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Excadrill](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/530.png)
 
 ## 💡 Nội dung
-**Excadrill** (#0530 — *Subterrene Pokémon*, tiếng Nhật: ドリュウズ) là một Pokémon hệ **Ground (Đất) / Steel (Thép)**, được giới thiệu ở **Gen V (Unova)**.
+**Excadrill** (#0530 — *Subterrene Pokémon*, tiếng Nhật: *Doryuzu* (ドリュウズ)) là một Pokémon hệ **Ground (Đất) / Steel (Thép)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

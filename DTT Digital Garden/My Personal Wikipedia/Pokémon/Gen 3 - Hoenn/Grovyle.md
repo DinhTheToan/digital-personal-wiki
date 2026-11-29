@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0253"
   - "0253"
-  - "ジュプトル"
+  - "Juptile"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +15,7 @@ tags:
 ![Grovyle](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/253.png)
 
 ## 💡 Nội dung
-**Grovyle** (#0253 — *Wood Gecko Pokémon*, tiếng Nhật: ジュプトル) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Grovyle** (#0253 — *Wood Gecko Pokémon*, tiếng Nhật: *Juptile* (ジュプトル)) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

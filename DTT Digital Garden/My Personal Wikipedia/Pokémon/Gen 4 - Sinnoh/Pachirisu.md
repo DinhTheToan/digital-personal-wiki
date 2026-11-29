@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0417"
   - "0417"
-  - "パチリス"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -15,7 +14,7 @@ tags:
 ![Pachirisu](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/417.png)
 
 ## 💡 Nội dung
-**Pachirisu** (#0417 — *EleSquirrel Pokémon*, tiếng Nhật: パチリス) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Pachirisu** (#0417 — *EleSquirrel Pokémon*, tiếng Nhật: *Pachirisu* (パチリス)) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

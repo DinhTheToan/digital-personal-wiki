@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#1016"
   - "1016"
-  - "キチキギス"
+  - "Kichikigisu"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -17,7 +17,7 @@ tags:
 ![Fezandipiti](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1016.png)
 
 ## 💡 Nội dung
-**Fezandipiti** (#1016 — *Retainer Pokémon*, tiếng Nhật: キチキギス) là một Pokémon hệ **Poison (Độc) / Fairy (Tiên)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Fezandipiti** (#1016 — *Retainer Pokémon*, tiếng Nhật: *Kichikigisu* (キチキギス)) là một Pokémon hệ **Poison (Độc) / Fairy (Tiên)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

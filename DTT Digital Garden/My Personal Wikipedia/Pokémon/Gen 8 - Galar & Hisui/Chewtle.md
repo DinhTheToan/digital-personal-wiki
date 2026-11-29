@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0833"
   - "0833"
-  - "カムカメ"
+  - "Kamukame"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -15,7 +15,7 @@ tags:
 ![Chewtle](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/833.png)
 
 ## 💡 Nội dung
-**Chewtle** (#0833 — *Snapping Pokémon*, tiếng Nhật: カムカメ) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Chewtle** (#0833 — *Snapping Pokémon*, tiếng Nhật: *Kamukame* (カムカメ)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

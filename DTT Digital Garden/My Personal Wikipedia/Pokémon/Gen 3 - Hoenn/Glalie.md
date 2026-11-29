@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0362"
   - "0362"
-  - "オニゴーリ"
+  - "Onigohri"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +15,7 @@ tags:
 ![Glalie](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/362.png)
 
 ## 💡 Nội dung
-**Glalie** (#0362 — *Face Pokémon*, tiếng Nhật: オニゴーリ) là một Pokémon hệ **Ice (Băng)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Glalie** (#0362 — *Face Pokémon*, tiếng Nhật: *Onigohri* (オニゴーリ)) là một Pokémon hệ **Ice (Băng)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

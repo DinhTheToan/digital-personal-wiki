@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0023"
   - "0023"
-  - "アーボ"
+  - "Arbo"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Ekans](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/23.png)
 
 ## 💡 Nội dung
-**Ekans** (#0023 — *Snake Pokémon*, tiếng Nhật: アーボ) là một Pokémon hệ **Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
+**Ekans** (#0023 — *Snake Pokémon*, tiếng Nhật: *Arbo* (アーボ)) là một Pokémon hệ **Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

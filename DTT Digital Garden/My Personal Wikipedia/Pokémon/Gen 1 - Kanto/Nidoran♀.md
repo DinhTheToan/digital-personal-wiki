@@ -6,7 +6,6 @@ slug: nidoran-f
 aliases:
   - "#0029"
   - "0029"
-  - "ニドラン♀"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +15,7 @@ tags:
 ![Nidoran♀](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/29.png)
 
 ## 💡 Nội dung
-**Nidoran♀** (#0029 — *Poison Pin Pokémon*, tiếng Nhật: ニドラン♀) là một Pokémon hệ **Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
+**Nidoran♀** (#0029 — *Poison Pin Pokémon*, tiếng Nhật: *Nidoran♀* (ニドラン♀)) là một Pokémon hệ **Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

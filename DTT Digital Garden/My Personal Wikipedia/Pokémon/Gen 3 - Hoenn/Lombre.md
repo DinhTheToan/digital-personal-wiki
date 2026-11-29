@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0271"
   - "0271"
-  - "ハスブレロ"
+  - "Hasubrero"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +16,7 @@ tags:
 ![Lombre](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/271.png)
 
 ## 💡 Nội dung
-**Lombre** (#0271 — *Jolly Pokémon*, tiếng Nhật: ハスブレロ) là một Pokémon hệ **Water (Nước) / Grass (Cỏ)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Lombre** (#0271 — *Jolly Pokémon*, tiếng Nhật: *Hasubrero* (ハスブレロ)) là một Pokémon hệ **Water (Nước) / Grass (Cỏ)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

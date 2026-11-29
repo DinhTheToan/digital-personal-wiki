@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0830"
   - "0830"
-  - "ワタシラガ"
+  - "Watashiraga"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -15,7 +15,7 @@ tags:
 ![Eldegoss](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/830.png)
 
 ## 💡 Nội dung
-**Eldegoss** (#0830 — *Cotton Bloom Pokémon*, tiếng Nhật: ワタシラガ) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Eldegoss** (#0830 — *Cotton Bloom Pokémon*, tiếng Nhật: *Watashiraga* (ワタシラガ)) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

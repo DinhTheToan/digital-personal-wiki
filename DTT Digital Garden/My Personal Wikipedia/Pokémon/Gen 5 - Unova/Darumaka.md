@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0554"
   - "0554"
-  - "ダルマッカ"
+  - "Darumakka"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Darumaka](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/554.png)
 
 ## 💡 Nội dung
-**Darumaka** (#0554 — *Zen Charm Pokémon*, tiếng Nhật: ダルマッカ) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen V (Unova)**.
+**Darumaka** (#0554 — *Zen Charm Pokémon*, tiếng Nhật: *Darumakka* (ダルマッカ)) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

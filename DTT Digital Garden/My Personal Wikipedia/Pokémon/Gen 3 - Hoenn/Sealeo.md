@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0364"
   - "0364"
-  - "トドグラー"
+  - "Todoggler"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +16,7 @@ tags:
 ![Sealeo](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/364.png)
 
 ## 💡 Nội dung
-**Sealeo** (#0364 — *Ball Roll Pokémon*, tiếng Nhật: トドグラー) là một Pokémon hệ **Ice (Băng) / Water (Nước)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Sealeo** (#0364 — *Ball Roll Pokémon*, tiếng Nhật: *Todoggler* (トドグラー)) là một Pokémon hệ **Ice (Băng) / Water (Nước)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

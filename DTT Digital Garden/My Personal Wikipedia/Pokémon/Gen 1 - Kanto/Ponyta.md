@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0077"
   - "0077"
-  - "ポニータ"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +14,7 @@ tags:
 ![Ponyta](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/77.png)
 
 ## 💡 Nội dung
-**Ponyta** (#0077 — *Fire Horse Pokémon*, tiếng Nhật: ポニータ) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen I (Kanto)**.
+**Ponyta** (#0077 — *Fire Horse Pokémon*, tiếng Nhật: *Ponyta* (ポニータ)) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

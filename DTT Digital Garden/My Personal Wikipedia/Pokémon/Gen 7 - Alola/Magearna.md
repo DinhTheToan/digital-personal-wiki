@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0801"
   - "0801"
-  - "マギアナ"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -17,7 +16,7 @@ tags:
 ![Magearna](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/801.png)
 
 ## 💡 Nội dung
-**Magearna** (#0801 — *Artificial Pokémon*, tiếng Nhật: マギアナ) là một Pokémon hệ **Steel (Thép) / Fairy (Tiên)**, được giới thiệu ở **Gen VII (Alola)**.
+**Magearna** (#0801 — *Artificial Pokémon*, tiếng Nhật: *Magearna* (マギアナ)) là một Pokémon hệ **Steel (Thép) / Fairy (Tiên)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

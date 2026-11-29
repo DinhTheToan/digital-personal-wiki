@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0276"
   - "0276"
-  - "スバメ"
+  - "Subame"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +16,7 @@ tags:
 ![Taillow](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/276.png)
 
 ## 💡 Nội dung
-**Taillow** (#0276 — *Tiny Swallow Pokémon*, tiếng Nhật: スバメ) là một Pokémon hệ **Normal (Thường) / Flying (Bay)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Taillow** (#0276 — *Tiny Swallow Pokémon*, tiếng Nhật: *Subame* (スバメ)) là một Pokémon hệ **Normal (Thường) / Flying (Bay)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

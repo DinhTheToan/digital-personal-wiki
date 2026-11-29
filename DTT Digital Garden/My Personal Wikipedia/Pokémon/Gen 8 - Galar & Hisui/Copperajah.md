@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0879"
   - "0879"
-  - "ダイオウドウ"
+  - "Daioudou"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -15,7 +15,7 @@ tags:
 ![Copperajah](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/879.png)
 
 ## 💡 Nội dung
-**Copperajah** (#0879 — *Copperderm Pokémon*, tiếng Nhật: ダイオウドウ) là một Pokémon hệ **Steel (Thép)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Copperajah** (#0879 — *Copperderm Pokémon*, tiếng Nhật: *Daioudou* (ダイオウドウ)) là một Pokémon hệ **Steel (Thép)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

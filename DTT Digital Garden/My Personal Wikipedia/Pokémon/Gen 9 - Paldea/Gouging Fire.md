@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#1020"
   - "1020"
-  - "ウガツホムラ"
+  - "Ugatsuhomura"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Gouging Fire](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1020.png)
 
 ## 💡 Nội dung
-**Gouging Fire** (#1020 — *Paradox Pokémon*, tiếng Nhật: ウガツホムラ) là một Pokémon hệ **Fire (Lửa) / Dragon (Rồng)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Gouging Fire** (#1020 — *Paradox Pokémon*, tiếng Nhật: *Ugatsuhomura* (ウガツホムラ)) là một Pokémon hệ **Fire (Lửa) / Dragon (Rồng)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

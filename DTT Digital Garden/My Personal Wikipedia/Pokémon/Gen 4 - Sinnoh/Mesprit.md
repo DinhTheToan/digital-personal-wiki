@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0481"
   - "0481"
-  - "エムリット"
+  - "Emrit"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +16,7 @@ tags:
 ![Mesprit](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/481.png)
 
 ## 💡 Nội dung
-**Mesprit** (#0481 — *Emotion Pokémon*, tiếng Nhật: エムリット) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Mesprit** (#0481 — *Emotion Pokémon*, tiếng Nhật: *Emrit* (エムリット)) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

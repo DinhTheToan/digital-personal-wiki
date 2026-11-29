@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0200"
   - "0200"
-  - "ムウマ"
+  - "Muma"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -15,7 +15,7 @@ tags:
 ![Misdreavus](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/200.png)
 
 ## 💡 Nội dung
-**Misdreavus** (#0200 — *Screech Pokémon*, tiếng Nhật: ムウマ) là một Pokémon hệ **Ghost (Ma)**, được giới thiệu ở **Gen II (Johto)**.
+**Misdreavus** (#0200 — *Screech Pokémon*, tiếng Nhật: *Muma* (ムウマ)) là một Pokémon hệ **Ghost (Ma)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

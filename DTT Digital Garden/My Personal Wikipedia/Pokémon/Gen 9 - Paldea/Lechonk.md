@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0915"
   - "0915"
-  - "グルトン"
+  - "Gourton"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -15,7 +15,7 @@ tags:
 ![Lechonk](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/915.png)
 
 ## 💡 Nội dung
-**Lechonk** (#0915 — *Hog Pokémon*, tiếng Nhật: グルトン) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Lechonk** (#0915 — *Hog Pokémon*, tiếng Nhật: *Gourton* (グルトン)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

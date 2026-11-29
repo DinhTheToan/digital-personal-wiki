@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0429"
   - "0429"
-  - "ムウマージ"
+  - "Mumargi"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -15,7 +15,7 @@ tags:
 ![Mismagius](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/429.png)
 
 ## 💡 Nội dung
-**Mismagius** (#0429 — *Magical Pokémon*, tiếng Nhật: ムウマージ) là một Pokémon hệ **Ghost (Ma)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Mismagius** (#0429 — *Magical Pokémon*, tiếng Nhật: *Mumargi* (ムウマージ)) là một Pokémon hệ **Ghost (Ma)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0130"
   - "0130"
-  - "ギャラドス"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +15,7 @@ tags:
 ![Gyarados](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/130.png)
 
 ## 💡 Nội dung
-**Gyarados** (#0130 — *Atrocious Pokémon*, tiếng Nhật: ギャラドス) là một Pokémon hệ **Water (Nước) / Flying (Bay)**, được giới thiệu ở **Gen I (Kanto)**.
+**Gyarados** (#0130 — *Atrocious Pokémon*, tiếng Nhật: *Gyarados* (ギャラドス)) là một Pokémon hệ **Water (Nước) / Flying (Bay)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

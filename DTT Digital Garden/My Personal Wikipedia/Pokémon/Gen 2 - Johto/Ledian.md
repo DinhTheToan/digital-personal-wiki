@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0166"
   - "0166"
-  - "レディアン"
+  - "Redian"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +16,7 @@ tags:
 ![Ledian](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/166.png)
 
 ## 💡 Nội dung
-**Ledian** (#0166 — *Five Star Pokémon*, tiếng Nhật: レディアン) là một Pokémon hệ **Bug (Côn Trùng) / Flying (Bay)**, được giới thiệu ở **Gen II (Johto)**.
+**Ledian** (#0166 — *Five Star Pokémon*, tiếng Nhật: *Redian* (レディアン)) là một Pokémon hệ **Bug (Côn Trùng) / Flying (Bay)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0171"
   - "0171"
-  - "ランターン"
+  - "Lantern"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +16,7 @@ tags:
 ![Lanturn](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/171.png)
 
 ## 💡 Nội dung
-**Lanturn** (#0171 — *Light Pokémon*, tiếng Nhật: ランターン) là một Pokémon hệ **Water (Nước) / Electric (Điện)**, được giới thiệu ở **Gen II (Johto)**.
+**Lanturn** (#0171 — *Light Pokémon*, tiếng Nhật: *Lantern* (ランターン)) là một Pokémon hệ **Water (Nước) / Electric (Điện)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

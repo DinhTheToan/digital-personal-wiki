@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0439"
   - "0439"
-  - "マネネ"
+  - "Manene"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -17,7 +17,7 @@ tags:
 ![Mime Jr.](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/439.png)
 
 ## 💡 Nội dung
-**Mime Jr.** (#0439 — *Mime Pokémon*, tiếng Nhật: マネネ) là một Pokémon hệ **Psychic (Siêu Linh) / Fairy (Tiên)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Mime Jr.** (#0439 — *Mime Pokémon*, tiếng Nhật: *Manene* (マネネ)) là một Pokémon hệ **Psychic (Siêu Linh) / Fairy (Tiên)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

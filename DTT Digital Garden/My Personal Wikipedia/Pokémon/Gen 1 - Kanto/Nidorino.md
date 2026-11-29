@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0033"
   - "0033"
-  - "ニドリーノ"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +14,7 @@ tags:
 ![Nidorino](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/33.png)
 
 ## 💡 Nội dung
-**Nidorino** (#0033 — *Poison Pin Pokémon*, tiếng Nhật: ニドリーノ) là một Pokémon hệ **Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
+**Nidorino** (#0033 — *Poison Pin Pokémon*, tiếng Nhật: *Nidorino* (ニドリーノ)) là một Pokémon hệ **Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

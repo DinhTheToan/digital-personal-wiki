@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0875"
   - "0875"
-  - "コオリッポ"
+  - "Korippo"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -15,7 +15,7 @@ tags:
 ![Eiscue](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/875.png)
 
 ## 💡 Nội dung
-**Eiscue** (#0875 — *Penguin Pokémon*, tiếng Nhật: コオリッポ) là một Pokémon hệ **Ice (Băng)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Eiscue** (#0875 — *Penguin Pokémon*, tiếng Nhật: *Korippo* (コオリッポ)) là một Pokémon hệ **Ice (Băng)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

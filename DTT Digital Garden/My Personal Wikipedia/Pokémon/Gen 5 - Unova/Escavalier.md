@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0589"
   - "0589"
-  - "シュバルゴ"
+  - "Chevargo"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Escavalier](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/589.png)
 
 ## 💡 Nội dung
-**Escavalier** (#0589 — *Cavalry Pokémon*, tiếng Nhật: シュバルゴ) là một Pokémon hệ **Bug (Côn Trùng) / Steel (Thép)**, được giới thiệu ở **Gen V (Unova)**.
+**Escavalier** (#0589 — *Cavalry Pokémon*, tiếng Nhật: *Chevargo* (シュバルゴ)) là một Pokémon hệ **Bug (Côn Trùng) / Steel (Thép)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0303"
   - "0303"
-  - "クチート"
+  - "Kucheat"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +16,7 @@ tags:
 ![Mawile](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/303.png)
 
 ## 💡 Nội dung
-**Mawile** (#0303 — *Deceiver Pokémon*, tiếng Nhật: クチート) là một Pokémon hệ **Steel (Thép) / Fairy (Tiên)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Mawile** (#0303 — *Deceiver Pokémon*, tiếng Nhật: *Kucheat* (クチート)) là một Pokémon hệ **Steel (Thép) / Fairy (Tiên)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

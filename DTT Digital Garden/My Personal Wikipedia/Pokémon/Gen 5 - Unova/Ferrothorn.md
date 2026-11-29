@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0598"
   - "0598"
-  - "ナットレイ"
+  - "Nutrey"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Ferrothorn](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/598.png)
 
 ## 💡 Nội dung
-**Ferrothorn** (#0598 — *Thorn Pod Pokémon*, tiếng Nhật: ナットレイ) là một Pokémon hệ **Grass (Cỏ) / Steel (Thép)**, được giới thiệu ở **Gen V (Unova)**.
+**Ferrothorn** (#0598 — *Thorn Pod Pokémon*, tiếng Nhật: *Nutrey* (ナットレイ)) là một Pokémon hệ **Grass (Cỏ) / Steel (Thép)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

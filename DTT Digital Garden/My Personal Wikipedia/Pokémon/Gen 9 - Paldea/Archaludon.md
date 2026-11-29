@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#1018"
   - "1018"
-  - "ブリジュラス"
+  - "Briduras"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Archaludon](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1018.png)
 
 ## 💡 Nội dung
-**Archaludon** (#1018 — *Alloy Pokémon*, tiếng Nhật: ブリジュラス) là một Pokémon hệ **Steel (Thép) / Dragon (Rồng)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Archaludon** (#1018 — *Alloy Pokémon*, tiếng Nhật: *Briduras* (ブリジュラス)) là một Pokémon hệ **Steel (Thép) / Dragon (Rồng)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

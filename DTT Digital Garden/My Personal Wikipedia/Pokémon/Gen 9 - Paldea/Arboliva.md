@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0930"
   - "0930"
-  - "オリーヴァ"
+  - "Oliva"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Arboliva](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/930.png)
 
 ## 💡 Nội dung
-**Arboliva** (#0930 — *Olive Pokémon*, tiếng Nhật: オリーヴァ) là một Pokémon hệ **Grass (Cỏ) / Normal (Thường)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Arboliva** (#0930 — *Olive Pokémon*, tiếng Nhật: *Oliva* (オリーヴァ)) là một Pokémon hệ **Grass (Cỏ) / Normal (Thường)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

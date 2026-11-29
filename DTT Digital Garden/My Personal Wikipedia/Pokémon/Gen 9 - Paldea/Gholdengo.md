@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#1000"
   - "1000"
-  - "サーフゴー"
+  - "Surfugo"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Gholdengo](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1000.png)
 
 ## 💡 Nội dung
-**Gholdengo** (#1000 — *Coin Entity Pokémon*, tiếng Nhật: サーフゴー) là một Pokémon hệ **Steel (Thép) / Ghost (Ma)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Gholdengo** (#1000 — *Coin Entity Pokémon*, tiếng Nhật: *Surfugo* (サーフゴー)) là một Pokémon hệ **Steel (Thép) / Ghost (Ma)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

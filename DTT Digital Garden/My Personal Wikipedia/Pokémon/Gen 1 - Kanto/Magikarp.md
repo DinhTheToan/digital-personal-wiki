@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0129"
   - "0129"
-  - "コイキング"
+  - "Koiking"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Magikarp](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/129.png)
 
 ## 💡 Nội dung
-**Magikarp** (#0129 — *Fish Pokémon*, tiếng Nhật: コイキング) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen I (Kanto)**.
+**Magikarp** (#0129 — *Fish Pokémon*, tiếng Nhật: *Koiking* (コイキング)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

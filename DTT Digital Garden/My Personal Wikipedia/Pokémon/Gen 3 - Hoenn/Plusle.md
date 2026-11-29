@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0311"
   - "0311"
-  - "プラスル"
+  - "Prasle"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +15,7 @@ tags:
 ![Plusle](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/311.png)
 
 ## 💡 Nội dung
-**Plusle** (#0311 — *Cheering Pokémon*, tiếng Nhật: プラスル) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Plusle** (#0311 — *Cheering Pokémon*, tiếng Nhật: *Prasle* (プラスル)) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

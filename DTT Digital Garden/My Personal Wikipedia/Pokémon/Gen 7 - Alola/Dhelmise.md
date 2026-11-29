@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0781"
   - "0781"
-  - "ダダリン"
+  - "Dadarin"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +16,7 @@ tags:
 ![Dhelmise](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/781.png)
 
 ## 💡 Nội dung
-**Dhelmise** (#0781 — *Sea Creeper Pokémon*, tiếng Nhật: ダダリン) là một Pokémon hệ **Ghost (Ma) / Grass (Cỏ)**, được giới thiệu ở **Gen VII (Alola)**.
+**Dhelmise** (#0781 — *Sea Creeper Pokémon*, tiếng Nhật: *Dadarin* (ダダリン)) là một Pokémon hệ **Ghost (Ma) / Grass (Cỏ)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

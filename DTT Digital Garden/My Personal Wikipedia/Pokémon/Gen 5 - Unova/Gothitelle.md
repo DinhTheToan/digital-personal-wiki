@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0576"
   - "0576"
-  - "ゴチルゼル"
+  - "Gothiruselle"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Gothitelle](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/576.png)
 
 ## 💡 Nội dung
-**Gothitelle** (#0576 — *Astral Body Pokémon*, tiếng Nhật: ゴチルゼル) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen V (Unova)**.
+**Gothitelle** (#0576 — *Astral Body Pokémon*, tiếng Nhật: *Gothiruselle* (ゴチルゼル)) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

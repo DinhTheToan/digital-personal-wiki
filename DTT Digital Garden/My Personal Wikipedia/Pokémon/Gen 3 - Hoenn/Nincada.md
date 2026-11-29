@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0290"
   - "0290"
-  - "ツチニン"
+  - "Tutinin"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +16,7 @@ tags:
 ![Nincada](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/290.png)
 
 ## 💡 Nội dung
-**Nincada** (#0290 — *Trainee Pokémon*, tiếng Nhật: ツチニン) là một Pokémon hệ **Bug (Côn Trùng) / Ground (Đất)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Nincada** (#0290 — *Trainee Pokémon*, tiếng Nhật: *Tutinin* (ツチニン)) là một Pokémon hệ **Bug (Côn Trùng) / Ground (Đất)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

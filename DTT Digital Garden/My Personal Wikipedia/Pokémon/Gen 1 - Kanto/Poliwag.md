@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0060"
   - "0060"
-  - "ニョロモ"
+  - "Nyoromo"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Poliwag](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/60.png)
 
 ## 💡 Nội dung
-**Poliwag** (#0060 — *Tadpole Pokémon*, tiếng Nhật: ニョロモ) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen I (Kanto)**.
+**Poliwag** (#0060 — *Tadpole Pokémon*, tiếng Nhật: *Nyoromo* (ニョロモ)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

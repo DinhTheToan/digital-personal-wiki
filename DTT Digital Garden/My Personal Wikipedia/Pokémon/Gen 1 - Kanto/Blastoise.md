@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0009"
   - "0009"
-  - "カメックス"
+  - "Kamex"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Blastoise](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/9.png)
 
 ## 💡 Nội dung
-**Blastoise** (#0009 — *Shellfish Pokémon*, tiếng Nhật: カメックス) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen I (Kanto)**.
+**Blastoise** (#0009 — *Shellfish Pokémon*, tiếng Nhật: *Kamex* (カメックス)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

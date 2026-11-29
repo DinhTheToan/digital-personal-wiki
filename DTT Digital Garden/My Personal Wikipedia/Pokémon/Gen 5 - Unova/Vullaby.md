@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0629"
   - "0629"
-  - "バルチャイ"
+  - "Valchai"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Vullaby](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/629.png)
 
 ## 💡 Nội dung
-**Vullaby** (#0629 — *Diapered Pokémon*, tiếng Nhật: バルチャイ) là một Pokémon hệ **Dark (Bóng Tối) / Flying (Bay)**, được giới thiệu ở **Gen V (Unova)**.
+**Vullaby** (#0629 — *Diapered Pokémon*, tiếng Nhật: *Valchai* (バルチャイ)) là một Pokémon hệ **Dark (Bóng Tối) / Flying (Bay)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

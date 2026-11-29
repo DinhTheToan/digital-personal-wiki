@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0319"
   - "0319"
-  - "サメハダー"
+  - "Samehader"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +16,7 @@ tags:
 ![Sharpedo](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/319.png)
 
 ## 💡 Nội dung
-**Sharpedo** (#0319 — *Brutal Pokémon*, tiếng Nhật: サメハダー) là một Pokémon hệ **Water (Nước) / Dark (Bóng Tối)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Sharpedo** (#0319 — *Brutal Pokémon*, tiếng Nhật: *Samehader* (サメハダー)) là một Pokémon hệ **Water (Nước) / Dark (Bóng Tối)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

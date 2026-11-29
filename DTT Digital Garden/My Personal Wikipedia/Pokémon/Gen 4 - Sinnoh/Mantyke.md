@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0458"
   - "0458"
-  - "タマンタ"
+  - "Tamanta"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -17,7 +17,7 @@ tags:
 ![Mantyke](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/458.png)
 
 ## 💡 Nội dung
-**Mantyke** (#0458 — *Kite Pokémon*, tiếng Nhật: タマンタ) là một Pokémon hệ **Water (Nước) / Flying (Bay)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Mantyke** (#0458 — *Kite Pokémon*, tiếng Nhật: *Tamanta* (タマンタ)) là một Pokémon hệ **Water (Nước) / Flying (Bay)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

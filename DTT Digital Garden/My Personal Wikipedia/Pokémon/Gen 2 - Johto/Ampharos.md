@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0181"
   - "0181"
-  - "デンリュウ"
+  - "Denryu"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -15,7 +15,7 @@ tags:
 ![Ampharos](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/181.png)
 
 ## 💡 Nội dung
-**Ampharos** (#0181 — *Light Pokémon*, tiếng Nhật: デンリュウ) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen II (Johto)**.
+**Ampharos** (#0181 — *Light Pokémon*, tiếng Nhật: *Denryu* (デンリュウ)) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

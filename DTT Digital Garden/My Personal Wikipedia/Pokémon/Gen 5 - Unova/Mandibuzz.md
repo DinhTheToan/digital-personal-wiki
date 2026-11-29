@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0630"
   - "0630"
-  - "バルジーナ"
+  - "Vulgina"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Mandibuzz](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/630.png)
 
 ## 💡 Nội dung
-**Mandibuzz** (#0630 — *Bone Vulture Pokémon*, tiếng Nhật: バルジーナ) là một Pokémon hệ **Dark (Bóng Tối) / Flying (Bay)**, được giới thiệu ở **Gen V (Unova)**.
+**Mandibuzz** (#0630 — *Bone Vulture Pokémon*, tiếng Nhật: *Vulgina* (バルジーナ)) là một Pokémon hệ **Dark (Bóng Tối) / Flying (Bay)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

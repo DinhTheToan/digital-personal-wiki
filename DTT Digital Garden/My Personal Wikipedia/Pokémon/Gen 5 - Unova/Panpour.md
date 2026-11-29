@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0515"
   - "0515"
-  - "ヒヤップ"
+  - "Hiyappu"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Panpour](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/515.png)
 
 ## 💡 Nội dung
-**Panpour** (#0515 — *Spray Pokémon*, tiếng Nhật: ヒヤップ) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen V (Unova)**.
+**Panpour** (#0515 — *Spray Pokémon*, tiếng Nhật: *Hiyappu* (ヒヤップ)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

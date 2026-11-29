@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0672"
   - "0672"
-  - "メェークル"
+  - "Meecle"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -15,7 +15,7 @@ tags:
 ![Skiddo](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/672.png)
 
 ## 💡 Nội dung
-**Skiddo** (#0672 — *Mount Pokémon*, tiếng Nhật: メェークル) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Skiddo** (#0672 — *Mount Pokémon*, tiếng Nhật: *Meecle* (メェークル)) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

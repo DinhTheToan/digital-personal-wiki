@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0713"
   - "0713"
-  - "クレベース"
+  - "Crebase"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -15,7 +15,7 @@ tags:
 ![Avalugg](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/713.png)
 
 ## 💡 Nội dung
-**Avalugg** (#0713 — *Iceberg Pokémon*, tiếng Nhật: クレベース) là một Pokémon hệ **Ice (Băng)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Avalugg** (#0713 — *Iceberg Pokémon*, tiếng Nhật: *Crebase* (クレベース)) là một Pokémon hệ **Ice (Băng)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

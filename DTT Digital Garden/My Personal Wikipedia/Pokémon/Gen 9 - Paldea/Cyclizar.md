@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0967"
   - "0967"
-  - "モトトカゲ"
+  - "Mototokage"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Cyclizar](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/967.png)
 
 ## 💡 Nội dung
-**Cyclizar** (#0967 — *Mount Pokémon*, tiếng Nhật: モトトカゲ) là một Pokémon hệ **Dragon (Rồng) / Normal (Thường)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Cyclizar** (#0967 — *Mount Pokémon*, tiếng Nhật: *Mototokage* (モトトカゲ)) là một Pokémon hệ **Dragon (Rồng) / Normal (Thường)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

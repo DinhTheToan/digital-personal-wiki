@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0148"
   - "0148"
-  - "ハクリュー"
+  - "Hakuryu"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Dragonair](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/148.png)
 
 ## 💡 Nội dung
-**Dragonair** (#0148 — *Dragon Pokémon*, tiếng Nhật: ハクリュー) là một Pokémon hệ **Dragon (Rồng)**, được giới thiệu ở **Gen I (Kanto)**.
+**Dragonair** (#0148 — *Dragon Pokémon*, tiếng Nhật: *Hakuryu* (ハクリュー)) là một Pokémon hệ **Dragon (Rồng)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

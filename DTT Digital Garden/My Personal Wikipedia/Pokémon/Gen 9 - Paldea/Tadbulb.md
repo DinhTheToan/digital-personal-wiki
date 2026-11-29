@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0938"
   - "0938"
-  - "ズピカ"
+  - "Zupika"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -15,7 +15,7 @@ tags:
 ![Tadbulb](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/938.png)
 
 ## 💡 Nội dung
-**Tadbulb** (#0938 — *EleTadpole Pokémon*, tiếng Nhật: ズピカ) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Tadbulb** (#0938 — *EleTadpole Pokémon*, tiếng Nhật: *Zupika* (ズピカ)) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

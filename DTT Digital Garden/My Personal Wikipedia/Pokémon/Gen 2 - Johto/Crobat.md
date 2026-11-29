@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0169"
   - "0169"
-  - "クロバット"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +15,7 @@ tags:
 ![Crobat](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/169.png)
 
 ## 💡 Nội dung
-**Crobat** (#0169 — *Bat Pokémon*, tiếng Nhật: クロバット) là một Pokémon hệ **Poison (Độc) / Flying (Bay)**, được giới thiệu ở **Gen II (Johto)**.
+**Crobat** (#0169 — *Bat Pokémon*, tiếng Nhật: *Crobat* (クロバット)) là một Pokémon hệ **Poison (Độc) / Flying (Bay)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

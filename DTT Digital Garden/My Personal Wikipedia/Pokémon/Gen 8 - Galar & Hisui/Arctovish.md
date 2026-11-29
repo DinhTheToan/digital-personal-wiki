@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0883"
   - "0883"
-  - "ウオチルドン"
+  - "Uochilldon"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -16,7 +16,7 @@ tags:
 ![Arctovish](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/883.png)
 
 ## 💡 Nội dung
-**Arctovish** (#0883 — *Fossil Pokémon*, tiếng Nhật: ウオチルドン) là một Pokémon hệ **Water (Nước) / Ice (Băng)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Arctovish** (#0883 — *Fossil Pokémon*, tiếng Nhật: *Uochilldon* (ウオチルドン)) là một Pokémon hệ **Water (Nước) / Ice (Băng)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

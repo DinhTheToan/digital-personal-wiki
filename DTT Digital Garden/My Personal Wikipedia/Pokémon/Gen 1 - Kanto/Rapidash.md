@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0078"
   - "0078"
-  - "ギャロップ"
+  - "Gallop"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Rapidash](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/78.png)
 
 ## 💡 Nội dung
-**Rapidash** (#0078 — *Fire Horse Pokémon*, tiếng Nhật: ギャロップ) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen I (Kanto)**.
+**Rapidash** (#0078 — *Fire Horse Pokémon*, tiếng Nhật: *Gallop* (ギャロップ)) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

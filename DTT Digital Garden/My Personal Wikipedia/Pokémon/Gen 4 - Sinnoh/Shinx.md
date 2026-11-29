@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0403"
   - "0403"
-  - "コリンク"
+  - "Kolink"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -15,7 +15,7 @@ tags:
 ![Shinx](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/403.png)
 
 ## 💡 Nội dung
-**Shinx** (#0403 — *Flash Pokémon*, tiếng Nhật: コリンク) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Shinx** (#0403 — *Flash Pokémon*, tiếng Nhật: *Kolink* (コリンク)) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

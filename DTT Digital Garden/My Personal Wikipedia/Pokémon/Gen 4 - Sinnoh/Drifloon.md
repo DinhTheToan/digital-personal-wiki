@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0425"
   - "0425"
-  - "フワンテ"
+  - "Fuwante"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +16,7 @@ tags:
 ![Drifloon](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/425.png)
 
 ## 💡 Nội dung
-**Drifloon** (#0425 — *Balloon Pokémon*, tiếng Nhật: フワンテ) là một Pokémon hệ **Ghost (Ma) / Flying (Bay)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Drifloon** (#0425 — *Balloon Pokémon*, tiếng Nhật: *Fuwante* (フワンテ)) là một Pokémon hệ **Ghost (Ma) / Flying (Bay)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

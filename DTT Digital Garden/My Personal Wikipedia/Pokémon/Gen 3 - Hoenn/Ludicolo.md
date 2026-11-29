@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0272"
   - "0272"
-  - "ルンパッパ"
+  - "Runpappa"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +16,7 @@ tags:
 ![Ludicolo](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/272.png)
 
 ## 💡 Nội dung
-**Ludicolo** (#0272 — *Carefree Pokémon*, tiếng Nhật: ルンパッパ) là một Pokémon hệ **Water (Nước) / Grass (Cỏ)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Ludicolo** (#0272 — *Carefree Pokémon*, tiếng Nhật: *Runpappa* (ルンパッパ)) là một Pokémon hệ **Water (Nước) / Grass (Cỏ)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

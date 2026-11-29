@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0820"
   - "0820"
-  - "ヨクバリス"
+  - "Yokubarisu"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -15,7 +15,7 @@ tags:
 ![Greedent](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/820.png)
 
 ## 💡 Nội dung
-**Greedent** (#0820 — *Greedy Pokémon*, tiếng Nhật: ヨクバリス) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Greedent** (#0820 — *Greedy Pokémon*, tiếng Nhật: *Yokubarisu* (ヨクバリス)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

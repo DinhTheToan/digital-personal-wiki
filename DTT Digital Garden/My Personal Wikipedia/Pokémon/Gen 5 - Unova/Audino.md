@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0531"
   - "0531"
-  - "タブンネ"
+  - "Tabunne"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Audino](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/531.png)
 
 ## 💡 Nội dung
-**Audino** (#0531 — *Hearing Pokémon*, tiếng Nhật: タブンネ) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen V (Unova)**.
+**Audino** (#0531 — *Hearing Pokémon*, tiếng Nhật: *Tabunne* (タブンネ)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

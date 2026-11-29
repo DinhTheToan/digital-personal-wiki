@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0607"
   - "0607"
-  - "ヒトモシ"
+  - "Hitomoshi"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Litwick](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/607.png)
 
 ## 💡 Nội dung
-**Litwick** (#0607 — *Candle Pokémon*, tiếng Nhật: ヒトモシ) là một Pokémon hệ **Ghost (Ma) / Fire (Lửa)**, được giới thiệu ở **Gen V (Unova)**.
+**Litwick** (#0607 — *Candle Pokémon*, tiếng Nhật: *Hitomoshi* (ヒトモシ)) là một Pokémon hệ **Ghost (Ma) / Fire (Lửa)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

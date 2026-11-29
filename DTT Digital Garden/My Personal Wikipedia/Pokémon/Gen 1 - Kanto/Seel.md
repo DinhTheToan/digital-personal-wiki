@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0086"
   - "0086"
-  - "パウワウ"
+  - "Pawou"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Seel](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/86.png)
 
 ## 💡 Nội dung
-**Seel** (#0086 — *Sea Lion Pokémon*, tiếng Nhật: パウワウ) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen I (Kanto)**.
+**Seel** (#0086 — *Sea Lion Pokémon*, tiếng Nhật: *Pawou* (パウワウ)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

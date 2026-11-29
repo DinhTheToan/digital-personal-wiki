@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0983"
   - "0983"
-  - "ドドゲザン"
+  - "Dodogezan"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Kingambit](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/983.png)
 
 ## 💡 Nội dung
-**Kingambit** (#0983 — *Big Blade Pokémon*, tiếng Nhật: ドドゲザン) là một Pokémon hệ **Dark (Bóng Tối) / Steel (Thép)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Kingambit** (#0983 — *Big Blade Pokémon*, tiếng Nhật: *Dodogezan* (ドドゲザン)) là một Pokémon hệ **Dark (Bóng Tối) / Steel (Thép)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

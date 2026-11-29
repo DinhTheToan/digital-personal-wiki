@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0067"
   - "0067"
-  - "ゴーリキー"
+  - "Goriky"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Machoke](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/67.png)
 
 ## 💡 Nội dung
-**Machoke** (#0067 — *Superpower Pokémon*, tiếng Nhật: ゴーリキー) là một Pokémon hệ **Fighting (Giác Đấu)**, được giới thiệu ở **Gen I (Kanto)**.
+**Machoke** (#0067 — *Superpower Pokémon*, tiếng Nhật: *Goriky* (ゴーリキー)) là một Pokémon hệ **Fighting (Giác Đấu)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

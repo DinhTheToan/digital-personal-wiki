@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0984"
   - "0984"
-  - "イダイナキバ"
+  - "Idainakiba"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Great Tusk](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/984.png)
 
 ## 💡 Nội dung
-**Great Tusk** (#0984 — *Paradox Pokémon*, tiếng Nhật: イダイナキバ) là một Pokémon hệ **Ground (Đất) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Great Tusk** (#0984 — *Paradox Pokémon*, tiếng Nhật: *Idainakiba* (イダイナキバ)) là một Pokémon hệ **Ground (Đất) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

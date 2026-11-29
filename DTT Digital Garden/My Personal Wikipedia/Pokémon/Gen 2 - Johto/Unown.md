@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0201"
   - "0201"
-  - "アンノーン"
+  - "Unknown"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -15,7 +15,7 @@ tags:
 ![Unown](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/201.png)
 
 ## 💡 Nội dung
-**Unown** (#0201 — *Symbol Pokémon*, tiếng Nhật: アンノーン) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen II (Johto)**.
+**Unown** (#0201 — *Symbol Pokémon*, tiếng Nhật: *Unknown* (アンノーン)) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0075"
   - "0075"
-  - "ゴローン"
+  - "Golone"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Graveler](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/75.png)
 
 ## 💡 Nội dung
-**Graveler** (#0075 — *Rock Pokémon*, tiếng Nhật: ゴローン) là một Pokémon hệ **Rock (Đá) / Ground (Đất)**, được giới thiệu ở **Gen I (Kanto)**.
+**Graveler** (#0075 — *Rock Pokémon*, tiếng Nhật: *Golone* (ゴローン)) là một Pokémon hệ **Rock (Đá) / Ground (Đất)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

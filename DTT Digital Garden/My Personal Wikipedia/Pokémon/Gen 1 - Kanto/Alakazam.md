@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0065"
   - "0065"
-  - "フーディン"
+  - "Foodin"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Alakazam](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/65.png)
 
 ## 💡 Nội dung
-**Alakazam** (#0065 — *Psi Pokémon*, tiếng Nhật: フーディン) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen I (Kanto)**.
+**Alakazam** (#0065 — *Psi Pokémon*, tiếng Nhật: *Foodin* (フーディン)) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

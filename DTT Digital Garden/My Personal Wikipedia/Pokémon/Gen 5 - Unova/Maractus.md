@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0556"
   - "0556"
-  - "マラカッチ"
+  - "Maracacchi"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Maractus](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/556.png)
 
 ## 💡 Nội dung
-**Maractus** (#0556 — *Cactus Pokémon*, tiếng Nhật: マラカッチ) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen V (Unova)**.
+**Maractus** (#0556 — *Cactus Pokémon*, tiếng Nhật: *Maracacchi* (マラカッチ)) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

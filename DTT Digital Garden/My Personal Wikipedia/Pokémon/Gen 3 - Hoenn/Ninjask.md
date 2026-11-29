@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0291"
   - "0291"
-  - "テッカニン"
+  - "Tekkanin"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +16,7 @@ tags:
 ![Ninjask](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/291.png)
 
 ## 💡 Nội dung
-**Ninjask** (#0291 — *Ninja Pokémon*, tiếng Nhật: テッカニン) là một Pokémon hệ **Bug (Côn Trùng) / Flying (Bay)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Ninjask** (#0291 — *Ninja Pokémon*, tiếng Nhật: *Tekkanin* (テッカニン)) là một Pokémon hệ **Bug (Côn Trùng) / Flying (Bay)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

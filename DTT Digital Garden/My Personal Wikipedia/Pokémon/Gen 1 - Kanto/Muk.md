@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0089"
   - "0089"
-  - "ベトベトン"
+  - "Betbeton"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Muk](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/89.png)
 
 ## 💡 Nội dung
-**Muk** (#0089 — *Sludge Pokémon*, tiếng Nhật: ベトベトン) là một Pokémon hệ **Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
+**Muk** (#0089 — *Sludge Pokémon*, tiếng Nhật: *Betbeton* (ベトベトン)) là một Pokémon hệ **Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

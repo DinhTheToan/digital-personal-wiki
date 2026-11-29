@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0103"
   - "0103"
-  - "ナッシー"
+  - "Nassy"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Exeggutor](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/103.png)
 
 ## 💡 Nội dung
-**Exeggutor** (#0103 — *Coconut Pokémon*, tiếng Nhật: ナッシー) là một Pokémon hệ **Grass (Cỏ) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen I (Kanto)**.
+**Exeggutor** (#0103 — *Coconut Pokémon*, tiếng Nhật: *Nassy* (ナッシー)) là một Pokémon hệ **Grass (Cỏ) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

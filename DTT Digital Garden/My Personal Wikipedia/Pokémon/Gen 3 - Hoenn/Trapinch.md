@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0328"
   - "0328"
-  - "ナックラー"
+  - "Nuckrar"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +15,7 @@ tags:
 ![Trapinch](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/328.png)
 
 ## 💡 Nội dung
-**Trapinch** (#0328 — *Ant Pit Pokémon*, tiếng Nhật: ナックラー) là một Pokémon hệ **Ground (Đất)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Trapinch** (#0328 — *Ant Pit Pokémon*, tiếng Nhật: *Nuckrar* (ナックラー)) là một Pokémon hệ **Ground (Đất)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

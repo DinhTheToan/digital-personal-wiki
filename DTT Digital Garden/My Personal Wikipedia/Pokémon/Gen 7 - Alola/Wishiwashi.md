@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0746"
   - "0746"
-  - "ヨワシ"
+  - "Yowashi"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -15,7 +15,7 @@ tags:
 ![Wishiwashi](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/746.png)
 
 ## 💡 Nội dung
-**Wishiwashi** (#0746 — *Small Fry Pokémon*, tiếng Nhật: ヨワシ) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen VII (Alola)**.
+**Wishiwashi** (#0746 — *Small Fry Pokémon*, tiếng Nhật: *Yowashi* (ヨワシ)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

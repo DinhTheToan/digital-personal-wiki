@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0422"
   - "0422"
-  - "カラナクシ"
+  - "Karanakushi"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -15,7 +15,7 @@ tags:
 ![Shellos](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/422.png)
 
 ## 💡 Nội dung
-**Shellos** (#0422 — *Sea Slug Pokémon*, tiếng Nhật: カラナクシ) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Shellos** (#0422 — *Sea Slug Pokémon*, tiếng Nhật: *Karanakushi* (カラナクシ)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

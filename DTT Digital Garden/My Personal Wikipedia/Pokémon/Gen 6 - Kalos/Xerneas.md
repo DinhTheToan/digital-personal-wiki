@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0716"
   - "0716"
-  - "ゼルネアス"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -16,7 +15,7 @@ tags:
 ![Xerneas](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/716.png)
 
 ## 💡 Nội dung
-**Xerneas** (#0716 — *Life Pokémon*, tiếng Nhật: ゼルネアス) là một Pokémon hệ **Fairy (Tiên)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Xerneas** (#0716 — *Life Pokémon*, tiếng Nhật: *Xerneas* (ゼルネアス)) là một Pokémon hệ **Fairy (Tiên)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

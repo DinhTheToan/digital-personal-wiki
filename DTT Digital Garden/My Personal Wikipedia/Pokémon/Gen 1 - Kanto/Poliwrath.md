@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0062"
   - "0062"
-  - "ニョロボン"
+  - "Nyorobon"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Poliwrath](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/62.png)
 
 ## 💡 Nội dung
-**Poliwrath** (#0062 — *Tadpole Pokémon*, tiếng Nhật: ニョロボン) là một Pokémon hệ **Water (Nước) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen I (Kanto)**.
+**Poliwrath** (#0062 — *Tadpole Pokémon*, tiếng Nhật: *Nyorobon* (ニョロボン)) là một Pokémon hệ **Water (Nước) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

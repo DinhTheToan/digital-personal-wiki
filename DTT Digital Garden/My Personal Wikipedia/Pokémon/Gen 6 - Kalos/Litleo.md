@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0667"
   - "0667"
-  - "シシコ"
+  - "Shishiko"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -16,7 +16,7 @@ tags:
 ![Litleo](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/667.png)
 
 ## 💡 Nội dung
-**Litleo** (#0667 — *Lion Cub Pokémon*, tiếng Nhật: シシコ) là một Pokémon hệ **Fire (Lửa) / Normal (Thường)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Litleo** (#0667 — *Lion Cub Pokémon*, tiếng Nhật: *Shishiko* (シシコ)) là một Pokémon hệ **Fire (Lửa) / Normal (Thường)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

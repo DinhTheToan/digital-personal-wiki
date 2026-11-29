@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0715"
   - "0715"
-  - "オンバーン"
+  - "Onvern"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -16,7 +16,7 @@ tags:
 ![Noivern](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/715.png)
 
 ## 💡 Nội dung
-**Noivern** (#0715 — *Sound Wave Pokémon*, tiếng Nhật: オンバーン) là một Pokémon hệ **Flying (Bay) / Dragon (Rồng)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Noivern** (#0715 — *Sound Wave Pokémon*, tiếng Nhật: *Onvern* (オンバーン)) là một Pokémon hệ **Flying (Bay) / Dragon (Rồng)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

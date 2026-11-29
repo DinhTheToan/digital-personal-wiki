@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0834"
   - "0834"
-  - "カジリガメ"
+  - "Kajirigame"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -16,7 +16,7 @@ tags:
 ![Drednaw](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/834.png)
 
 ## 💡 Nội dung
-**Drednaw** (#0834 — *Bite Pokémon*, tiếng Nhật: カジリガメ) là một Pokémon hệ **Water (Nước) / Rock (Đá)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Drednaw** (#0834 — *Bite Pokémon*, tiếng Nhật: *Kajirigame* (カジリガメ)) là một Pokémon hệ **Water (Nước) / Rock (Đá)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

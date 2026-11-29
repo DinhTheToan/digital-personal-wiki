@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0669"
   - "0669"
-  - "フラベベ"
+  - "Flabebe"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -15,7 +15,7 @@ tags:
 ![Flabébé](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/669.png)
 
 ## 💡 Nội dung
-**Flabébé** (#0669 — *Single Bloom Pokémon*, tiếng Nhật: フラベベ) là một Pokémon hệ **Fairy (Tiên)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Flabébé** (#0669 — *Single Bloom Pokémon*, tiếng Nhật: *Flabebe* (フラベベ)) là một Pokémon hệ **Fairy (Tiên)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

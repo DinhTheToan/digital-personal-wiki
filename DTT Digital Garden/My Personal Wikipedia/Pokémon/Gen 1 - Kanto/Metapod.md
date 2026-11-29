@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0011"
   - "0011"
-  - "トランセル"
+  - "Transel"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Metapod](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/11.png)
 
 ## 💡 Nội dung
-**Metapod** (#0011 — *Cocoon Pokémon*, tiếng Nhật: トランセル) là một Pokémon hệ **Bug (Côn Trùng)**, được giới thiệu ở **Gen I (Kanto)**.
+**Metapod** (#0011 — *Cocoon Pokémon*, tiếng Nhật: *Transel* (トランセル)) là một Pokémon hệ **Bug (Côn Trùng)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

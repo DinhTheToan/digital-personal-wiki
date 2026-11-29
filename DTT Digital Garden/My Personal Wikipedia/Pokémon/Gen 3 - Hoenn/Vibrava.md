@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0329"
   - "0329"
-  - "ビブラーバ"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +15,7 @@ tags:
 ![Vibrava](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/329.png)
 
 ## 💡 Nội dung
-**Vibrava** (#0329 — *Vibration Pokémon*, tiếng Nhật: ビブラーバ) là một Pokémon hệ **Ground (Đất) / Dragon (Rồng)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Vibrava** (#0329 — *Vibration Pokémon*, tiếng Nhật: *Vibrava* (ビブラーバ)) là một Pokémon hệ **Ground (Đất) / Dragon (Rồng)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

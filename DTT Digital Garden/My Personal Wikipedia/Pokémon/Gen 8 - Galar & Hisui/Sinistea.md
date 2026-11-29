@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0854"
   - "0854"
-  - "ヤバチャ"
+  - "Yabacha"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -15,7 +15,7 @@ tags:
 ![Sinistea](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/854.png)
 
 ## 💡 Nội dung
-**Sinistea** (#0854 — *Black Tea Pokémon*, tiếng Nhật: ヤバチャ) là một Pokémon hệ **Ghost (Ma)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Sinistea** (#0854 — *Black Tea Pokémon*, tiếng Nhật: *Yabacha* (ヤバチャ)) là một Pokémon hệ **Ghost (Ma)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

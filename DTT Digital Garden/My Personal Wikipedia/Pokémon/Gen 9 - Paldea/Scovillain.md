@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0952"
   - "0952"
-  - "スコヴィラン"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +15,7 @@ tags:
 ![Scovillain](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/952.png)
 
 ## 💡 Nội dung
-**Scovillain** (#0952 — *Spicy Pepper Pokémon*, tiếng Nhật: スコヴィラン) là một Pokémon hệ **Grass (Cỏ) / Fire (Lửa)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Scovillain** (#0952 — *Spicy Pepper Pokémon*, tiếng Nhật: *Scovillain* (スコヴィラン)) là một Pokémon hệ **Grass (Cỏ) / Fire (Lửa)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

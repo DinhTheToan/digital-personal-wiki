@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0001"
   - "0001"
-  - "フシギダネ"
+  - "Fushigidane"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -17,7 +17,7 @@ tags:
 ![Bulbasaur](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1.png)
 
 ## 💡 Nội dung
-**Bulbasaur** (#0001 — *Seed Pokémon*, tiếng Nhật: フシギダネ) là một Pokémon hệ **Grass (Cỏ) / Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
+**Bulbasaur** (#0001 — *Seed Pokémon*, tiếng Nhật: *Fushigidane* (フシギダネ)) là một Pokémon hệ **Grass (Cỏ) / Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

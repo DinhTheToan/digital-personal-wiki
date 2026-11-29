@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0236"
   - "0236"
-  - "バルキー"
+  - "Balkie"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +16,7 @@ tags:
 ![Tyrogue](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/236.png)
 
 ## 💡 Nội dung
-**Tyrogue** (#0236 — *Scuffle Pokémon*, tiếng Nhật: バルキー) là một Pokémon hệ **Fighting (Giác Đấu)**, được giới thiệu ở **Gen II (Johto)**.
+**Tyrogue** (#0236 — *Scuffle Pokémon*, tiếng Nhật: *Balkie* (バルキー)) là một Pokémon hệ **Fighting (Giác Đấu)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

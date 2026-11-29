@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0057"
   - "0057"
-  - "オコリザル"
+  - "Okorizaru"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Primeape](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/57.png)
 
 ## 💡 Nội dung
-**Primeape** (#0057 — *Pig Monkey Pokémon*, tiếng Nhật: オコリザル) là một Pokémon hệ **Fighting (Giác Đấu)**, được giới thiệu ở **Gen I (Kanto)**.
+**Primeape** (#0057 — *Pig Monkey Pokémon*, tiếng Nhật: *Okorizaru* (オコリザル)) là một Pokémon hệ **Fighting (Giác Đấu)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

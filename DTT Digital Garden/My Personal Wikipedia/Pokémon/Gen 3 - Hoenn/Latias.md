@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0380"
   - "0380"
-  - "ラティアス"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -17,7 +16,7 @@ tags:
 ![Latias](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/380.png)
 
 ## 💡 Nội dung
-**Latias** (#0380 — *Eon Pokémon*, tiếng Nhật: ラティアス) là một Pokémon hệ **Dragon (Rồng) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Latias** (#0380 — *Eon Pokémon*, tiếng Nhật: *Latias* (ラティアス)) là một Pokémon hệ **Dragon (Rồng) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

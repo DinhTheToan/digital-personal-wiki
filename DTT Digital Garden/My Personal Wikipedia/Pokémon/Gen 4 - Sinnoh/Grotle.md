@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0388"
   - "0388"
-  - "ハヤシガメ"
+  - "Hayashigame"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -15,7 +15,7 @@ tags:
 ![Grotle](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/388.png)
 
 ## 💡 Nội dung
-**Grotle** (#0388 — *Grove Pokémon*, tiếng Nhật: ハヤシガメ) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Grotle** (#0388 — *Grove Pokémon*, tiếng Nhật: *Hayashigame* (ハヤシガメ)) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

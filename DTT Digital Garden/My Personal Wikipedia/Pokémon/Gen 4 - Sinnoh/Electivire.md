@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0466"
   - "0466"
-  - "エレキブル"
+  - "Elekible"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -15,7 +15,7 @@ tags:
 ![Electivire](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/466.png)
 
 ## 💡 Nội dung
-**Electivire** (#0466 — *Thunderbolt Pokémon*, tiếng Nhật: エレキブル) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Electivire** (#0466 — *Thunderbolt Pokémon*, tiếng Nhật: *Elekible* (エレキブル)) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

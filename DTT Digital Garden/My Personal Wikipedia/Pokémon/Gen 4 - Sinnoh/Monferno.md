@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0391"
   - "0391"
-  - "モウカザル"
+  - "Moukazaru"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +16,7 @@ tags:
 ![Monferno](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/391.png)
 
 ## 💡 Nội dung
-**Monferno** (#0391 — *Playful Pokémon*, tiếng Nhật: モウカザル) là một Pokémon hệ **Fire (Lửa) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Monferno** (#0391 — *Playful Pokémon*, tiếng Nhật: *Moukazaru* (モウカザル)) là một Pokémon hệ **Fire (Lửa) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

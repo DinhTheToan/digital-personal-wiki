@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0292"
   - "0292"
-  - "ヌケニン"
+  - "Nukenin"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +16,7 @@ tags:
 ![Shedinja](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/292.png)
 
 ## 💡 Nội dung
-**Shedinja** (#0292 — *Shed Pokémon*, tiếng Nhật: ヌケニン) là một Pokémon hệ **Bug (Côn Trùng) / Ghost (Ma)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Shedinja** (#0292 — *Shed Pokémon*, tiếng Nhật: *Nukenin* (ヌケニン)) là một Pokémon hệ **Bug (Côn Trùng) / Ghost (Ma)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

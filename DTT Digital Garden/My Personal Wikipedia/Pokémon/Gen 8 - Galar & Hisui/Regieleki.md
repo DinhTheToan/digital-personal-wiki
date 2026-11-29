@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0894"
   - "0894"
-  - "レジエレキ"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -16,7 +15,7 @@ tags:
 ![Regieleki](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/894.png)
 
 ## 💡 Nội dung
-**Regieleki** (#0894 — *Electron Pokémon*, tiếng Nhật: レジエレキ) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Regieleki** (#0894 — *Electron Pokémon*, tiếng Nhật: *Regieleki* (レジエレキ)) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

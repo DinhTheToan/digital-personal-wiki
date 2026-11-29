@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0027"
   - "0027"
-  - "サンド"
+  - "Sand"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Sandshrew](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/27.png)
 
 ## 💡 Nội dung
-**Sandshrew** (#0027 — *Mouse Pokémon*, tiếng Nhật: サンド) là một Pokémon hệ **Ground (Đất)**, được giới thiệu ở **Gen I (Kanto)**.
+**Sandshrew** (#0027 — *Mouse Pokémon*, tiếng Nhật: *Sand* (サンド)) là một Pokémon hệ **Ground (Đất)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0159"
   - "0159"
-  - "アリゲイツ"
+  - "Alligates"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -15,7 +15,7 @@ tags:
 ![Croconaw](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/159.png)
 
 ## 💡 Nội dung
-**Croconaw** (#0159 — *Big Jaw Pokémon*, tiếng Nhật: アリゲイツ) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen II (Johto)**.
+**Croconaw** (#0159 — *Big Jaw Pokémon*, tiếng Nhật: *Alligates* (アリゲイツ)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

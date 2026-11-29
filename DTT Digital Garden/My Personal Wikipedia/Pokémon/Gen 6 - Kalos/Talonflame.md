@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0663"
   - "0663"
-  - "ファイアロー"
+  - "Fiarrow"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -16,7 +16,7 @@ tags:
 ![Talonflame](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/663.png)
 
 ## 💡 Nội dung
-**Talonflame** (#0663 — *Scorching Pokémon*, tiếng Nhật: ファイアロー) là một Pokémon hệ **Fire (Lửa) / Flying (Bay)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Talonflame** (#0663 — *Scorching Pokémon*, tiếng Nhật: *Fiarrow* (ファイアロー)) là một Pokémon hệ **Fire (Lửa) / Flying (Bay)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

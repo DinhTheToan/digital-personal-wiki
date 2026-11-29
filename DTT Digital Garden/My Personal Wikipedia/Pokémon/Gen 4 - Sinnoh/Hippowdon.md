@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0450"
   - "0450"
-  - "カバルドン"
+  - "Kabaldon"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -15,7 +15,7 @@ tags:
 ![Hippowdon](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/450.png)
 
 ## 💡 Nội dung
-**Hippowdon** (#0450 — *Heavyweight Pokémon*, tiếng Nhật: カバルドン) là một Pokémon hệ **Ground (Đất)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Hippowdon** (#0450 — *Heavyweight Pokémon*, tiếng Nhật: *Kabaldon* (カバルドン)) là một Pokémon hệ **Ground (Đất)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

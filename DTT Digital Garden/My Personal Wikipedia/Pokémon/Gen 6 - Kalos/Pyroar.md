@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0668"
   - "0668"
-  - "カエンジシ"
+  - "Kaenjishi"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -16,7 +16,7 @@ tags:
 ![Pyroar](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/668.png)
 
 ## 💡 Nội dung
-**Pyroar** (#0668 — *Royal Pokémon*, tiếng Nhật: カエンジシ) là một Pokémon hệ **Fire (Lửa) / Normal (Thường)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Pyroar** (#0668 — *Royal Pokémon*, tiếng Nhật: *Kaenjishi* (カエンジシ)) là một Pokémon hệ **Fire (Lửa) / Normal (Thường)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

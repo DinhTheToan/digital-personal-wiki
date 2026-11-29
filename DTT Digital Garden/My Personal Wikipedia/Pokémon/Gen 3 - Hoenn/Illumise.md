@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0314"
   - "0314"
-  - "イルミーゼ"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +14,7 @@ tags:
 ![Illumise](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/314.png)
 
 ## 💡 Nội dung
-**Illumise** (#0314 — *Firefly Pokémon*, tiếng Nhật: イルミーゼ) là một Pokémon hệ **Bug (Côn Trùng)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Illumise** (#0314 — *Firefly Pokémon*, tiếng Nhật: *Illumise* (イルミーゼ)) là một Pokémon hệ **Bug (Côn Trùng)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

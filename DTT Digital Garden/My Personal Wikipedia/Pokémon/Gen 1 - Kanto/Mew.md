@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0151"
   - "0151"
-  - "ミュウ"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +15,7 @@ tags:
 ![Mew](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/151.png)
 
 ## 💡 Nội dung
-**Mew** (#0151 — *New Species Pokémon*, tiếng Nhật: ミュウ) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen I (Kanto)**.
+**Mew** (#0151 — *New Species Pokémon*, tiếng Nhật: *Mew* (ミュウ)) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0978"
   - "0978"
-  - "シャリタツ"
+  - "Syaritatsu"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Tatsugiri](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/978.png)
 
 ## 💡 Nội dung
-**Tatsugiri** (#0978 — *Mimicry Pokémon*, tiếng Nhật: シャリタツ) là một Pokémon hệ **Dragon (Rồng) / Water (Nước)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Tatsugiri** (#0978 — *Mimicry Pokémon*, tiếng Nhật: *Syaritatsu* (シャリタツ)) là một Pokémon hệ **Dragon (Rồng) / Water (Nước)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

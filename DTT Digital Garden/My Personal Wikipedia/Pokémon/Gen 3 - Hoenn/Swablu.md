@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0333"
   - "0333"
-  - "チルット"
+  - "Tyltto"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +16,7 @@ tags:
 ![Swablu](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/333.png)
 
 ## 💡 Nội dung
-**Swablu** (#0333 — *Cotton Bird Pokémon*, tiếng Nhật: チルット) là một Pokémon hệ **Normal (Thường) / Flying (Bay)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Swablu** (#0333 — *Cotton Bird Pokémon*, tiếng Nhật: *Tyltto* (チルット)) là một Pokémon hệ **Normal (Thường) / Flying (Bay)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

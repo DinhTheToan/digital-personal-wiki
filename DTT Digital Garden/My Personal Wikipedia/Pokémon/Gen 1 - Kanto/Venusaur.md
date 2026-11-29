@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0003"
   - "0003"
-  - "フシギバナ"
+  - "Fushigibana"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Venusaur](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/3.png)
 
 ## 💡 Nội dung
-**Venusaur** (#0003 — *Seed Pokémon*, tiếng Nhật: フシギバナ) là một Pokémon hệ **Grass (Cỏ) / Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
+**Venusaur** (#0003 — *Seed Pokémon*, tiếng Nhật: *Fushigibana* (フシギバナ)) là một Pokémon hệ **Grass (Cỏ) / Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

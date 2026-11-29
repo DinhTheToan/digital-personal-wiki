@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0357"
   - "0357"
-  - "トロピウス"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +15,7 @@ tags:
 ![Tropius](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/357.png)
 
 ## 💡 Nội dung
-**Tropius** (#0357 — *Fruit Pokémon*, tiếng Nhật: トロピウス) là một Pokémon hệ **Grass (Cỏ) / Flying (Bay)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Tropius** (#0357 — *Fruit Pokémon*, tiếng Nhật: *Tropius* (トロピウス)) là một Pokémon hệ **Grass (Cỏ) / Flying (Bay)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0054"
   - "0054"
-  - "コダック"
+  - "Koduck"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Psyduck](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/54.png)
 
 ## 💡 Nội dung
-**Psyduck** (#0054 — *Duck Pokémon*, tiếng Nhật: コダック) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen I (Kanto)**.
+**Psyduck** (#0054 — *Duck Pokémon*, tiếng Nhật: *Koduck* (コダック)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

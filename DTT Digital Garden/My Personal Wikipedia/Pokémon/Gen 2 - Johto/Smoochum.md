@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0238"
   - "0238"
-  - "ムチュール"
+  - "Muchul"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -17,7 +17,7 @@ tags:
 ![Smoochum](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/238.png)
 
 ## 💡 Nội dung
-**Smoochum** (#0238 — *Kiss Pokémon*, tiếng Nhật: ムチュール) là một Pokémon hệ **Ice (Băng) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen II (Johto)**.
+**Smoochum** (#0238 — *Kiss Pokémon*, tiếng Nhật: *Muchul* (ムチュール)) là một Pokémon hệ **Ice (Băng) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

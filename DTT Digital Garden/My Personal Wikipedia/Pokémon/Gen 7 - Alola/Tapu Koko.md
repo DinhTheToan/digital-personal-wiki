@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0785"
   - "0785"
-  - "カプ・コケコ"
+  - "Kapu-Kokeko"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -17,7 +17,7 @@ tags:
 ![Tapu Koko](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/785.png)
 
 ## 💡 Nội dung
-**Tapu Koko** (#0785 — *Land Spirit Pokémon*, tiếng Nhật: カプ・コケコ) là một Pokémon hệ **Electric (Điện) / Fairy (Tiên)**, được giới thiệu ở **Gen VII (Alola)**.
+**Tapu Koko** (#0785 — *Land Spirit Pokémon*, tiếng Nhật: *Kapu-Kokeko* (カプ・コケコ)) là một Pokémon hệ **Electric (Điện) / Fairy (Tiên)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

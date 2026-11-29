@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0372"
   - "0372"
-  - "コモルー"
+  - "Komoruu"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +15,7 @@ tags:
 ![Shelgon](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/372.png)
 
 ## 💡 Nội dung
-**Shelgon** (#0372 — *Endurance Pokémon*, tiếng Nhật: コモルー) là một Pokémon hệ **Dragon (Rồng)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Shelgon** (#0372 — *Endurance Pokémon*, tiếng Nhật: *Komoruu* (コモルー)) là một Pokémon hệ **Dragon (Rồng)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

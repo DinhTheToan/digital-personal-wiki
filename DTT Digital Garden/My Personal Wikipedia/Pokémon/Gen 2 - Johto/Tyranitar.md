@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0248"
   - "0248"
-  - "バンギラス"
+  - "Bangiras"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +16,7 @@ tags:
 ![Tyranitar](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/248.png)
 
 ## 💡 Nội dung
-**Tyranitar** (#0248 — *Armor Pokémon*, tiếng Nhật: バンギラス) là một Pokémon hệ **Rock (Đá) / Dark (Bóng Tối)**, được giới thiệu ở **Gen II (Johto)**.
+**Tyranitar** (#0248 — *Armor Pokémon*, tiếng Nhật: *Bangiras* (バンギラス)) là một Pokémon hệ **Rock (Đá) / Dark (Bóng Tối)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

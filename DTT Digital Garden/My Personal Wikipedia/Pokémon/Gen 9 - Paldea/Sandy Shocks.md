@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0989"
   - "0989"
-  - "スナノケガワ"
+  - "Sunanokegawa"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Sandy Shocks](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/989.png)
 
 ## 💡 Nội dung
-**Sandy Shocks** (#0989 — *Paradox Pokémon*, tiếng Nhật: スナノケガワ) là một Pokémon hệ **Electric (Điện) / Ground (Đất)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Sandy Shocks** (#0989 — *Paradox Pokémon*, tiếng Nhật: *Sunanokegawa* (スナノケガワ)) là một Pokémon hệ **Electric (Điện) / Ground (Đất)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

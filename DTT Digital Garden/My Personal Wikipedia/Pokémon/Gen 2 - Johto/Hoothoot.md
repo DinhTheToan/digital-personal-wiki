@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0163"
   - "0163"
-  - "ホーホー"
+  - "Hoho"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +16,7 @@ tags:
 ![Hoothoot](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/163.png)
 
 ## 💡 Nội dung
-**Hoothoot** (#0163 — *Owl Pokémon*, tiếng Nhật: ホーホー) là một Pokémon hệ **Normal (Thường) / Flying (Bay)**, được giới thiệu ở **Gen II (Johto)**.
+**Hoothoot** (#0163 — *Owl Pokémon*, tiếng Nhật: *Hoho* (ホーホー)) là một Pokémon hệ **Normal (Thường) / Flying (Bay)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

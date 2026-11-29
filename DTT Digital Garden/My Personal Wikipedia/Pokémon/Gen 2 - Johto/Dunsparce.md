@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0206"
   - "0206"
-  - "ノコッチ"
+  - "Nokocchi"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -15,7 +15,7 @@ tags:
 ![Dunsparce](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/206.png)
 
 ## 💡 Nội dung
-**Dunsparce** (#0206 — *Land Snake Pokémon*, tiếng Nhật: ノコッチ) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen II (Johto)**.
+**Dunsparce** (#0206 — *Land Snake Pokémon*, tiếng Nhật: *Nokocchi* (ノコッチ)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

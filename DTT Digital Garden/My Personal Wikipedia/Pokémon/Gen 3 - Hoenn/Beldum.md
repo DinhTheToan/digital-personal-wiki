@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0374"
   - "0374"
-  - "ダンバル"
+  - "Dumbber"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +16,7 @@ tags:
 ![Beldum](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/374.png)
 
 ## 💡 Nội dung
-**Beldum** (#0374 — *Iron Ball Pokémon*, tiếng Nhật: ダンバル) là một Pokémon hệ **Steel (Thép) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Beldum** (#0374 — *Iron Ball Pokémon*, tiếng Nhật: *Dumbber* (ダンバル)) là một Pokémon hệ **Steel (Thép) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

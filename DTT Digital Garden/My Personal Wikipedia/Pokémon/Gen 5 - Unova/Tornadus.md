@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0641"
   - "0641"
-  - "トルネロス"
+  - "Tornelos"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Tornadus](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/641.png)
 
 ## 💡 Nội dung
-**Tornadus** (#0641 — *Cyclone Pokémon*, tiếng Nhật: トルネロス) là một Pokémon hệ **Flying (Bay)**, được giới thiệu ở **Gen V (Unova)**.
+**Tornadus** (#0641 — *Cyclone Pokémon*, tiếng Nhật: *Tornelos* (トルネロス)) là một Pokémon hệ **Flying (Bay)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

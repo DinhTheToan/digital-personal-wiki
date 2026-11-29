@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0419"
   - "0419"
-  - "フローゼル"
+  - "Floazel"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -15,7 +15,7 @@ tags:
 ![Floatzel](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/419.png)
 
 ## 💡 Nội dung
-**Floatzel** (#0419 — *Sea Weasel Pokémon*, tiếng Nhật: フローゼル) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Floatzel** (#0419 — *Sea Weasel Pokémon*, tiếng Nhật: *Floazel* (フローゼル)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

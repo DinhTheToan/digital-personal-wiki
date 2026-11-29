@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0893"
   - "0893"
-  - "ザルード"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -17,7 +16,7 @@ tags:
 ![Zarude](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/893.png)
 
 ## 💡 Nội dung
-**Zarude** (#0893 — *Rogue Monkey Pokémon*, tiếng Nhật: ザルード) là một Pokémon hệ **Dark (Bóng Tối) / Grass (Cỏ)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Zarude** (#0893 — *Rogue Monkey Pokémon*, tiếng Nhật: *Zarude* (ザルード)) là một Pokémon hệ **Dark (Bóng Tối) / Grass (Cỏ)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0733"
   - "0733"
-  - "ドデカバシ"
+  - "Dodekabashi"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +16,7 @@ tags:
 ![Toucannon](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/733.png)
 
 ## 💡 Nội dung
-**Toucannon** (#0733 — *Cannon Pokémon*, tiếng Nhật: ドデカバシ) là một Pokémon hệ **Normal (Thường) / Flying (Bay)**, được giới thiệu ở **Gen VII (Alola)**.
+**Toucannon** (#0733 — *Cannon Pokémon*, tiếng Nhật: *Dodekabashi* (ドデカバシ)) là một Pokémon hệ **Normal (Thường) / Flying (Bay)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

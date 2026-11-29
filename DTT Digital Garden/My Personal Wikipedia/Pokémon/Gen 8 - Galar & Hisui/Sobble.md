@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0816"
   - "0816"
-  - "メッソン"
+  - "Messon"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -16,7 +16,7 @@ tags:
 ![Sobble](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/816.png)
 
 ## 💡 Nội dung
-**Sobble** (#0816 — *Water Lizard Pokémon*, tiếng Nhật: メッソン) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Sobble** (#0816 — *Water Lizard Pokémon*, tiếng Nhật: *Messon* (メッソン)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

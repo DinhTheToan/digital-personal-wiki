@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0138"
   - "0138"
-  - "オムナイト"
+  - "Omnite"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Omanyte](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/138.png)
 
 ## 💡 Nội dung
-**Omanyte** (#0138 — *Spiral Pokémon*, tiếng Nhật: オムナイト) là một Pokémon hệ **Rock (Đá) / Water (Nước)**, được giới thiệu ở **Gen I (Kanto)**.
+**Omanyte** (#0138 — *Spiral Pokémon*, tiếng Nhật: *Omnite* (オムナイト)) là một Pokémon hệ **Rock (Đá) / Water (Nước)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

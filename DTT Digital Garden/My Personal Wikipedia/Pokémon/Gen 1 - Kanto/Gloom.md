@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0044"
   - "0044"
-  - "クサイハナ"
+  - "Kusaihana"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Gloom](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/44.png)
 
 ## 💡 Nội dung
-**Gloom** (#0044 — *Weed Pokémon*, tiếng Nhật: クサイハナ) là một Pokémon hệ **Grass (Cỏ) / Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
+**Gloom** (#0044 — *Weed Pokémon*, tiếng Nhật: *Kusaihana* (クサイハナ)) là một Pokémon hệ **Grass (Cỏ) / Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

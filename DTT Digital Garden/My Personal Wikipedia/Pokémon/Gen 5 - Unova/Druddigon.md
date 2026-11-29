@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0621"
   - "0621"
-  - "クリムガン"
+  - "Crimgan"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Druddigon](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/621.png)
 
 ## 💡 Nội dung
-**Druddigon** (#0621 — *Cave Pokémon*, tiếng Nhật: クリムガン) là một Pokémon hệ **Dragon (Rồng)**, được giới thiệu ở **Gen V (Unova)**.
+**Druddigon** (#0621 — *Cave Pokémon*, tiếng Nhật: *Crimgan* (クリムガン)) là một Pokémon hệ **Dragon (Rồng)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

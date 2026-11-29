@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0053"
   - "0053"
-  - "ペルシアン"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +14,7 @@ tags:
 ![Persian](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/53.png)
 
 ## 💡 Nội dung
-**Persian** (#0053 — *Classy Cat Pokémon*, tiếng Nhật: ペルシアン) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen I (Kanto)**.
+**Persian** (#0053 — *Classy Cat Pokémon*, tiếng Nhật: *Persian* (ペルシアン)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

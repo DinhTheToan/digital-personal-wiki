@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0823"
   - "0823"
-  - "アーマーガア"
+  - "Armorga"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -16,7 +16,7 @@ tags:
 ![Corviknight](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/823.png)
 
 ## 💡 Nội dung
-**Corviknight** (#0823 — *Raven Pokémon*, tiếng Nhật: アーマーガア) là một Pokémon hệ **Flying (Bay) / Steel (Thép)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Corviknight** (#0823 — *Raven Pokémon*, tiếng Nhật: *Armorga* (アーマーガア)) là một Pokémon hệ **Flying (Bay) / Steel (Thép)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

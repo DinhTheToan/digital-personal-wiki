@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0064"
   - "0064"
-  - "ユンゲラー"
+  - "Yungerer"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Kadabra](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/64.png)
 
 ## 💡 Nội dung
-**Kadabra** (#0064 — *Psi Pokémon*, tiếng Nhật: ユンゲラー) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen I (Kanto)**.
+**Kadabra** (#0064 — *Psi Pokémon*, tiếng Nhật: *Yungerer* (ユンゲラー)) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

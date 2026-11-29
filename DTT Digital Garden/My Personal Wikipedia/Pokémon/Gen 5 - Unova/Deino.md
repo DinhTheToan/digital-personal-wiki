@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0633"
   - "0633"
-  - "モノズ"
+  - "Monozu"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Deino](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/633.png)
 
 ## 💡 Nội dung
-**Deino** (#0633 — *Irate Pokémon*, tiếng Nhật: モノズ) là một Pokémon hệ **Dark (Bóng Tối) / Dragon (Rồng)**, được giới thiệu ở **Gen V (Unova)**.
+**Deino** (#0633 — *Irate Pokémon*, tiếng Nhật: *Monozu* (モノズ)) là một Pokémon hệ **Dark (Bóng Tối) / Dragon (Rồng)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

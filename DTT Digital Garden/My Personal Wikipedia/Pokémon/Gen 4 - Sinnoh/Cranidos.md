@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0408"
   - "0408"
-  - "ズガイドス"
+  - "Zugaidos"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -15,7 +15,7 @@ tags:
 ![Cranidos](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/408.png)
 
 ## 💡 Nội dung
-**Cranidos** (#0408 — *Head Butt Pokémon*, tiếng Nhật: ズガイドス) là một Pokémon hệ **Rock (Đá)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Cranidos** (#0408 — *Head Butt Pokémon*, tiếng Nhật: *Zugaidos* (ズガイドス)) là một Pokémon hệ **Rock (Đá)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

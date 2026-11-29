@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0131"
   - "0131"
-  - "ラプラス"
+  - "Laplace"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Lapras](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/131.png)
 
 ## 💡 Nội dung
-**Lapras** (#0131 — *Transport Pokémon*, tiếng Nhật: ラプラス) là một Pokémon hệ **Water (Nước) / Ice (Băng)**, được giới thiệu ở **Gen I (Kanto)**.
+**Lapras** (#0131 — *Transport Pokémon*, tiếng Nhật: *Laplace* (ラプラス)) là một Pokémon hệ **Water (Nước) / Ice (Băng)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

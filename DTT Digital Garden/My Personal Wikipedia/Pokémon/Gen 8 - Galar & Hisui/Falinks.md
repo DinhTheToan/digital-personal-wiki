@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0870"
   - "0870"
-  - "タイレーツ"
+  - "Tairetsu"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -15,7 +15,7 @@ tags:
 ![Falinks](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/870.png)
 
 ## 💡 Nội dung
-**Falinks** (#0870 — *Formation Pokémon*, tiếng Nhật: タイレーツ) là một Pokémon hệ **Fighting (Giác Đấu)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Falinks** (#0870 — *Formation Pokémon*, tiếng Nhật: *Tairetsu* (タイレーツ)) là một Pokémon hệ **Fighting (Giác Đấu)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

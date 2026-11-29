@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0260"
   - "0260"
-  - "ラグラージ"
+  - "Laglarge"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +16,7 @@ tags:
 ![Swampert](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/260.png)
 
 ## 💡 Nội dung
-**Swampert** (#0260 — *Mud Fish Pokémon*, tiếng Nhật: ラグラージ) là một Pokémon hệ **Water (Nước) / Ground (Đất)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Swampert** (#0260 — *Mud Fish Pokémon*, tiếng Nhật: *Laglarge* (ラグラージ)) là một Pokémon hệ **Water (Nước) / Ground (Đất)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0603"
   - "0603"
-  - "シビビール"
+  - "Shibibeel"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Eelektrik](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/603.png)
 
 ## 💡 Nội dung
-**Eelektrik** (#0603 — *EleFish Pokémon*, tiếng Nhật: シビビール) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen V (Unova)**.
+**Eelektrik** (#0603 — *EleFish Pokémon*, tiếng Nhật: *Shibibeel* (シビビール)) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

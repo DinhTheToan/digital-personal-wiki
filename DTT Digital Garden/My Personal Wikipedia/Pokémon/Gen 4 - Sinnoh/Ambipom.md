@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0424"
   - "0424"
-  - "エテボース"
+  - "Eteboth"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -15,7 +15,7 @@ tags:
 ![Ambipom](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/424.png)
 
 ## 💡 Nội dung
-**Ambipom** (#0424 — *Long Tail Pokémon*, tiếng Nhật: エテボース) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Ambipom** (#0424 — *Long Tail Pokémon*, tiếng Nhật: *Eteboth* (エテボース)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

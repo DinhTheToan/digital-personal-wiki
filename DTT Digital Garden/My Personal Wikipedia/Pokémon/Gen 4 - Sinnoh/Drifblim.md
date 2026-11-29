@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0426"
   - "0426"
-  - "フワライド"
+  - "Fuwaride"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +16,7 @@ tags:
 ![Drifblim](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/426.png)
 
 ## 💡 Nội dung
-**Drifblim** (#0426 — *Blimp Pokémon*, tiếng Nhật: フワライド) là một Pokémon hệ **Ghost (Ma) / Flying (Bay)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Drifblim** (#0426 — *Blimp Pokémon*, tiếng Nhật: *Fuwaride* (フワライド)) là một Pokémon hệ **Ghost (Ma) / Flying (Bay)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

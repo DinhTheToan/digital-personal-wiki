@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0533"
   - "0533"
-  - "ドテッコツ"
+  - "Dotekkotsu"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Gurdurr](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/533.png)
 
 ## 💡 Nội dung
-**Gurdurr** (#0533 — *Muscular Pokémon*, tiếng Nhật: ドテッコツ) là một Pokémon hệ **Fighting (Giác Đấu)**, được giới thiệu ở **Gen V (Unova)**.
+**Gurdurr** (#0533 — *Muscular Pokémon*, tiếng Nhật: *Dotekkotsu* (ドテッコツ)) là một Pokémon hệ **Fighting (Giác Đấu)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

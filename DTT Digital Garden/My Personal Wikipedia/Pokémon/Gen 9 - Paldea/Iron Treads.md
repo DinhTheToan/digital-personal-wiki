@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0990"
   - "0990"
-  - "テツノワダチ"
+  - "Tetsunowadachi"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Iron Treads](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/990.png)
 
 ## 💡 Nội dung
-**Iron Treads** (#0990 — *Paradox Pokémon*, tiếng Nhật: テツノワダチ) là một Pokémon hệ **Ground (Đất) / Steel (Thép)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Iron Treads** (#0990 — *Paradox Pokémon*, tiếng Nhật: *Tetsunowadachi* (テツノワダチ)) là một Pokémon hệ **Ground (Đất) / Steel (Thép)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

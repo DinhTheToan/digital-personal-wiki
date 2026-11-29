@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0110"
   - "0110"
-  - "マタドガス"
+  - "Matadogas"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Weezing](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/110.png)
 
 ## 💡 Nội dung
-**Weezing** (#0110 — *Poison Gas Pokémon*, tiếng Nhật: マタドガス) là một Pokémon hệ **Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
+**Weezing** (#0110 — *Poison Gas Pokémon*, tiếng Nhật: *Matadogas* (マタドガス)) là một Pokémon hệ **Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

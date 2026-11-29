@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0377"
   - "0377"
-  - "レジロック"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +15,7 @@ tags:
 ![Regirock](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/377.png)
 
 ## 💡 Nội dung
-**Regirock** (#0377 — *Rock Peak Pokémon*, tiếng Nhật: レジロック) là một Pokémon hệ **Rock (Đá)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Regirock** (#0377 — *Rock Peak Pokémon*, tiếng Nhật: *Regirock* (レジロック)) là một Pokémon hệ **Rock (Đá)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

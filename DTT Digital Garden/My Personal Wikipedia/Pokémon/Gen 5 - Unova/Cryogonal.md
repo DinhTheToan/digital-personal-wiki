@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0615"
   - "0615"
-  - "フリージオ"
+  - "Freegeo"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Cryogonal](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/615.png)
 
 ## 💡 Nội dung
-**Cryogonal** (#0615 — *Crystallizing Pokémon*, tiếng Nhật: フリージオ) là một Pokémon hệ **Ice (Băng)**, được giới thiệu ở **Gen V (Unova)**.
+**Cryogonal** (#0615 — *Crystallizing Pokémon*, tiếng Nhật: *Freegeo* (フリージオ)) là một Pokémon hệ **Ice (Băng)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

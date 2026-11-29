@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0913"
   - "0913"
-  - "ウェルカモ"
+  - "Welkamo"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -15,7 +15,7 @@ tags:
 ![Quaxwell](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/913.png)
 
 ## 💡 Nội dung
-**Quaxwell** (#0913 — *Practicing Pokémon*, tiếng Nhật: ウェルカモ) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Quaxwell** (#0913 — *Practicing Pokémon*, tiếng Nhật: *Welkamo* (ウェルカモ)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

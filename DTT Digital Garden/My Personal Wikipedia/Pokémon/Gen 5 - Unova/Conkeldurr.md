@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0534"
   - "0534"
-  - "ローブシン"
+  - "Roubushin"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Conkeldurr](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/534.png)
 
 ## 💡 Nội dung
-**Conkeldurr** (#0534 — *Muscular Pokémon*, tiếng Nhật: ローブシン) là một Pokémon hệ **Fighting (Giác Đấu)**, được giới thiệu ở **Gen V (Unova)**.
+**Conkeldurr** (#0534 — *Muscular Pokémon*, tiếng Nhật: *Roubushin* (ローブシン)) là một Pokémon hệ **Fighting (Giác Đấu)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

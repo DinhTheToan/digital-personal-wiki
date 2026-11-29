@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0837"
   - "0837"
-  - "タンドン"
+  - "Tandon"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -15,7 +15,7 @@ tags:
 ![Rolycoly](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/837.png)
 
 ## 💡 Nội dung
-**Rolycoly** (#0837 — *Coal Pokémon*, tiếng Nhật: タンドン) là một Pokémon hệ **Rock (Đá)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Rolycoly** (#0837 — *Coal Pokémon*, tiếng Nhật: *Tandon* (タンドン)) là một Pokémon hệ **Rock (Đá)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

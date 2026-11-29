@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0340"
   - "0340"
-  - "ナマズン"
+  - "Namazun"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +16,7 @@ tags:
 ![Whiscash](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/340.png)
 
 ## 💡 Nội dung
-**Whiscash** (#0340 — *Whiskers Pokémon*, tiếng Nhật: ナマズン) là một Pokémon hệ **Water (Nước) / Ground (Đất)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Whiscash** (#0340 — *Whiskers Pokémon*, tiếng Nhật: *Namazun* (ナマズン)) là một Pokémon hệ **Water (Nước) / Ground (Đất)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

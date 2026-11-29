@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0139"
   - "0139"
-  - "オムスター"
+  - "Omstar"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Omastar](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/139.png)
 
 ## 💡 Nội dung
-**Omastar** (#0139 — *Spiral Pokémon*, tiếng Nhật: オムスター) là một Pokémon hệ **Rock (Đá) / Water (Nước)**, được giới thiệu ở **Gen I (Kanto)**.
+**Omastar** (#0139 — *Spiral Pokémon*, tiếng Nhật: *Omstar* (オムスター)) là một Pokémon hệ **Rock (Đá) / Water (Nước)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

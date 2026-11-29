@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0142"
   - "0142"
-  - "プテラ"
+  - "Ptera"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Aerodactyl](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/142.png)
 
 ## 💡 Nội dung
-**Aerodactyl** (#0142 — *Fossil Pokémon*, tiếng Nhật: プテラ) là một Pokémon hệ **Rock (Đá) / Flying (Bay)**, được giới thiệu ở **Gen I (Kanto)**.
+**Aerodactyl** (#0142 — *Fossil Pokémon*, tiếng Nhật: *Ptera* (プテラ)) là một Pokémon hệ **Rock (Đá) / Flying (Bay)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0493"
   - "0493"
-  - "アルセウス"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +15,7 @@ tags:
 ![Arceus](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/493.png)
 
 ## 💡 Nội dung
-**Arceus** (#0493 — *Alpha Pokémon*, tiếng Nhật: アルセウス) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Arceus** (#0493 — *Alpha Pokémon*, tiếng Nhật: *Arceus* (アルセウス)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

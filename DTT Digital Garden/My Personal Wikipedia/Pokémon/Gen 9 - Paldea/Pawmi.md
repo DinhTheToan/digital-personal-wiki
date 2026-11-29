@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0921"
   - "0921"
-  - "パモ"
+  - "Pamo"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -15,7 +15,7 @@ tags:
 ![Pawmi](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/921.png)
 
 ## 💡 Nội dung
-**Pawmi** (#0921 — *Mouse Pokémon*, tiếng Nhật: パモ) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Pawmi** (#0921 — *Mouse Pokémon*, tiếng Nhật: *Pamo* (パモ)) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

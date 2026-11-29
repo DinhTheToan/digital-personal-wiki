@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0825"
   - "0825"
-  - "レドームシ"
+  - "Redomushi"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -16,7 +16,7 @@ tags:
 ![Dottler](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/825.png)
 
 ## 💡 Nội dung
-**Dottler** (#0825 — *Radome Pokémon*, tiếng Nhật: レドームシ) là một Pokémon hệ **Bug (Côn Trùng) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Dottler** (#0825 — *Radome Pokémon*, tiếng Nhật: *Redomushi* (レドームシ)) là một Pokémon hệ **Bug (Côn Trùng) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

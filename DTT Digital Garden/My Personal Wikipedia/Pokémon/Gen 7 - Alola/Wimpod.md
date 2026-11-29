@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0767"
   - "0767"
-  - "コソクムシ"
+  - "Kosokumushi"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +16,7 @@ tags:
 ![Wimpod](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/767.png)
 
 ## 💡 Nội dung
-**Wimpod** (#0767 — *Turn Tail Pokémon*, tiếng Nhật: コソクムシ) là một Pokémon hệ **Bug (Côn Trùng) / Water (Nước)**, được giới thiệu ở **Gen VII (Alola)**.
+**Wimpod** (#0767 — *Turn Tail Pokémon*, tiếng Nhật: *Kosokumushi* (コソクムシ)) là một Pokémon hệ **Bug (Côn Trùng) / Water (Nước)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

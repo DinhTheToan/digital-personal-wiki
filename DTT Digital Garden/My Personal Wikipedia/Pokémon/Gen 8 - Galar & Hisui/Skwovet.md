@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0819"
   - "0819"
-  - "ホシガリス"
+  - "Hoshigarisu"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -15,7 +15,7 @@ tags:
 ![Skwovet](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/819.png)
 
 ## 💡 Nội dung
-**Skwovet** (#0819 — *Cheeky Pokémon*, tiếng Nhật: ホシガリス) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Skwovet** (#0819 — *Cheeky Pokémon*, tiếng Nhật: *Hoshigarisu* (ホシガリス)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

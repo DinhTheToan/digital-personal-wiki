@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0776"
   - "0776"
-  - "バクガメス"
+  - "Bakugames"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +16,7 @@ tags:
 ![Turtonator](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/776.png)
 
 ## 💡 Nội dung
-**Turtonator** (#0776 — *Blast Turtle Pokémon*, tiếng Nhật: バクガメス) là một Pokémon hệ **Fire (Lửa) / Dragon (Rồng)**, được giới thiệu ở **Gen VII (Alola)**.
+**Turtonator** (#0776 — *Blast Turtle Pokémon*, tiếng Nhật: *Bakugames* (バクガメス)) là một Pokémon hệ **Fire (Lửa) / Dragon (Rồng)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

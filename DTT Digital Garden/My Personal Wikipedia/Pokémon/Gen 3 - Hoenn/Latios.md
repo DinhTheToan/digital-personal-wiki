@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0381"
   - "0381"
-  - "ラティオス"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -17,7 +16,7 @@ tags:
 ![Latios](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/381.png)
 
 ## 💡 Nội dung
-**Latios** (#0381 — *Eon Pokémon*, tiếng Nhật: ラティオス) là một Pokémon hệ **Dragon (Rồng) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Latios** (#0381 — *Eon Pokémon*, tiếng Nhật: *Latios* (ラティオス)) là một Pokémon hệ **Dragon (Rồng) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

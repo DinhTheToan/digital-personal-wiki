@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0528"
   - "0528"
-  - "ココロモリ"
+  - "Kokoromori"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Swoobat](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/528.png)
 
 ## 💡 Nội dung
-**Swoobat** (#0528 — *Courting Pokémon*, tiếng Nhật: ココロモリ) là một Pokémon hệ **Psychic (Siêu Linh) / Flying (Bay)**, được giới thiệu ở **Gen V (Unova)**.
+**Swoobat** (#0528 — *Courting Pokémon*, tiếng Nhật: *Kokoromori* (ココロモリ)) là một Pokémon hệ **Psychic (Siêu Linh) / Flying (Bay)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

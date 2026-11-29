@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0813"
   - "0813"
-  - "ヒバニー"
+  - "Hibanny"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -16,7 +16,7 @@ tags:
 ![Scorbunny](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/813.png)
 
 ## 💡 Nội dung
-**Scorbunny** (#0813 — *Rabbit Pokémon*, tiếng Nhật: ヒバニー) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Scorbunny** (#0813 — *Rabbit Pokémon*, tiếng Nhật: *Hibanny* (ヒバニー)) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

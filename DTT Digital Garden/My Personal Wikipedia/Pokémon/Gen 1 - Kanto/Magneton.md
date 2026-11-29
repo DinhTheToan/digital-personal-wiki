@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0082"
   - "0082"
-  - "レアコイル"
+  - "Rarecoil"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Magneton](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/82.png)
 
 ## 💡 Nội dung
-**Magneton** (#0082 — *Magnet Pokémon*, tiếng Nhật: レアコイル) là một Pokémon hệ **Electric (Điện) / Steel (Thép)**, được giới thiệu ở **Gen I (Kanto)**.
+**Magneton** (#0082 — *Magnet Pokémon*, tiếng Nhật: *Rarecoil* (レアコイル)) là một Pokémon hệ **Electric (Điện) / Steel (Thép)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0675"
   - "0675"
-  - "ゴロンダ"
+  - "Goronda"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -16,7 +16,7 @@ tags:
 ![Pangoro](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/675.png)
 
 ## 💡 Nội dung
-**Pangoro** (#0675 — *Daunting Pokémon*, tiếng Nhật: ゴロンダ) là một Pokémon hệ **Fighting (Giác Đấu) / Dark (Bóng Tối)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Pangoro** (#0675 — *Daunting Pokémon*, tiếng Nhật: *Goronda* (ゴロンダ)) là một Pokémon hệ **Fighting (Giác Đấu) / Dark (Bóng Tối)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0332"
   - "0332"
-  - "ノクタス"
+  - "Noctus"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +16,7 @@ tags:
 ![Cacturne](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/332.png)
 
 ## 💡 Nội dung
-**Cacturne** (#0332 — *Scarecrow Pokémon*, tiếng Nhật: ノクタス) là một Pokémon hệ **Grass (Cỏ) / Dark (Bóng Tối)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Cacturne** (#0332 — *Scarecrow Pokémon*, tiếng Nhật: *Noctus* (ノクタス)) là một Pokémon hệ **Grass (Cỏ) / Dark (Bóng Tối)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

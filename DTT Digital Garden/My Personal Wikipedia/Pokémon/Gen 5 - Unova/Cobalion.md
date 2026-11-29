@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0638"
   - "0638"
-  - "コバルオン"
+  - "Cobalon"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -17,7 +17,7 @@ tags:
 ![Cobalion](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/638.png)
 
 ## 💡 Nội dung
-**Cobalion** (#0638 — *Iron Will Pokémon*, tiếng Nhật: コバルオン) là một Pokémon hệ **Steel (Thép) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen V (Unova)**.
+**Cobalion** (#0638 — *Iron Will Pokémon*, tiếng Nhật: *Cobalon* (コバルオン)) là một Pokémon hệ **Steel (Thép) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

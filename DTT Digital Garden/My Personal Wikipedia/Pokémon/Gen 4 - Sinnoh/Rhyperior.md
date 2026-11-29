@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0464"
   - "0464"
-  - "ドサイドン"
+  - "Dosidon"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +16,7 @@ tags:
 ![Rhyperior](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/464.png)
 
 ## 💡 Nội dung
-**Rhyperior** (#0464 — *Drill Pokémon*, tiếng Nhật: ドサイドン) là một Pokémon hệ **Ground (Đất) / Rock (Đá)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Rhyperior** (#0464 — *Drill Pokémon*, tiếng Nhật: *Dosidon* (ドサイドン)) là một Pokémon hệ **Ground (Đất) / Rock (Đá)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

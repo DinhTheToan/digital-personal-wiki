@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0183"
   - "0183"
-  - "マリル"
+  - "Maril"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +16,7 @@ tags:
 ![Marill](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/183.png)
 
 ## 💡 Nội dung
-**Marill** (#0183 — *Aqua Mouse Pokémon*, tiếng Nhật: マリル) là một Pokémon hệ **Water (Nước) / Fairy (Tiên)**, được giới thiệu ở **Gen II (Johto)**.
+**Marill** (#0183 — *Aqua Mouse Pokémon*, tiếng Nhật: *Maril* (マリル)) là một Pokémon hệ **Water (Nước) / Fairy (Tiên)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

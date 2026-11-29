@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0730"
   - "0730"
-  - "アシレーヌ"
+  - "Ashirene"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +16,7 @@ tags:
 ![Primarina](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/730.png)
 
 ## 💡 Nội dung
-**Primarina** (#0730 — *Soloist Pokémon*, tiếng Nhật: アシレーヌ) là một Pokémon hệ **Water (Nước) / Fairy (Tiên)**, được giới thiệu ở **Gen VII (Alola)**.
+**Primarina** (#0730 — *Soloist Pokémon*, tiếng Nhật: *Ashirene* (アシレーヌ)) là một Pokémon hệ **Water (Nước) / Fairy (Tiên)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

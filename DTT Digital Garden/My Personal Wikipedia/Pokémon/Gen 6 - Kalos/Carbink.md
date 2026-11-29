@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0703"
   - "0703"
-  - "メレシー"
+  - "Melecie"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -16,7 +16,7 @@ tags:
 ![Carbink](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/703.png)
 
 ## 💡 Nội dung
-**Carbink** (#0703 — *Jewel Pokémon*, tiếng Nhật: メレシー) là một Pokémon hệ **Rock (Đá) / Fairy (Tiên)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Carbink** (#0703 — *Jewel Pokémon*, tiếng Nhật: *Melecie* (メレシー)) là một Pokémon hệ **Rock (Đá) / Fairy (Tiên)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

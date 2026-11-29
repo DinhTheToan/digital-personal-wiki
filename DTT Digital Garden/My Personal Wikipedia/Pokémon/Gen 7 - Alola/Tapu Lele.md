@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0786"
   - "0786"
-  - "カプ・テテフ"
+  - "Kapu-Tetefu"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -17,7 +17,7 @@ tags:
 ![Tapu Lele](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/786.png)
 
 ## 💡 Nội dung
-**Tapu Lele** (#0786 — *Land Spirit Pokémon*, tiếng Nhật: カプ・テテフ) là một Pokémon hệ **Psychic (Siêu Linh) / Fairy (Tiên)**, được giới thiệu ở **Gen VII (Alola)**.
+**Tapu Lele** (#0786 — *Land Spirit Pokémon*, tiếng Nhật: *Kapu-Tetefu* (カプ・テテフ)) là một Pokémon hệ **Psychic (Siêu Linh) / Fairy (Tiên)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

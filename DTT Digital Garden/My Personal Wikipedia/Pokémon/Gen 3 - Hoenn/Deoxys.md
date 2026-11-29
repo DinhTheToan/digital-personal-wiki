@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0386"
   - "0386"
-  - "デオキシス"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +15,7 @@ tags:
 ![Deoxys](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/386.png)
 
 ## 💡 Nội dung
-**Deoxys** (#0386 — *DNA Pokémon*, tiếng Nhật: デオキシス) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Deoxys** (#0386 — *DNA Pokémon*, tiếng Nhật: *Deoxys* (デオキシス)) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

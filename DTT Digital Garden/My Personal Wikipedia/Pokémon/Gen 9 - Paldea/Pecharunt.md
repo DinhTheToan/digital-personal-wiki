@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#1025"
   - "1025"
-  - "モモワロウ"
+  - "Momowarou"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -17,7 +17,7 @@ tags:
 ![Pecharunt](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1025.png)
 
 ## 💡 Nội dung
-**Pecharunt** (#1025 — *Subjugation Pokémon*, tiếng Nhật: モモワロウ) là một Pokémon hệ **Poison (Độc) / Ghost (Ma)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Pecharunt** (#1025 — *Subjugation Pokémon*, tiếng Nhật: *Momowarou* (モモワロウ)) là một Pokémon hệ **Poison (Độc) / Ghost (Ma)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

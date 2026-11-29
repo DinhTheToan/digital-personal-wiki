@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0957"
   - "0957"
-  - "カヌチャン"
+  - "Kanuchan"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Tinkatink](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/957.png)
 
 ## 💡 Nội dung
-**Tinkatink** (#0957 — *Metalsmith Pokémon*, tiếng Nhật: カヌチャン) là một Pokémon hệ **Fairy (Tiên) / Steel (Thép)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Tinkatink** (#0957 — *Metalsmith Pokémon*, tiếng Nhật: *Kanuchan* (カヌチャン)) là một Pokémon hệ **Fairy (Tiên) / Steel (Thép)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

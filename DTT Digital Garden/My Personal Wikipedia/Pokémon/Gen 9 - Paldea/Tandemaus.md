@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0924"
   - "0924"
-  - "ワッカネズミ"
+  - "Wakkanezumi"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -15,7 +15,7 @@ tags:
 ![Tandemaus](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/924.png)
 
 ## 💡 Nội dung
-**Tandemaus** (#0924 — *Couple Pokémon*, tiếng Nhật: ワッカネズミ) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Tandemaus** (#0924 — *Couple Pokémon*, tiếng Nhật: *Wakkanezumi* (ワッカネズミ)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

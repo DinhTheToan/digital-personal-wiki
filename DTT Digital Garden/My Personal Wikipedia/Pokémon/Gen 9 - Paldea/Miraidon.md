@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#1008"
   - "1008"
-  - "ミライドン"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -17,7 +16,7 @@ tags:
 ![Miraidon](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1008.png)
 
 ## 💡 Nội dung
-**Miraidon** (#1008 — *Paradox Pokémon*, tiếng Nhật: ミライドン) là một Pokémon hệ **Electric (Điện) / Dragon (Rồng)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Miraidon** (#1008 — *Paradox Pokémon*, tiếng Nhật: *Miraidon* (ミライドン)) là một Pokémon hệ **Electric (Điện) / Dragon (Rồng)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

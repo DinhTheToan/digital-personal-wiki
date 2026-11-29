@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0407"
   - "0407"
-  - "ロズレイド"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +15,7 @@ tags:
 ![Roserade](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/407.png)
 
 ## 💡 Nội dung
-**Roserade** (#0407 — *Bouquet Pokémon*, tiếng Nhật: ロズレイド) là một Pokémon hệ **Grass (Cỏ) / Poison (Độc)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Roserade** (#0407 — *Bouquet Pokémon*, tiếng Nhật: *Roserade* (ロズレイド)) là một Pokémon hệ **Grass (Cỏ) / Poison (Độc)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

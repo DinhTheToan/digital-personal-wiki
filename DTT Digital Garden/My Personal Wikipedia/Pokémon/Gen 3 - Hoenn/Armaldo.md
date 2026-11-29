@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0348"
   - "0348"
-  - "アーマルド"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +15,7 @@ tags:
 ![Armaldo](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/348.png)
 
 ## 💡 Nội dung
-**Armaldo** (#0348 — *Plate Pokémon*, tiếng Nhật: アーマルド) là một Pokémon hệ **Rock (Đá) / Bug (Côn Trùng)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Armaldo** (#0348 — *Plate Pokémon*, tiếng Nhật: *Armaldo* (アーマルド)) là một Pokémon hệ **Rock (Đá) / Bug (Côn Trùng)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

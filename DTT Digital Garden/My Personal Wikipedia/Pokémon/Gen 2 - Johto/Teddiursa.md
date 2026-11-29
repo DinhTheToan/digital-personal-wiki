@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0216"
   - "0216"
-  - "ヒメグマ"
+  - "Himeguma"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -15,7 +15,7 @@ tags:
 ![Teddiursa](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/216.png)
 
 ## 💡 Nội dung
-**Teddiursa** (#0216 — *Little Bear Pokémon*, tiếng Nhật: ヒメグマ) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen II (Johto)**.
+**Teddiursa** (#0216 — *Little Bear Pokémon*, tiếng Nhật: *Himeguma* (ヒメグマ)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

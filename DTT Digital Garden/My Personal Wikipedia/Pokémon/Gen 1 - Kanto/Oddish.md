@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0043"
   - "0043"
-  - "ナゾノクサ"
+  - "Nazonokusa"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Oddish](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/43.png)
 
 ## 💡 Nội dung
-**Oddish** (#0043 — *Weed Pokémon*, tiếng Nhật: ナゾノクサ) là một Pokémon hệ **Grass (Cỏ) / Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
+**Oddish** (#0043 — *Weed Pokémon*, tiếng Nhật: *Nazonokusa* (ナゾノクサ)) là một Pokémon hệ **Grass (Cỏ) / Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

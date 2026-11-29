@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0945"
   - "0945"
-  - "タギングル"
+  - "Taggingru"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Grafaiai](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/945.png)
 
 ## 💡 Nội dung
-**Grafaiai** (#0945 — *Toxic Monkey Pokémon*, tiếng Nhật: タギングル) là một Pokémon hệ **Poison (Độc) / Normal (Thường)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Grafaiai** (#0945 — *Toxic Monkey Pokémon*, tiếng Nhật: *Taggingru* (タギングル)) là một Pokémon hệ **Poison (Độc) / Normal (Thường)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

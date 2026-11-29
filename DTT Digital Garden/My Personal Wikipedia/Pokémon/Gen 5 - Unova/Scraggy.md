@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0559"
   - "0559"
-  - "ズルッグ"
+  - "Zuruggu"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Scraggy](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/559.png)
 
 ## 💡 Nội dung
-**Scraggy** (#0559 — *Shedding Pokémon*, tiếng Nhật: ズルッグ) là một Pokémon hệ **Dark (Bóng Tối) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen V (Unova)**.
+**Scraggy** (#0559 — *Shedding Pokémon*, tiếng Nhật: *Zuruggu* (ズルッグ)) là một Pokémon hệ **Dark (Bóng Tối) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0015"
   - "0015"
-  - "スピアー"
+  - "Spear"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Beedrill](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/15.png)
 
 ## 💡 Nội dung
-**Beedrill** (#0015 — *Poison Bee Pokémon*, tiếng Nhật: スピアー) là một Pokémon hệ **Bug (Côn Trùng) / Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
+**Beedrill** (#0015 — *Poison Bee Pokémon*, tiếng Nhật: *Spear* (スピアー)) là một Pokémon hệ **Bug (Côn Trùng) / Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0341"
   - "0341"
-  - "ヘイガニ"
+  - "Heigani"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +15,7 @@ tags:
 ![Corphish](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/341.png)
 
 ## 💡 Nội dung
-**Corphish** (#0341 — *Ruffian Pokémon*, tiếng Nhật: ヘイガニ) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Corphish** (#0341 — *Ruffian Pokémon*, tiếng Nhật: *Heigani* (ヘイガニ)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0283"
   - "0283"
-  - "アメタマ"
+  - "Ametama"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +16,7 @@ tags:
 ![Surskit](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/283.png)
 
 ## 💡 Nội dung
-**Surskit** (#0283 — *Pond Skater Pokémon*, tiếng Nhật: アメタマ) là một Pokémon hệ **Bug (Côn Trùng) / Water (Nước)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Surskit** (#0283 — *Pond Skater Pokémon*, tiếng Nhật: *Ametama* (アメタマ)) là một Pokémon hệ **Bug (Côn Trùng) / Water (Nước)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

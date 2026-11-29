@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0955"
   - "0955"
-  - "ヒラヒナ"
+  - "Hirahina"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -15,7 +15,7 @@ tags:
 ![Flittle](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/955.png)
 
 ## 💡 Nội dung
-**Flittle** (#0955 — *Frill Pokémon*, tiếng Nhật: ヒラヒナ) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Flittle** (#0955 — *Frill Pokémon*, tiếng Nhật: *Hirahina* (ヒラヒナ)) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

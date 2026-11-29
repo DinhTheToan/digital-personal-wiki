@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0552"
   - "0552"
-  - "ワルビル"
+  - "Waruvile"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Krokorok](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/552.png)
 
 ## 💡 Nội dung
-**Krokorok** (#0552 — *Desert Croc Pokémon*, tiếng Nhật: ワルビル) là một Pokémon hệ **Ground (Đất) / Dark (Bóng Tối)**, được giới thiệu ở **Gen V (Unova)**.
+**Krokorok** (#0552 — *Desert Croc Pokémon*, tiếng Nhật: *Waruvile* (ワルビル)) là một Pokémon hệ **Ground (Đất) / Dark (Bóng Tối)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

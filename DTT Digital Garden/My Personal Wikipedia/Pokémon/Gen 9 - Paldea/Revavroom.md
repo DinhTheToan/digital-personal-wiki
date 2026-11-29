@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0966"
   - "0966"
-  - "ブロロローム"
+  - "Burororoom"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Revavroom](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/966.png)
 
 ## 💡 Nội dung
-**Revavroom** (#0966 — *Multi-Cyl Pokémon*, tiếng Nhật: ブロロローム) là một Pokémon hệ **Steel (Thép) / Poison (Độc)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Revavroom** (#0966 — *Multi-Cyl Pokémon*, tiếng Nhật: *Burororoom* (ブロロローム)) là một Pokémon hệ **Steel (Thép) / Poison (Độc)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

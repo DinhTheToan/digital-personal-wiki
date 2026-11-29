@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0751"
   - "0751"
-  - "シズクモ"
+  - "Shizukumo"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +16,7 @@ tags:
 ![Dewpider](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/751.png)
 
 ## 💡 Nội dung
-**Dewpider** (#0751 — *Water Bubble Pokémon*, tiếng Nhật: シズクモ) là một Pokémon hệ **Water (Nước) / Bug (Côn Trùng)**, được giới thiệu ở **Gen VII (Alola)**.
+**Dewpider** (#0751 — *Water Bubble Pokémon*, tiếng Nhật: *Shizukumo* (シズクモ)) là một Pokémon hệ **Water (Nước) / Bug (Côn Trùng)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

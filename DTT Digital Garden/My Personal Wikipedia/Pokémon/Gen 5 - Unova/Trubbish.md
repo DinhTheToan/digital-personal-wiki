@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0568"
   - "0568"
-  - "ヤブクロン"
+  - "Yabukuron"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Trubbish](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/568.png)
 
 ## 💡 Nội dung
-**Trubbish** (#0568 — *Trash Bag Pokémon*, tiếng Nhật: ヤブクロン) là một Pokémon hệ **Poison (Độc)**, được giới thiệu ở **Gen V (Unova)**.
+**Trubbish** (#0568 — *Trash Bag Pokémon*, tiếng Nhật: *Yabukuron* (ヤブクロン)) là một Pokémon hệ **Poison (Độc)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

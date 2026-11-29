@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0557"
   - "0557"
-  - "イシズマイ"
+  - "Ishizumai"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Dwebble](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/557.png)
 
 ## 💡 Nội dung
-**Dwebble** (#0557 — *Rock Inn Pokémon*, tiếng Nhật: イシズマイ) là một Pokémon hệ **Bug (Côn Trùng) / Rock (Đá)**, được giới thiệu ở **Gen V (Unova)**.
+**Dwebble** (#0557 — *Rock Inn Pokémon*, tiếng Nhật: *Ishizumai* (イシズマイ)) là một Pokémon hệ **Bug (Côn Trùng) / Rock (Đá)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

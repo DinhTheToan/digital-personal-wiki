@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0553"
   - "0553"
-  - "ワルビアル"
+  - "Waruvial"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Krookodile](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/553.png)
 
 ## 💡 Nội dung
-**Krookodile** (#0553 — *Intimidation Pokémon*, tiếng Nhật: ワルビアル) là một Pokémon hệ **Ground (Đất) / Dark (Bóng Tối)**, được giới thiệu ở **Gen V (Unova)**.
+**Krookodile** (#0553 — *Intimidation Pokémon*, tiếng Nhật: *Waruvial* (ワルビアル)) là một Pokémon hệ **Ground (Đất) / Dark (Bóng Tối)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

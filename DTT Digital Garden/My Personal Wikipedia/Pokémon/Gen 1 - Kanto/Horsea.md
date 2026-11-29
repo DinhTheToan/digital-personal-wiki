@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0116"
   - "0116"
-  - "タッツー"
+  - "Tattu"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Horsea](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/116.png)
 
 ## 💡 Nội dung
-**Horsea** (#0116 — *Dragon Pokémon*, tiếng Nhật: タッツー) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen I (Kanto)**.
+**Horsea** (#0116 — *Dragon Pokémon*, tiếng Nhật: *Tattu* (タッツー)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

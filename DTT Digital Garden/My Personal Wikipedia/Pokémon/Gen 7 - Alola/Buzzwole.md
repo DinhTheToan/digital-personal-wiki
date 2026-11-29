@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0794"
   - "0794"
-  - "マッシブーン"
+  - "Massivoon"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +16,7 @@ tags:
 ![Buzzwole](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/794.png)
 
 ## 💡 Nội dung
-**Buzzwole** (#0794 — *Swollen Pokémon*, tiếng Nhật: マッシブーン) là một Pokémon hệ **Bug (Côn Trùng) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen VII (Alola)**.
+**Buzzwole** (#0794 — *Swollen Pokémon*, tiếng Nhật: *Massivoon* (マッシブーン)) là một Pokémon hệ **Bug (Côn Trùng) / Fighting (Giác Đấu)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

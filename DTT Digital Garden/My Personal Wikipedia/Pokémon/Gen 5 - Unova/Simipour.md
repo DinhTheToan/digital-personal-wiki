@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0516"
   - "0516"
-  - "ヒヤッキー"
+  - "Hiyakkie"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Simipour](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/516.png)
 
 ## 💡 Nội dung
-**Simipour** (#0516 — *Geyser Pokémon*, tiếng Nhật: ヒヤッキー) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen V (Unova)**.
+**Simipour** (#0516 — *Geyser Pokémon*, tiếng Nhật: *Hiyakkie* (ヒヤッキー)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

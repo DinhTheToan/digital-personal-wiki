@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0337"
   - "0337"
-  - "ルナトーン"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +15,7 @@ tags:
 ![Lunatone](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/337.png)
 
 ## 💡 Nội dung
-**Lunatone** (#0337 — *Meteorite Pokémon*, tiếng Nhật: ルナトーン) là một Pokémon hệ **Rock (Đá) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Lunatone** (#0337 — *Meteorite Pokémon*, tiếng Nhật: *Lunatone* (ルナトーン)) là một Pokémon hệ **Rock (Đá) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

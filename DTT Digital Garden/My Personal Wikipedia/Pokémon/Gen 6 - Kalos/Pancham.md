@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0674"
   - "0674"
-  - "ヤンチャム"
+  - "Yancham"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -15,7 +15,7 @@ tags:
 ![Pancham](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/674.png)
 
 ## 💡 Nội dung
-**Pancham** (#0674 — *Playful Pokémon*, tiếng Nhật: ヤンチャム) là một Pokémon hệ **Fighting (Giác Đấu)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Pancham** (#0674 — *Playful Pokémon*, tiếng Nhật: *Yancham* (ヤンチャム)) là một Pokémon hệ **Fighting (Giác Đấu)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

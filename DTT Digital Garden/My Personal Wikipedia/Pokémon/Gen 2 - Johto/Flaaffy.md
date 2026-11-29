@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0180"
   - "0180"
-  - "モココ"
+  - "Mokoko"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -15,7 +15,7 @@ tags:
 ![Flaaffy](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/180.png)
 
 ## 💡 Nội dung
-**Flaaffy** (#0180 — *Wool Pokémon*, tiếng Nhật: モココ) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen II (Johto)**.
+**Flaaffy** (#0180 — *Wool Pokémon*, tiếng Nhật: *Mokoko* (モココ)) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

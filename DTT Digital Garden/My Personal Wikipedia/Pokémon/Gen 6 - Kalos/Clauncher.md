@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0692"
   - "0692"
-  - "ウデッポウ"
+  - "Udeppou"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -15,7 +15,7 @@ tags:
 ![Clauncher](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/692.png)
 
 ## 💡 Nội dung
-**Clauncher** (#0692 — *Water Gun Pokémon*, tiếng Nhật: ウデッポウ) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Clauncher** (#0692 — *Water Gun Pokémon*, tiếng Nhật: *Udeppou* (ウデッポウ)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

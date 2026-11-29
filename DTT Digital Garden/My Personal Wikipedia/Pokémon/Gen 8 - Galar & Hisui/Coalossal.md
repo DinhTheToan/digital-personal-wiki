@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0839"
   - "0839"
-  - "セキタンザン"
+  - "Sekitanzan"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -16,7 +16,7 @@ tags:
 ![Coalossal](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/839.png)
 
 ## 💡 Nội dung
-**Coalossal** (#0839 — *Coal Pokémon*, tiếng Nhật: セキタンザン) là một Pokémon hệ **Rock (Đá) / Fire (Lửa)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Coalossal** (#0839 — *Coal Pokémon*, tiếng Nhật: *Sekitanzan* (セキタンザン)) là một Pokémon hệ **Rock (Đá) / Fire (Lửa)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

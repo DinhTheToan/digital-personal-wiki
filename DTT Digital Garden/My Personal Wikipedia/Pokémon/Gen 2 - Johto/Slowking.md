@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0199"
   - "0199"
-  - "ヤドキング"
+  - "Yadoking"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +16,7 @@ tags:
 ![Slowking](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/199.png)
 
 ## 💡 Nội dung
-**Slowking** (#0199 — *Royal Pokémon*, tiếng Nhật: ヤドキング) là một Pokémon hệ **Water (Nước) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen II (Johto)**.
+**Slowking** (#0199 — *Royal Pokémon*, tiếng Nhật: *Yadoking* (ヤドキング)) là một Pokémon hệ **Water (Nước) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

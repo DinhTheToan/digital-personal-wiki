@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0537"
   - "0537"
-  - "ガマゲロゲ"
+  - "Gamageroge"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Seismitoad](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/537.png)
 
 ## 💡 Nội dung
-**Seismitoad** (#0537 — *Vibration Pokémon*, tiếng Nhật: ガマゲロゲ) là một Pokémon hệ **Water (Nước) / Ground (Đất)**, được giới thiệu ở **Gen V (Unova)**.
+**Seismitoad** (#0537 — *Vibration Pokémon*, tiếng Nhật: *Gamageroge* (ガマゲロゲ)) là một Pokémon hệ **Water (Nước) / Ground (Đất)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

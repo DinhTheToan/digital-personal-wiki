@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0025"
   - "0025"
-  - "ピカチュウ"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +14,7 @@ tags:
 ![Pikachu](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png)
 
 ## 💡 Nội dung
-**Pikachu** (#0025 — *Mouse Pokémon*, tiếng Nhật: ピカチュウ) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen I (Kanto)**.
+**Pikachu** (#0025 — *Mouse Pokémon*, tiếng Nhật: *Pikachu* (ピカチュウ)) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

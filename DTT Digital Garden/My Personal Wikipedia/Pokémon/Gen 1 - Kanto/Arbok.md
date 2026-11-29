@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0024"
   - "0024"
-  - "アーボック"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +14,7 @@ tags:
 ![Arbok](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/24.png)
 
 ## 💡 Nội dung
-**Arbok** (#0024 — *Cobra Pokémon*, tiếng Nhật: アーボック) là một Pokémon hệ **Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
+**Arbok** (#0024 — *Cobra Pokémon*, tiếng Nhật: *Arbok* (アーボック)) là một Pokémon hệ **Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

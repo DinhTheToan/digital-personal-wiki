@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0986"
   - "0986"
-  - "アラブルタケ"
+  - "Araburutake"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Brute Bonnet](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/986.png)
 
 ## 💡 Nội dung
-**Brute Bonnet** (#0986 — *Paradox Pokémon*, tiếng Nhật: アラブルタケ) là một Pokémon hệ **Grass (Cỏ) / Dark (Bóng Tối)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Brute Bonnet** (#0986 — *Paradox Pokémon*, tiếng Nhật: *Araburutake* (アラブルタケ)) là một Pokémon hệ **Grass (Cỏ) / Dark (Bóng Tối)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

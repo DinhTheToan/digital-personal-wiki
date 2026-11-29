@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0625"
   - "0625"
-  - "キリキザン"
+  - "Kirikizan"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Bisharp](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/625.png)
 
 ## 💡 Nội dung
-**Bisharp** (#0625 — *Sword Blade Pokémon*, tiếng Nhật: キリキザン) là một Pokémon hệ **Dark (Bóng Tối) / Steel (Thép)**, được giới thiệu ở **Gen V (Unova)**.
+**Bisharp** (#0625 — *Sword Blade Pokémon*, tiếng Nhật: *Kirikizan* (キリキザン)) là một Pokémon hệ **Dark (Bóng Tối) / Steel (Thép)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

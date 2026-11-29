@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0188"
   - "0188"
-  - "ポポッコ"
+  - "Popocco"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +16,7 @@ tags:
 ![Skiploom](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/188.png)
 
 ## 💡 Nội dung
-**Skiploom** (#0188 — *Cottonweed Pokémon*, tiếng Nhật: ポポッコ) là một Pokémon hệ **Grass (Cỏ) / Flying (Bay)**, được giới thiệu ở **Gen II (Johto)**.
+**Skiploom** (#0188 — *Cottonweed Pokémon*, tiếng Nhật: *Popocco* (ポポッコ)) là một Pokémon hệ **Grass (Cỏ) / Flying (Bay)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

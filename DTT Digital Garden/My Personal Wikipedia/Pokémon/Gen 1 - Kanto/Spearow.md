@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0021"
   - "0021"
-  - "オニスズメ"
+  - "Onisuzume"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Spearow](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/21.png)
 
 ## 💡 Nội dung
-**Spearow** (#0021 — *Tiny Bird Pokémon*, tiếng Nhật: オニスズメ) là một Pokémon hệ **Normal (Thường) / Flying (Bay)**, được giới thiệu ở **Gen I (Kanto)**.
+**Spearow** (#0021 — *Tiny Bird Pokémon*, tiếng Nhật: *Onisuzume* (オニスズメ)) là một Pokémon hệ **Normal (Thường) / Flying (Bay)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

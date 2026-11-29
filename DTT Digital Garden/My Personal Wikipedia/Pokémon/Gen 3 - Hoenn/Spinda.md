@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0327"
   - "0327"
-  - "パッチール"
+  - "Patcheel"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +15,7 @@ tags:
 ![Spinda](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/327.png)
 
 ## 💡 Nội dung
-**Spinda** (#0327 — *Spot Panda Pokémon*, tiếng Nhật: パッチール) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Spinda** (#0327 — *Spot Panda Pokémon*, tiếng Nhật: *Patcheel* (パッチール)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

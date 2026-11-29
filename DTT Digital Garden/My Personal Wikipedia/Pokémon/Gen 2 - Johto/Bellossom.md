@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0182"
   - "0182"
-  - "キレイハナ"
+  - "Kireihana"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -15,7 +15,7 @@ tags:
 ![Bellossom](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/182.png)
 
 ## 💡 Nội dung
-**Bellossom** (#0182 — *Flower Pokémon*, tiếng Nhật: キレイハナ) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen II (Johto)**.
+**Bellossom** (#0182 — *Flower Pokémon*, tiếng Nhật: *Kireihana* (キレイハナ)) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

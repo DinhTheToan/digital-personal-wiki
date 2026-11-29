@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0895"
   - "0895"
-  - "レジドラゴ"
+  - "Regidorago"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -16,7 +16,7 @@ tags:
 ![Regidrago](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/895.png)
 
 ## 💡 Nội dung
-**Regidrago** (#0895 — *Dragon Orb Pokémon*, tiếng Nhật: レジドラゴ) là một Pokémon hệ **Dragon (Rồng)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Regidrago** (#0895 — *Dragon Orb Pokémon*, tiếng Nhật: *Regidorago* (レジドラゴ)) là một Pokémon hệ **Dragon (Rồng)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

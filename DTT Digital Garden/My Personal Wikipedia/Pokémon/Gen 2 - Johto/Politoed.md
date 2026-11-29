@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0186"
   - "0186"
-  - "ニョロトノ"
+  - "Nyorotono"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -15,7 +15,7 @@ tags:
 ![Politoed](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/186.png)
 
 ## 💡 Nội dung
-**Politoed** (#0186 — *Frog Pokémon*, tiếng Nhật: ニョロトノ) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen II (Johto)**.
+**Politoed** (#0186 — *Frog Pokémon*, tiếng Nhật: *Nyorotono* (ニョロトノ)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

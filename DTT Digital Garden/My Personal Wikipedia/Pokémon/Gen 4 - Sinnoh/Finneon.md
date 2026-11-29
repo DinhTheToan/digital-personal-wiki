@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0456"
   - "0456"
-  - "ケイコウオ"
+  - "Keikouo"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -15,7 +15,7 @@ tags:
 ![Finneon](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/456.png)
 
 ## 💡 Nội dung
-**Finneon** (#0456 — *Wing Fish Pokémon*, tiếng Nhật: ケイコウオ) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Finneon** (#0456 — *Wing Fish Pokémon*, tiếng Nhật: *Keikouo* (ケイコウオ)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

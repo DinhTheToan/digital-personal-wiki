@@ -6,7 +6,6 @@ slug: nidoran-m
 aliases:
   - "#0032"
   - "0032"
-  - "ニドラン♂"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +15,7 @@ tags:
 ![Nidoran♂](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/32.png)
 
 ## 💡 Nội dung
-**Nidoran♂** (#0032 — *Poison Pin Pokémon*, tiếng Nhật: ニドラン♂) là một Pokémon hệ **Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
+**Nidoran♂** (#0032 — *Poison Pin Pokémon*, tiếng Nhật: *Nidoran♂* (ニドラン♂)) là một Pokémon hệ **Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

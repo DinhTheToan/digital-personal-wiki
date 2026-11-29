@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0873"
   - "0873"
-  - "モスノウ"
+  - "Mothnow"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -16,7 +16,7 @@ tags:
 ![Frosmoth](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/873.png)
 
 ## 💡 Nội dung
-**Frosmoth** (#0873 — *Frost Moth Pokémon*, tiếng Nhật: モスノウ) là một Pokémon hệ **Ice (Băng) / Bug (Côn Trùng)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Frosmoth** (#0873 — *Frost Moth Pokémon*, tiếng Nhật: *Mothnow* (モスノウ)) là một Pokémon hệ **Ice (Băng) / Bug (Côn Trùng)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

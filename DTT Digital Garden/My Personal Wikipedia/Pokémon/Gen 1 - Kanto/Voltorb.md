@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0100"
   - "0100"
-  - "ビリリダマ"
+  - "Biriridama"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Voltorb](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/100.png)
 
 ## 💡 Nội dung
-**Voltorb** (#0100 — *Ball Pokémon*, tiếng Nhật: ビリリダマ) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen I (Kanto)**.
+**Voltorb** (#0100 — *Ball Pokémon*, tiếng Nhật: *Biriridama* (ビリリダマ)) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

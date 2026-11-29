@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0375"
   - "0375"
-  - "メタング"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +15,7 @@ tags:
 ![Metang](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/375.png)
 
 ## 💡 Nội dung
-**Metang** (#0375 — *Iron Claw Pokémon*, tiếng Nhật: メタング) là một Pokémon hệ **Steel (Thép) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Metang** (#0375 — *Iron Claw Pokémon*, tiếng Nhật: *Metang* (メタング)) là một Pokémon hệ **Steel (Thép) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

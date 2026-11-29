@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0740"
   - "0740"
-  - "ケケンカニ"
+  - "Kekenkani"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +16,7 @@ tags:
 ![Crabominable](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/740.png)
 
 ## 💡 Nội dung
-**Crabominable** (#0740 — *Woolly Crab Pokémon*, tiếng Nhật: ケケンカニ) là một Pokémon hệ **Fighting (Giác Đấu) / Ice (Băng)**, được giới thiệu ở **Gen VII (Alola)**.
+**Crabominable** (#0740 — *Woolly Crab Pokémon*, tiếng Nhật: *Kekenkani* (ケケンカニ)) là một Pokémon hệ **Fighting (Giác Đấu) / Ice (Băng)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0961"
   - "0961"
-  - "ウミトリオ"
+  - "Umitrio"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -15,7 +15,7 @@ tags:
 ![Wugtrio](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/961.png)
 
 ## 💡 Nội dung
-**Wugtrio** (#0961 — *Garden Eel Pokémon*, tiếng Nhật: ウミトリオ) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Wugtrio** (#0961 — *Garden Eel Pokémon*, tiếng Nhật: *Umitrio* (ウミトリオ)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0770"
   - "0770"
-  - "シロデスナ"
+  - "Sirodethna"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +16,7 @@ tags:
 ![Palossand](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/770.png)
 
 ## 💡 Nội dung
-**Palossand** (#0770 — *Sand Castle Pokémon*, tiếng Nhật: シロデスナ) là một Pokémon hệ **Ghost (Ma) / Ground (Đất)**, được giới thiệu ở **Gen VII (Alola)**.
+**Palossand** (#0770 — *Sand Castle Pokémon*, tiếng Nhật: *Sirodethna* (シロデスナ)) là một Pokémon hệ **Ghost (Ma) / Ground (Đất)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

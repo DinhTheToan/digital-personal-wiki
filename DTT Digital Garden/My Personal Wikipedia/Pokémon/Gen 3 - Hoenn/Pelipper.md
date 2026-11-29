@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0279"
   - "0279"
-  - "ペリッパー"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +15,7 @@ tags:
 ![Pelipper](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/279.png)
 
 ## 💡 Nội dung
-**Pelipper** (#0279 — *Water Bird Pokémon*, tiếng Nhật: ペリッパー) là một Pokémon hệ **Water (Nước) / Flying (Bay)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Pelipper** (#0279 — *Water Bird Pokémon*, tiếng Nhật: *Pelipper* (ペリッパー)) là một Pokémon hệ **Water (Nước) / Flying (Bay)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

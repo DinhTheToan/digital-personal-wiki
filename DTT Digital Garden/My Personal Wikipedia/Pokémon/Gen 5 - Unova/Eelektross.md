@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0604"
   - "0604"
-  - "シビルドン"
+  - "Shibirudon"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Eelektross](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/604.png)
 
 ## 💡 Nội dung
-**Eelektross** (#0604 — *EleFish Pokémon*, tiếng Nhật: シビルドン) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen V (Unova)**.
+**Eelektross** (#0604 — *EleFish Pokémon*, tiếng Nhật: *Shibirudon* (シビルドン)) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

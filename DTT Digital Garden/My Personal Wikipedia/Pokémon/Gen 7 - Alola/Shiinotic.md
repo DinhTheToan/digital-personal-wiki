@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0756"
   - "0756"
-  - "マシェード"
+  - "Mashade"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +16,7 @@ tags:
 ![Shiinotic](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/756.png)
 
 ## 💡 Nội dung
-**Shiinotic** (#0756 — *Illuminating Pokémon*, tiếng Nhật: マシェード) là một Pokémon hệ **Grass (Cỏ) / Fairy (Tiên)**, được giới thiệu ở **Gen VII (Alola)**.
+**Shiinotic** (#0756 — *Illuminating Pokémon*, tiếng Nhật: *Mashade* (マシェード)) là một Pokémon hệ **Grass (Cỏ) / Fairy (Tiên)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

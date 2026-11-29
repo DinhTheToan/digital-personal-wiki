@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0335"
   - "0335"
-  - "ザングース"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +14,7 @@ tags:
 ![Zangoose](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/335.png)
 
 ## 💡 Nội dung
-**Zangoose** (#0335 — *Cat Ferret Pokémon*, tiếng Nhật: ザングース) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Zangoose** (#0335 — *Cat Ferret Pokémon*, tiếng Nhật: *Zangoose* (ザングース)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

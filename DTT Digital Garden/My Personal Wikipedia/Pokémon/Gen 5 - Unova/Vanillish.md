@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0583"
   - "0583"
-  - "バニリッチ"
+  - "Vanirich"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Vanillish](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/583.png)
 
 ## 💡 Nội dung
-**Vanillish** (#0583 — *Icy Snow Pokémon*, tiếng Nhật: バニリッチ) là một Pokémon hệ **Ice (Băng)**, được giới thiệu ở **Gen V (Unova)**.
+**Vanillish** (#0583 — *Icy Snow Pokémon*, tiếng Nhật: *Vanirich* (バニリッチ)) là một Pokémon hệ **Ice (Băng)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

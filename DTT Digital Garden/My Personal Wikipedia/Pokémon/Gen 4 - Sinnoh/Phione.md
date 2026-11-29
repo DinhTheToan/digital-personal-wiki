@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0489"
   - "0489"
-  - "フィオネ"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +15,7 @@ tags:
 ![Phione](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/489.png)
 
 ## 💡 Nội dung
-**Phione** (#0489 — *Sea Drifter Pokémon*, tiếng Nhật: フィオネ) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Phione** (#0489 — *Sea Drifter Pokémon*, tiếng Nhật: *Phione* (フィオネ)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

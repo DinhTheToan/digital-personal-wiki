@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0777"
   - "0777"
-  - "トゲデマル"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +15,7 @@ tags:
 ![Togedemaru](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/777.png)
 
 ## 💡 Nội dung
-**Togedemaru** (#0777 — *Roly-Poly Pokémon*, tiếng Nhật: トゲデマル) là một Pokémon hệ **Electric (Điện) / Steel (Thép)**, được giới thiệu ở **Gen VII (Alola)**.
+**Togedemaru** (#0777 — *Roly-Poly Pokémon*, tiếng Nhật: *Togedemaru* (トゲデマル)) là một Pokémon hệ **Electric (Điện) / Steel (Thép)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

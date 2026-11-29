@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0235"
   - "0235"
-  - "ドーブル"
+  - "Doble"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -15,7 +15,7 @@ tags:
 ![Smeargle](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/235.png)
 
 ## 💡 Nội dung
-**Smeargle** (#0235 — *Painter Pokémon*, tiếng Nhật: ドーブル) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen II (Johto)**.
+**Smeargle** (#0235 — *Painter Pokémon*, tiếng Nhật: *Doble* (ドーブル)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

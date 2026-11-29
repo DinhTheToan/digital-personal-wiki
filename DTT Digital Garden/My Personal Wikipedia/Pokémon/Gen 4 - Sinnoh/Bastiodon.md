@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0411"
   - "0411"
-  - "トリデプス"
+  - "Torideps"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +16,7 @@ tags:
 ![Bastiodon](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/411.png)
 
 ## 💡 Nội dung
-**Bastiodon** (#0411 — *Shield Pokémon*, tiếng Nhật: トリデプス) là một Pokémon hệ **Rock (Đá) / Steel (Thép)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Bastiodon** (#0411 — *Shield Pokémon*, tiếng Nhật: *Torideps* (トリデプス)) là một Pokémon hệ **Rock (Đá) / Steel (Thép)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0158"
   - "0158"
-  - "ワニノコ"
+  - "Waninoko"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +16,7 @@ tags:
 ![Totodile](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/158.png)
 
 ## 💡 Nội dung
-**Totodile** (#0158 — *Big Jaw Pokémon*, tiếng Nhật: ワニノコ) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen II (Johto)**.
+**Totodile** (#0158 — *Big Jaw Pokémon*, tiếng Nhật: *Waninoko* (ワニノコ)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

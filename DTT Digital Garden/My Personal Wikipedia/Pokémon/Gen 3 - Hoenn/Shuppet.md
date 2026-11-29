@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0353"
   - "0353"
-  - "カゲボウズ"
+  - "Kagebouzu"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +15,7 @@ tags:
 ![Shuppet](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/353.png)
 
 ## 💡 Nội dung
-**Shuppet** (#0353 — *Puppet Pokémon*, tiếng Nhật: カゲボウズ) là một Pokémon hệ **Ghost (Ma)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Shuppet** (#0353 — *Puppet Pokémon*, tiếng Nhật: *Kagebouzu* (カゲボウズ)) là một Pokémon hệ **Ghost (Ma)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

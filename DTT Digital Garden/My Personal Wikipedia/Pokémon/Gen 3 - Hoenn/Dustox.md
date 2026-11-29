@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0269"
   - "0269"
-  - "ドクケイル"
+  - "Dokucale"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +16,7 @@ tags:
 ![Dustox](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/269.png)
 
 ## 💡 Nội dung
-**Dustox** (#0269 — *Poison Moth Pokémon*, tiếng Nhật: ドクケイル) là một Pokémon hệ **Bug (Côn Trùng) / Poison (Độc)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Dustox** (#0269 — *Poison Moth Pokémon*, tiếng Nhật: *Dokucale* (ドクケイル)) là một Pokémon hệ **Bug (Côn Trùng) / Poison (Độc)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

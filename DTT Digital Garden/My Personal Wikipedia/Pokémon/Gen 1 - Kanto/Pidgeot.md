@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0018"
   - "0018"
-  - "ピジョット"
+  - "Pigeot"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Pidgeot](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/18.png)
 
 ## 💡 Nội dung
-**Pidgeot** (#0018 — *Bird Pokémon*, tiếng Nhật: ピジョット) là một Pokémon hệ **Normal (Thường) / Flying (Bay)**, được giới thiệu ở **Gen I (Kanto)**.
+**Pidgeot** (#0018 — *Bird Pokémon*, tiếng Nhật: *Pigeot* (ピジョット)) là một Pokémon hệ **Normal (Thường) / Flying (Bay)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

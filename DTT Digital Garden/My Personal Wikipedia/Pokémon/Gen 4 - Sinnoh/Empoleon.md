@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0395"
   - "0395"
-  - "エンペルト"
+  - "Emperte"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +16,7 @@ tags:
 ![Empoleon](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/395.png)
 
 ## 💡 Nội dung
-**Empoleon** (#0395 — *Emperor Pokémon*, tiếng Nhật: エンペルト) là một Pokémon hệ **Water (Nước) / Steel (Thép)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Empoleon** (#0395 — *Emperor Pokémon*, tiếng Nhật: *Emperte* (エンペルト)) là một Pokémon hệ **Water (Nước) / Steel (Thép)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

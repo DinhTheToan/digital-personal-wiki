@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0670"
   - "0670"
-  - "フラエッテ"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -15,7 +14,7 @@ tags:
 ![Floette](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/670.png)
 
 ## 💡 Nội dung
-**Floette** (#0670 — *Single Bloom Pokémon*, tiếng Nhật: フラエッテ) là một Pokémon hệ **Fairy (Tiên)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Floette** (#0670 — *Single Bloom Pokémon*, tiếng Nhật: *Floette* (フラエッテ)) là một Pokémon hệ **Fairy (Tiên)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

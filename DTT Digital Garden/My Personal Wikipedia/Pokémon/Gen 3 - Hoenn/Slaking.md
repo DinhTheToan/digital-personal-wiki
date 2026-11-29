@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0289"
   - "0289"
-  - "ケッキング"
+  - "Kekking"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +15,7 @@ tags:
 ![Slaking](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/289.png)
 
 ## 💡 Nội dung
-**Slaking** (#0289 — *Lazy Pokémon*, tiếng Nhật: ケッキング) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Slaking** (#0289 — *Lazy Pokémon*, tiếng Nhật: *Kekking* (ケッキング)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

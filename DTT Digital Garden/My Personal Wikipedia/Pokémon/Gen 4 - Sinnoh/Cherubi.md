@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0420"
   - "0420"
-  - "チェリンボ"
+  - "Cherinbo"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -15,7 +15,7 @@ tags:
 ![Cherubi](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/420.png)
 
 ## 💡 Nội dung
-**Cherubi** (#0420 — *Cherry Pokémon*, tiếng Nhật: チェリンボ) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Cherubi** (#0420 — *Cherry Pokémon*, tiếng Nhật: *Cherinbo* (チェリンボ)) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

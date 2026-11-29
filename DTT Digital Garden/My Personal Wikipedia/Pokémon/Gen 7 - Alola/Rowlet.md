@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0722"
   - "0722"
-  - "モクロー"
+  - "Mokuroh"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -17,7 +17,7 @@ tags:
 ![Rowlet](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/722.png)
 
 ## 💡 Nội dung
-**Rowlet** (#0722 — *Grass Quill Pokémon*, tiếng Nhật: モクロー) là một Pokémon hệ **Grass (Cỏ) / Flying (Bay)**, được giới thiệu ở **Gen VII (Alola)**.
+**Rowlet** (#0722 — *Grass Quill Pokémon*, tiếng Nhật: *Mokuroh* (モクロー)) là một Pokémon hệ **Grass (Cỏ) / Flying (Bay)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

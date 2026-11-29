@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0448"
   - "0448"
-  - "ルカリオ"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +15,7 @@ tags:
 ![Lucario](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/448.png)
 
 ## 💡 Nội dung
-**Lucario** (#0448 — *Aura Pokémon*, tiếng Nhật: ルカリオ) là một Pokémon hệ **Fighting (Giác Đấu) / Steel (Thép)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Lucario** (#0448 — *Aura Pokémon*, tiếng Nhật: *Lucario* (ルカリオ)) là một Pokémon hệ **Fighting (Giác Đấu) / Steel (Thép)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

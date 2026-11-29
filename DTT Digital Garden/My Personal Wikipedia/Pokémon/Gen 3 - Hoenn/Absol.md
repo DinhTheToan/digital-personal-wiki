@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0359"
   - "0359"
-  - "アブソル"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +14,7 @@ tags:
 ![Absol](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/359.png)
 
 ## 💡 Nội dung
-**Absol** (#0359 — *Disaster Pokémon*, tiếng Nhật: アブソル) là một Pokémon hệ **Dark (Bóng Tối)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Absol** (#0359 — *Disaster Pokémon*, tiếng Nhật: *Absol* (アブソル)) là một Pokémon hệ **Dark (Bóng Tối)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

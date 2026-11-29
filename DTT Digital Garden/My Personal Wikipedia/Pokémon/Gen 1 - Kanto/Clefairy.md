@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0035"
   - "0035"
-  - "ピッピ"
+  - "Pippi"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Clefairy](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/35.png)
 
 ## 💡 Nội dung
-**Clefairy** (#0035 — *Fairy Pokémon*, tiếng Nhật: ピッピ) là một Pokémon hệ **Fairy (Tiên)**, được giới thiệu ở **Gen I (Kanto)**.
+**Clefairy** (#0035 — *Fairy Pokémon*, tiếng Nhật: *Pippi* (ピッピ)) là một Pokémon hệ **Fairy (Tiên)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

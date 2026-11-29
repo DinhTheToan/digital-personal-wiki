@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0488"
   - "0488"
-  - "クレセリア"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +15,7 @@ tags:
 ![Cresselia](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/488.png)
 
 ## 💡 Nội dung
-**Cresselia** (#0488 — *Lunar Pokémon*, tiếng Nhật: クレセリア) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Cresselia** (#0488 — *Lunar Pokémon*, tiếng Nhật: *Cresselia* (クレセリア)) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0958"
   - "0958"
-  - "ナカヌチャン"
+  - "Nakanuchan"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Tinkatuff](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/958.png)
 
 ## 💡 Nội dung
-**Tinkatuff** (#0958 — *Hammer Pokémon*, tiếng Nhật: ナカヌチャン) là một Pokémon hệ **Fairy (Tiên) / Steel (Thép)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Tinkatuff** (#0958 — *Hammer Pokémon*, tiếng Nhật: *Nakanuchan* (ナカヌチャン)) là một Pokémon hệ **Fairy (Tiên) / Steel (Thép)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

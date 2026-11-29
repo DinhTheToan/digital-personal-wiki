@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0047"
   - "0047"
-  - "パラセクト"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +15,7 @@ tags:
 ![Parasect](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/47.png)
 
 ## 💡 Nội dung
-**Parasect** (#0047 — *Mushroom Pokémon*, tiếng Nhật: パラセクト) là một Pokémon hệ **Bug (Côn Trùng) / Grass (Cỏ)**, được giới thiệu ở **Gen I (Kanto)**.
+**Parasect** (#0047 — *Mushroom Pokémon*, tiếng Nhật: *Parasect* (パラセクト)) là một Pokémon hệ **Bug (Côn Trùng) / Grass (Cỏ)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

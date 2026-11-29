@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0294"
   - "0294"
-  - "ドゴーム"
+  - "Dogohmb"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +15,7 @@ tags:
 ![Loudred](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/294.png)
 
 ## 💡 Nội dung
-**Loudred** (#0294 — *Big Voice Pokémon*, tiếng Nhật: ドゴーム) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Loudred** (#0294 — *Big Voice Pokémon*, tiếng Nhật: *Dogohmb* (ドゴーム)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

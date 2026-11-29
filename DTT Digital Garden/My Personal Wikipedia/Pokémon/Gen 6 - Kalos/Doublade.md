@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0680"
   - "0680"
-  - "ニダンギル"
+  - "Nidangill"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -16,7 +16,7 @@ tags:
 ![Doublade](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/680.png)
 
 ## 💡 Nội dung
-**Doublade** (#0680 — *Sword Pokémon*, tiếng Nhật: ニダンギル) là một Pokémon hệ **Steel (Thép) / Ghost (Ma)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Doublade** (#0680 — *Sword Pokémon*, tiếng Nhật: *Nidangill* (ニダンギル)) là một Pokémon hệ **Steel (Thép) / Ghost (Ma)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

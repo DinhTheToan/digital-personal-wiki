@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0355"
   - "0355"
-  - "ヨマワル"
+  - "Yomawaru"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +15,7 @@ tags:
 ![Duskull](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/355.png)
 
 ## 💡 Nội dung
-**Duskull** (#0355 — *Requiem Pokémon*, tiếng Nhật: ヨマワル) là một Pokémon hệ **Ghost (Ma)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Duskull** (#0355 — *Requiem Pokémon*, tiếng Nhật: *Yomawaru* (ヨマワル)) là một Pokémon hệ **Ghost (Ma)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

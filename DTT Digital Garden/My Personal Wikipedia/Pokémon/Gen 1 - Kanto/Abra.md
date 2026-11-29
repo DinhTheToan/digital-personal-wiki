@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0063"
   - "0063"
-  - "ケーシィ"
+  - "Casey"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Abra](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/63.png)
 
 ## 💡 Nội dung
-**Abra** (#0063 — *Psi Pokémon*, tiếng Nhật: ケーシィ) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen I (Kanto)**.
+**Abra** (#0063 — *Psi Pokémon*, tiếng Nhật: *Casey* (ケーシィ)) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

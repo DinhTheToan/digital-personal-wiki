@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0683"
   - "0683"
-  - "フレフワン"
+  - "Frefuwan"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -15,7 +15,7 @@ tags:
 ![Aromatisse](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/683.png)
 
 ## 💡 Nội dung
-**Aromatisse** (#0683 — *Fragrance Pokémon*, tiếng Nhật: フレフワン) là một Pokémon hệ **Fairy (Tiên)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Aromatisse** (#0683 — *Fragrance Pokémon*, tiếng Nhật: *Frefuwan* (フレフワン)) là một Pokémon hệ **Fairy (Tiên)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

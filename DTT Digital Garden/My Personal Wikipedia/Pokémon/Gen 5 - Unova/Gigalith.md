@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0526"
   - "0526"
-  - "ギガイアス"
+  - "Gigaiath"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Gigalith](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/526.png)
 
 ## 💡 Nội dung
-**Gigalith** (#0526 — *Compressed Pokémon*, tiếng Nhật: ギガイアス) là một Pokémon hệ **Rock (Đá)**, được giới thiệu ở **Gen V (Unova)**.
+**Gigalith** (#0526 — *Compressed Pokémon*, tiếng Nhật: *Gigaiath* (ギガイアス)) là một Pokémon hệ **Rock (Đá)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0226"
   - "0226"
-  - "マンタイン"
+  - "Mantain"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +16,7 @@ tags:
 ![Mantine](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/226.png)
 
 ## 💡 Nội dung
-**Mantine** (#0226 — *Kite Pokémon*, tiếng Nhật: マンタイン) là một Pokémon hệ **Water (Nước) / Flying (Bay)**, được giới thiệu ở **Gen II (Johto)**.
+**Mantine** (#0226 — *Kite Pokémon*, tiếng Nhật: *Mantain* (マンタイン)) là một Pokémon hệ **Water (Nước) / Flying (Bay)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

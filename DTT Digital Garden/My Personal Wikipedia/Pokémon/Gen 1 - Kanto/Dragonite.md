@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0149"
   - "0149"
-  - "カイリュー"
+  - "Kairyu"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Dragonite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/149.png)
 
 ## 💡 Nội dung
-**Dragonite** (#0149 — *Dragon Pokémon*, tiếng Nhật: カイリュー) là một Pokémon hệ **Dragon (Rồng) / Flying (Bay)**, được giới thiệu ở **Gen I (Kanto)**.
+**Dragonite** (#0149 — *Dragon Pokémon*, tiếng Nhật: *Kairyu* (カイリュー)) là một Pokémon hệ **Dragon (Rồng) / Flying (Bay)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

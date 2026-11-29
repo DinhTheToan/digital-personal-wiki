@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0017"
   - "0017"
-  - "ピジョン"
+  - "Pigeon"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Pidgeotto](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/17.png)
 
 ## 💡 Nội dung
-**Pidgeotto** (#0017 — *Bird Pokémon*, tiếng Nhật: ピジョン) là một Pokémon hệ **Normal (Thường) / Flying (Bay)**, được giới thiệu ở **Gen I (Kanto)**.
+**Pidgeotto** (#0017 — *Bird Pokémon*, tiếng Nhật: *Pigeon* (ピジョン)) là một Pokémon hệ **Normal (Thường) / Flying (Bay)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

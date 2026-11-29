@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0191"
   - "0191"
-  - "ヒマナッツ"
+  - "Himanuts"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -15,7 +15,7 @@ tags:
 ![Sunkern](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/191.png)
 
 ## 💡 Nội dung
-**Sunkern** (#0191 — *Seed Pokémon*, tiếng Nhật: ヒマナッツ) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen II (Johto)**.
+**Sunkern** (#0191 — *Seed Pokémon*, tiếng Nhật: *Himanuts* (ヒマナッツ)) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

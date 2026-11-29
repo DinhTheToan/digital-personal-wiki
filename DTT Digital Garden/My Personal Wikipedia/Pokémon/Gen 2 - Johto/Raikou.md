@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0243"
   - "0243"
-  - "ライコウ"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +15,7 @@ tags:
 ![Raikou](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/243.png)
 
 ## 💡 Nội dung
-**Raikou** (#0243 — *Thunder Pokémon*, tiếng Nhật: ライコウ) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen II (Johto)**.
+**Raikou** (#0243 — *Thunder Pokémon*, tiếng Nhật: *Raikou* (ライコウ)) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

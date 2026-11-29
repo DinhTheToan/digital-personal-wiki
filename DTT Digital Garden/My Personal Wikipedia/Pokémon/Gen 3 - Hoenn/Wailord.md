@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0321"
   - "0321"
-  - "ホエルオー"
+  - "Whaloh"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +15,7 @@ tags:
 ![Wailord](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/321.png)
 
 ## 💡 Nội dung
-**Wailord** (#0321 — *Float Whale Pokémon*, tiếng Nhật: ホエルオー) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Wailord** (#0321 — *Float Whale Pokémon*, tiếng Nhật: *Whaloh* (ホエルオー)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

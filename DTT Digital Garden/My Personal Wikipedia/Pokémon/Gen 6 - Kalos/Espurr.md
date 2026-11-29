@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0677"
   - "0677"
-  - "ニャスパー"
+  - "Nyasper"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -15,7 +15,7 @@ tags:
 ![Espurr](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/677.png)
 
 ## 💡 Nội dung
-**Espurr** (#0677 — *Restraint Pokémon*, tiếng Nhật: ニャスパー) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Espurr** (#0677 — *Restraint Pokémon*, tiếng Nhật: *Nyasper* (ニャスパー)) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

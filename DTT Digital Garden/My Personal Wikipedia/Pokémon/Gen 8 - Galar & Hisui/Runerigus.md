@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0867"
   - "0867"
-  - "デスバーン"
+  - "Deathbarn"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -16,7 +16,7 @@ tags:
 ![Runerigus](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/867.png)
 
 ## 💡 Nội dung
-**Runerigus** (#0867 — *Grudge Pokémon*, tiếng Nhật: デスバーン) là một Pokémon hệ **Ground (Đất) / Ghost (Ma)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Runerigus** (#0867 — *Grudge Pokémon*, tiếng Nhật: *Deathbarn* (デスバーン)) là một Pokémon hệ **Ground (Đất) / Ghost (Ma)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

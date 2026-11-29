@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0401"
   - "0401"
-  - "コロボーシ"
+  - "Korobohshi"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -15,7 +15,7 @@ tags:
 ![Kricketot](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/401.png)
 
 ## 💡 Nội dung
-**Kricketot** (#0401 — *Cricket Pokémon*, tiếng Nhật: コロボーシ) là một Pokémon hệ **Bug (Côn Trùng)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Kricketot** (#0401 — *Cricket Pokémon*, tiếng Nhật: *Korobohshi* (コロボーシ)) là một Pokémon hệ **Bug (Côn Trùng)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

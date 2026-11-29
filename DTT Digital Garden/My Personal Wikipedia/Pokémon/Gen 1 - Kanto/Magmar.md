@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0126"
   - "0126"
-  - "ブーバー"
+  - "Boober"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Magmar](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/126.png)
 
 ## 💡 Nội dung
-**Magmar** (#0126 — *Spitfire Pokémon*, tiếng Nhật: ブーバー) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen I (Kanto)**.
+**Magmar** (#0126 — *Spitfire Pokémon*, tiếng Nhật: *Boober* (ブーバー)) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

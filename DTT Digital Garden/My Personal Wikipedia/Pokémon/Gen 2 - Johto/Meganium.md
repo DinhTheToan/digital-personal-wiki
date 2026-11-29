@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0154"
   - "0154"
-  - "メガニウム"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -15,7 +14,7 @@ tags:
 ![Meganium](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/154.png)
 
 ## 💡 Nội dung
-**Meganium** (#0154 — *Herb Pokémon*, tiếng Nhật: メガニウム) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen II (Johto)**.
+**Meganium** (#0154 — *Herb Pokémon*, tiếng Nhật: *Meganium* (メガニウム)) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

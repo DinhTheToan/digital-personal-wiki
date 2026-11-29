@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0742"
   - "0742"
-  - "アブリー"
+  - "Abuly"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +16,7 @@ tags:
 ![Cutiefly](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/742.png)
 
 ## 💡 Nội dung
-**Cutiefly** (#0742 — *Bee Fly Pokémon*, tiếng Nhật: アブリー) là một Pokémon hệ **Bug (Côn Trùng) / Fairy (Tiên)**, được giới thiệu ở **Gen VII (Alola)**.
+**Cutiefly** (#0742 — *Bee Fly Pokémon*, tiếng Nhật: *Abuly* (アブリー)) là một Pokémon hệ **Bug (Côn Trùng) / Fairy (Tiên)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

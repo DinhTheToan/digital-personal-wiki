@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0927"
   - "0927"
-  - "バウッツェル"
+  - "Bowtzel"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -15,7 +15,7 @@ tags:
 ![Dachsbun](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/927.png)
 
 ## 💡 Nội dung
-**Dachsbun** (#0927 — *Dog Pokémon*, tiếng Nhật: バウッツェル) là một Pokémon hệ **Fairy (Tiên)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Dachsbun** (#0927 — *Dog Pokémon*, tiếng Nhật: *Bowtzel* (バウッツェル)) là một Pokémon hệ **Fairy (Tiên)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

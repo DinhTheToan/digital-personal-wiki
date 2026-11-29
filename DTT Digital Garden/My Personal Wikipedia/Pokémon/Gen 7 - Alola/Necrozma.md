@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0800"
   - "0800"
-  - "ネクロズマ"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +15,7 @@ tags:
 ![Necrozma](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/800.png)
 
 ## 💡 Nội dung
-**Necrozma** (#0800 — *Prism Pokémon*, tiếng Nhật: ネクロズマ) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen VII (Alola)**.
+**Necrozma** (#0800 — *Prism Pokémon*, tiếng Nhật: *Necrozma* (ネクロズマ)) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

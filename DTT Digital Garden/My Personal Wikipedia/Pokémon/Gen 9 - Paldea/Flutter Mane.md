@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0987"
   - "0987"
-  - "ハバタクカミ"
+  - "Habatakukami"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Flutter Mane](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/987.png)
 
 ## 💡 Nội dung
-**Flutter Mane** (#0987 — *Paradox Pokémon*, tiếng Nhật: ハバタクカミ) là một Pokémon hệ **Ghost (Ma) / Fairy (Tiên)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Flutter Mane** (#0987 — *Paradox Pokémon*, tiếng Nhật: *Habatakukami* (ハバタクカミ)) là một Pokémon hệ **Ghost (Ma) / Fairy (Tiên)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

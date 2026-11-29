@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0714"
   - "0714"
-  - "オンバット"
+  - "Onbat"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -16,7 +16,7 @@ tags:
 ![Noibat](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/714.png)
 
 ## 💡 Nội dung
-**Noibat** (#0714 — *Sound Wave Pokémon*, tiếng Nhật: オンバット) là một Pokémon hệ **Flying (Bay) / Dragon (Rồng)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Noibat** (#0714 — *Sound Wave Pokémon*, tiếng Nhật: *Onbat* (オンバット)) là một Pokémon hệ **Flying (Bay) / Dragon (Rồng)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

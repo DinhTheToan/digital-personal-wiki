@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0254"
   - "0254"
-  - "ジュカイン"
+  - "Jukain"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +15,7 @@ tags:
 ![Sceptile](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/254.png)
 
 ## 💡 Nội dung
-**Sceptile** (#0254 — *Forest Pokémon*, tiếng Nhật: ジュカイン) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Sceptile** (#0254 — *Forest Pokémon*, tiếng Nhật: *Jukain* (ジュカイン)) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

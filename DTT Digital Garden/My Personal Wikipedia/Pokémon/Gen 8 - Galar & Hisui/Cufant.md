@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0878"
   - "0878"
-  - "ゾウドウ"
+  - "Zoudou"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -15,7 +15,7 @@ tags:
 ![Cufant](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/878.png)
 
 ## 💡 Nội dung
-**Cufant** (#0878 — *Copperderm Pokémon*, tiếng Nhật: ゾウドウ) là một Pokémon hệ **Steel (Thép)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Cufant** (#0878 — *Copperderm Pokémon*, tiếng Nhật: *Zoudou* (ゾウドウ)) là một Pokémon hệ **Steel (Thép)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

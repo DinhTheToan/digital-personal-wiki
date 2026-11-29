@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0451"
   - "0451"
-  - "スコルピ"
+  - "Scorupi"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +16,7 @@ tags:
 ![Skorupi](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/451.png)
 
 ## 💡 Nội dung
-**Skorupi** (#0451 — *Scorpion Pokémon*, tiếng Nhật: スコルピ) là một Pokémon hệ **Poison (Độc) / Bug (Côn Trùng)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Skorupi** (#0451 — *Scorpion Pokémon*, tiếng Nhật: *Scorupi* (スコルピ)) là một Pokémon hệ **Poison (Độc) / Bug (Côn Trùng)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

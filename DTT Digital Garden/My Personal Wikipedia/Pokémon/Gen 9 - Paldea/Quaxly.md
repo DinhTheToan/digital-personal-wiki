@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0912"
   - "0912"
-  - "クワッス"
+  - "Kuwassu"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Quaxly](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/912.png)
 
 ## 💡 Nội dung
-**Quaxly** (#0912 — *Duckling Pokémon*, tiếng Nhật: クワッス) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Quaxly** (#0912 — *Duckling Pokémon*, tiếng Nhật: *Kuwassu* (クワッス)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

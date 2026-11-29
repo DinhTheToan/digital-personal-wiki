@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0232"
   - "0232"
-  - "ドンファン"
+  - "Donfan"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -15,7 +15,7 @@ tags:
 ![Donphan](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/232.png)
 
 ## 💡 Nội dung
-**Donphan** (#0232 — *Armor Pokémon*, tiếng Nhật: ドンファン) là một Pokémon hệ **Ground (Đất)**, được giới thiệu ở **Gen II (Johto)**.
+**Donphan** (#0232 — *Armor Pokémon*, tiếng Nhật: *Donfan* (ドンファン)) là một Pokémon hệ **Ground (Đất)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

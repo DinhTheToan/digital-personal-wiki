@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0383"
   - "0383"
-  - "グラードン"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +15,7 @@ tags:
 ![Groudon](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/383.png)
 
 ## 💡 Nội dung
-**Groudon** (#0383 — *Continent Pokémon*, tiếng Nhật: グラードン) là một Pokémon hệ **Ground (Đất)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Groudon** (#0383 — *Continent Pokémon*, tiếng Nhật: *Groudon* (グラードン)) là một Pokémon hệ **Ground (Đất)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

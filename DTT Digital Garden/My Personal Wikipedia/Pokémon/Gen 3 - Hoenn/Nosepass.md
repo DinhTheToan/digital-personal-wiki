@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0299"
   - "0299"
-  - "ノズパス"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +14,7 @@ tags:
 ![Nosepass](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/299.png)
 
 ## 💡 Nội dung
-**Nosepass** (#0299 — *Compass Pokémon*, tiếng Nhật: ノズパス) là một Pokémon hệ **Rock (Đá)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Nosepass** (#0299 — *Compass Pokémon*, tiếng Nhật: *Nosepass* (ノズパス)) là một Pokémon hệ **Rock (Đá)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

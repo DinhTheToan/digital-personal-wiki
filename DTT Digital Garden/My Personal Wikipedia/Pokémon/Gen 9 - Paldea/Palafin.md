@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0964"
   - "0964"
-  - "イルカマン"
+  - "Irukaman"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -15,7 +15,7 @@ tags:
 ![Palafin](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/964.png)
 
 ## 💡 Nội dung
-**Palafin** (#0964 — *Dolphin Pokémon*, tiếng Nhật: イルカマン) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Palafin** (#0964 — *Dolphin Pokémon*, tiếng Nhật: *Irukaman* (イルカマン)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

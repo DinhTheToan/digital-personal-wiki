@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0189"
   - "0189"
-  - "ワタッコ"
+  - "Watacco"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +16,7 @@ tags:
 ![Jumpluff](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/189.png)
 
 ## 💡 Nội dung
-**Jumpluff** (#0189 — *Cottonweed Pokémon*, tiếng Nhật: ワタッコ) là một Pokémon hệ **Grass (Cỏ) / Flying (Bay)**, được giới thiệu ở **Gen II (Johto)**.
+**Jumpluff** (#0189 — *Cottonweed Pokémon*, tiếng Nhật: *Watacco* (ワタッコ)) là một Pokémon hệ **Grass (Cỏ) / Flying (Bay)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

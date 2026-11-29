@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#1015"
   - "1015"
-  - "マシマシラ"
+  - "Mashimashira"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -17,7 +17,7 @@ tags:
 ![Munkidori](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1015.png)
 
 ## 💡 Nội dung
-**Munkidori** (#1015 — *Retainer Pokémon*, tiếng Nhật: マシマシラ) là một Pokémon hệ **Poison (Độc) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Munkidori** (#1015 — *Retainer Pokémon*, tiếng Nhật: *Mashimashira* (マシマシラ)) là một Pokémon hệ **Poison (Độc) / Psychic (Siêu Linh)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

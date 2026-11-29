@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0150"
   - "0150"
-  - "ミュウツー"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +15,7 @@ tags:
 ![Mewtwo](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/150.png)
 
 ## 💡 Nội dung
-**Mewtwo** (#0150 — *Genetic Pokémon*, tiếng Nhật: ミュウツー) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen I (Kanto)**.
+**Mewtwo** (#0150 — *Genetic Pokémon*, tiếng Nhật: *Mewtwo* (ミュウツー)) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

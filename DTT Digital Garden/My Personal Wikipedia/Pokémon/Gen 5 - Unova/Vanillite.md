@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0582"
   - "0582"
-  - "バニプッチ"
+  - "Vanipeti"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Vanillite](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/582.png)
 
 ## 💡 Nội dung
-**Vanillite** (#0582 — *Fresh Snow Pokémon*, tiếng Nhật: バニプッチ) là một Pokémon hệ **Ice (Băng)**, được giới thiệu ở **Gen V (Unova)**.
+**Vanillite** (#0582 — *Fresh Snow Pokémon*, tiếng Nhật: *Vanipeti* (バニプッチ)) là một Pokémon hệ **Ice (Băng)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

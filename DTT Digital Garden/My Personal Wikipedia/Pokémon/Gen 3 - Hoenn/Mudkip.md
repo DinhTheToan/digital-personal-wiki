@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0258"
   - "0258"
-  - "ミズゴロウ"
+  - "Mizugorou"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +16,7 @@ tags:
 ![Mudkip](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/258.png)
 
 ## 💡 Nội dung
-**Mudkip** (#0258 — *Mud Fish Pokémon*, tiếng Nhật: ミズゴロウ) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Mudkip** (#0258 — *Mud Fish Pokémon*, tiếng Nhật: *Mizugorou* (ミズゴロウ)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

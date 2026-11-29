@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0405"
   - "0405"
-  - "レントラー"
+  - "Rentorar"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -15,7 +15,7 @@ tags:
 ![Luxray](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/405.png)
 
 ## 💡 Nội dung
-**Luxray** (#0405 — *Gleam Eyes Pokémon*, tiếng Nhật: レントラー) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Luxray** (#0405 — *Gleam Eyes Pokémon*, tiếng Nhật: *Rentorar* (レントラー)) là một Pokémon hệ **Electric (Điện)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

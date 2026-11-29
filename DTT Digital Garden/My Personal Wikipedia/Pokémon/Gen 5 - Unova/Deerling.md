@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0585"
   - "0585"
-  - "シキジカ"
+  - "Shikijika"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Deerling](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/585.png)
 
 ## 💡 Nội dung
-**Deerling** (#0585 — *Season Pokémon*, tiếng Nhật: シキジカ) là một Pokémon hệ **Normal (Thường) / Grass (Cỏ)**, được giới thiệu ở **Gen V (Unova)**.
+**Deerling** (#0585 — *Season Pokémon*, tiếng Nhật: *Shikijika* (シキジカ)) là một Pokémon hệ **Normal (Thường) / Grass (Cỏ)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

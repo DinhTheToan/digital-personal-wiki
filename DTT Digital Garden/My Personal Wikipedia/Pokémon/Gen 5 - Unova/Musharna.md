@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0518"
   - "0518"
-  - "ムシャーナ"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +14,7 @@ tags:
 ![Musharna](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/518.png)
 
 ## 💡 Nội dung
-**Musharna** (#0518 — *Drowsing Pokémon*, tiếng Nhật: ムシャーナ) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen V (Unova)**.
+**Musharna** (#0518 — *Drowsing Pokémon*, tiếng Nhật: *Musharna* (ムシャーナ)) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

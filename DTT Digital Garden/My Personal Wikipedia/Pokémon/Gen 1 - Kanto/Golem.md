@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0076"
   - "0076"
-  - "ゴローニャ"
+  - "Golonya"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Golem](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/76.png)
 
 ## 💡 Nội dung
-**Golem** (#0076 — *Megaton Pokémon*, tiếng Nhật: ゴローニャ) là một Pokémon hệ **Rock (Đá) / Ground (Đất)**, được giới thiệu ở **Gen I (Kanto)**.
+**Golem** (#0076 — *Megaton Pokémon*, tiếng Nhật: *Golonya* (ゴローニャ)) là một Pokémon hệ **Rock (Đá) / Ground (Đất)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

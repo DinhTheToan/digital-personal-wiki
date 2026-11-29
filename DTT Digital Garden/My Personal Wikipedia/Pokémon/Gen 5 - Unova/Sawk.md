@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0539"
   - "0539"
-  - "ダゲキ"
+  - "Dageki"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Sawk](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/539.png)
 
 ## 💡 Nội dung
-**Sawk** (#0539 — *Karate Pokémon*, tiếng Nhật: ダゲキ) là một Pokémon hệ **Fighting (Giác Đấu)**, được giới thiệu ở **Gen V (Unova)**.
+**Sawk** (#0539 — *Karate Pokémon*, tiếng Nhật: *Dageki* (ダゲキ)) là một Pokémon hệ **Fighting (Giác Đấu)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

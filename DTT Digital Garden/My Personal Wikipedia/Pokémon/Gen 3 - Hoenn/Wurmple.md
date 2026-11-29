@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0265"
   - "0265"
-  - "ケムッソ"
+  - "Kemusso"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +15,7 @@ tags:
 ![Wurmple](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/265.png)
 
 ## 💡 Nội dung
-**Wurmple** (#0265 — *Worm Pokémon*, tiếng Nhật: ケムッソ) là một Pokémon hệ **Bug (Côn Trùng)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Wurmple** (#0265 — *Worm Pokémon*, tiếng Nhật: *Kemusso* (ケムッソ)) là một Pokémon hệ **Bug (Côn Trùng)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

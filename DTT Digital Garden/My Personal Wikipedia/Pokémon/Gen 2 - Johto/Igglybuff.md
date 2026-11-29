@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0174"
   - "0174"
-  - "ププリン"
+  - "Pupurin"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -17,7 +17,7 @@ tags:
 ![Igglybuff](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/174.png)
 
 ## 💡 Nội dung
-**Igglybuff** (#0174 — *Balloon Pokémon*, tiếng Nhật: ププリン) là một Pokémon hệ **Normal (Thường) / Fairy (Tiên)**, được giới thiệu ở **Gen II (Johto)**.
+**Igglybuff** (#0174 — *Balloon Pokémon*, tiếng Nhật: *Pupurin* (ププリン)) là một Pokémon hệ **Normal (Thường) / Fairy (Tiên)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

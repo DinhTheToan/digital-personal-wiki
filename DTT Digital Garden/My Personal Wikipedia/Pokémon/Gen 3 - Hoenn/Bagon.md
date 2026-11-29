@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0371"
   - "0371"
-  - "タツベイ"
+  - "Tatsubay"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +15,7 @@ tags:
 ![Bagon](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/371.png)
 
 ## 💡 Nội dung
-**Bagon** (#0371 — *Rock Head Pokémon*, tiếng Nhật: タツベイ) là một Pokémon hệ **Dragon (Rồng)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Bagon** (#0371 — *Rock Head Pokémon*, tiếng Nhật: *Tatsubay* (タツベイ)) là một Pokémon hệ **Dragon (Rồng)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

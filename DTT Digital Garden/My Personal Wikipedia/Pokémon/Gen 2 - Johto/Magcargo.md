@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0219"
   - "0219"
-  - "マグカルゴ"
+  - "Magcargot"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +16,7 @@ tags:
 ![Magcargo](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/219.png)
 
 ## 💡 Nội dung
-**Magcargo** (#0219 — *Lava Pokémon*, tiếng Nhật: マグカルゴ) là một Pokémon hệ **Fire (Lửa) / Rock (Đá)**, được giới thiệu ở **Gen II (Johto)**.
+**Magcargo** (#0219 — *Lava Pokémon*, tiếng Nhật: *Magcargot* (マグカルゴ)) là một Pokémon hệ **Fire (Lửa) / Rock (Đá)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

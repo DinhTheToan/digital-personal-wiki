@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0805"
   - "0805"
-  - "ツンデツンデ"
+  - "Tundetunde"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +16,7 @@ tags:
 ![Stakataka](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/805.png)
 
 ## 💡 Nội dung
-**Stakataka** (#0805 — *Rampart Pokémon*, tiếng Nhật: ツンデツンデ) là một Pokémon hệ **Rock (Đá) / Steel (Thép)**, được giới thiệu ở **Gen VII (Alola)**.
+**Stakataka** (#0805 — *Rampart Pokémon*, tiếng Nhật: *Tundetunde* (ツンデツンデ)) là một Pokémon hệ **Rock (Đá) / Steel (Thép)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0059"
   - "0059"
-  - "ウインディ"
+  - "Windie"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Arcanine](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/59.png)
 
 ## 💡 Nội dung
-**Arcanine** (#0059 — *Legendary Pokémon*, tiếng Nhật: ウインディ) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen I (Kanto)**.
+**Arcanine** (#0059 — *Legendary Pokémon*, tiếng Nhật: *Windie* (ウインディ)) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

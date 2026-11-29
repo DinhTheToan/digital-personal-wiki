@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0700"
   - "0700"
-  - "ニンフィア"
+  - "Nymphia"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -15,7 +15,7 @@ tags:
 ![Sylveon](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/700.png)
 
 ## 💡 Nội dung
-**Sylveon** (#0700 — *Intertwining Pokémon*, tiếng Nhật: ニンフィア) là một Pokémon hệ **Fairy (Tiên)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Sylveon** (#0700 — *Intertwining Pokémon*, tiếng Nhật: *Nymphia* (ニンフィア)) là một Pokémon hệ **Fairy (Tiên)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0093"
   - "0093"
-  - "ゴースト"
+  - "Ghost"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Haunter](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/93.png)
 
 ## 💡 Nội dung
-**Haunter** (#0093 — *Gas Pokémon*, tiếng Nhật: ゴースト) là một Pokémon hệ **Ghost (Ma) / Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
+**Haunter** (#0093 — *Gas Pokémon*, tiếng Nhật: *Ghost* (ゴースト)) là một Pokémon hệ **Ghost (Ma) / Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0919"
   - "0919"
-  - "マメバッタ"
+  - "Mamebatta"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -15,7 +15,7 @@ tags:
 ![Nymble](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/919.png)
 
 ## 💡 Nội dung
-**Nymble** (#0919 — *Grasshopper Pokémon*, tiếng Nhật: マメバッタ) là một Pokémon hệ **Bug (Côn Trùng)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Nymble** (#0919 — *Grasshopper Pokémon*, tiếng Nhật: *Mamebatta* (マメバッタ)) là một Pokémon hệ **Bug (Côn Trùng)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

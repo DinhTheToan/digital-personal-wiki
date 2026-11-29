@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0541"
   - "0541"
-  - "クルマユ"
+  - "Kurumayu"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Swadloon](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/541.png)
 
 ## 💡 Nội dung
-**Swadloon** (#0541 — *Leaf-Wrapped Pokémon*, tiếng Nhật: クルマユ) là một Pokémon hệ **Bug (Côn Trùng) / Grass (Cỏ)**, được giới thiệu ở **Gen V (Unova)**.
+**Swadloon** (#0541 — *Leaf-Wrapped Pokémon*, tiếng Nhật: *Kurumayu* (クルマユ)) là một Pokémon hệ **Bug (Côn Trùng) / Grass (Cỏ)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

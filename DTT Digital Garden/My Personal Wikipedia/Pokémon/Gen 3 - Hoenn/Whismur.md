@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0293"
   - "0293"
-  - "ゴニョニョ"
+  - "Gonyonyo"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +15,7 @@ tags:
 ![Whismur](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/293.png)
 
 ## 💡 Nội dung
-**Whismur** (#0293 — *Whisper Pokémon*, tiếng Nhật: ゴニョニョ) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Whismur** (#0293 — *Whisper Pokémon*, tiếng Nhật: *Gonyonyo* (ゴニョニョ)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

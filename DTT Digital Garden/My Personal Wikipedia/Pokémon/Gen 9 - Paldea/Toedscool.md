@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0948"
   - "0948"
-  - "ノノクラゲ"
+  - "Nonokurage"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Toedscool](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/948.png)
 
 ## 💡 Nội dung
-**Toedscool** (#0948 — *Woodear Pokémon*, tiếng Nhật: ノノクラゲ) là một Pokémon hệ **Ground (Đất) / Grass (Cỏ)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Toedscool** (#0948 — *Woodear Pokémon*, tiếng Nhật: *Nonokurage* (ノノクラゲ)) là một Pokémon hệ **Ground (Đất) / Grass (Cỏ)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

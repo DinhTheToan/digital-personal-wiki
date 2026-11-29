@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0592"
   - "0592"
-  - "プルリル"
+  - "Pururill"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Frillish](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/592.png)
 
 ## 💡 Nội dung
-**Frillish** (#0592 — *Floating Pokémon*, tiếng Nhật: プルリル) là một Pokémon hệ **Water (Nước) / Ghost (Ma)**, được giới thiệu ở **Gen V (Unova)**.
+**Frillish** (#0592 — *Floating Pokémon*, tiếng Nhật: *Pururill* (プルリル)) là một Pokémon hệ **Water (Nước) / Ghost (Ma)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

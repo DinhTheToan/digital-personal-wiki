@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0334"
   - "0334"
-  - "チルタリス"
+  - "Tyltalis"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -16,7 +16,7 @@ tags:
 ![Altaria](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/334.png)
 
 ## 💡 Nội dung
-**Altaria** (#0334 — *Humming Pokémon*, tiếng Nhật: チルタリス) là một Pokémon hệ **Dragon (Rồng) / Flying (Bay)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Altaria** (#0334 — *Humming Pokémon*, tiếng Nhật: *Tyltalis* (チルタリス)) là một Pokémon hệ **Dragon (Rồng) / Flying (Bay)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

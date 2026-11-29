@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0561"
   - "0561"
-  - "シンボラー"
+  - "Symboler"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Sigilyph](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/561.png)
 
 ## 💡 Nội dung
-**Sigilyph** (#0561 — *Avianoid Pokémon*, tiếng Nhật: シンボラー) là một Pokémon hệ **Psychic (Siêu Linh) / Flying (Bay)**, được giới thiệu ở **Gen V (Unova)**.
+**Sigilyph** (#0561 — *Avianoid Pokémon*, tiếng Nhật: *Symboler* (シンボラー)) là một Pokémon hệ **Psychic (Siêu Linh) / Flying (Bay)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

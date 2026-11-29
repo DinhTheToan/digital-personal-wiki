@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0202"
   - "0202"
-  - "ソーナンス"
+  - "Sonans"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -15,7 +15,7 @@ tags:
 ![Wobbuffet](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/202.png)
 
 ## 💡 Nội dung
-**Wobbuffet** (#0202 — *Patient Pokémon*, tiếng Nhật: ソーナンス) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen II (Johto)**.
+**Wobbuffet** (#0202 — *Patient Pokémon*, tiếng Nhật: *Sonans* (ソーナンス)) là một Pokémon hệ **Psychic (Siêu Linh)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

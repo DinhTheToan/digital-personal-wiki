@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0743"
   - "0743"
-  - "アブリボン"
+  - "Aburibbon"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +16,7 @@ tags:
 ![Ribombee](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/743.png)
 
 ## 💡 Nội dung
-**Ribombee** (#0743 — *Bee Fly Pokémon*, tiếng Nhật: アブリボン) là một Pokémon hệ **Bug (Côn Trùng) / Fairy (Tiên)**, được giới thiệu ở **Gen VII (Alola)**.
+**Ribombee** (#0743 — *Bee Fly Pokémon*, tiếng Nhật: *Aburibbon* (アブリボン)) là một Pokémon hệ **Bug (Côn Trùng) / Fairy (Tiên)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

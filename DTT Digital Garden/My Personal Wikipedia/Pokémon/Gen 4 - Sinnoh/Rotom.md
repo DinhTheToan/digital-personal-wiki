@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0479"
   - "0479"
-  - "ロトム"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +15,7 @@ tags:
 ![Rotom](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/479.png)
 
 ## 💡 Nội dung
-**Rotom** (#0479 — *Plasma Pokémon*, tiếng Nhật: ロトム) là một Pokémon hệ **Electric (Điện) / Ghost (Ma)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Rotom** (#0479 — *Plasma Pokémon*, tiếng Nhật: *Rotom* (ロトム)) là một Pokémon hệ **Electric (Điện) / Ghost (Ma)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

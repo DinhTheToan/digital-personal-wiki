@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0190"
   - "0190"
-  - "エイパム"
+  - "Eipam"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -15,7 +15,7 @@ tags:
 ![Aipom](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/190.png)
 
 ## 💡 Nội dung
-**Aipom** (#0190 — *Long Tail Pokémon*, tiếng Nhật: エイパム) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen II (Johto)**.
+**Aipom** (#0190 — *Long Tail Pokémon*, tiếng Nhật: *Eipam* (エイパム)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

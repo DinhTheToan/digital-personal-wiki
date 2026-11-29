@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0019"
   - "0019"
-  - "コラッタ"
+  - "Koratta"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Rattata](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/19.png)
 
 ## 💡 Nội dung
-**Rattata** (#0019 — *Mouse Pokémon*, tiếng Nhật: コラッタ) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen I (Kanto)**.
+**Rattata** (#0019 — *Mouse Pokémon*, tiếng Nhật: *Koratta* (コラッタ)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

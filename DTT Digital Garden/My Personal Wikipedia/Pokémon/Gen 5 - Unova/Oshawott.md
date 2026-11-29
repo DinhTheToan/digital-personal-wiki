@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0501"
   - "0501"
-  - "ミジュマル"
+  - "Mijumaru"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Oshawott](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/501.png)
 
 ## 💡 Nội dung
-**Oshawott** (#0501 — *Sea Otter Pokémon*, tiếng Nhật: ミジュマル) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen V (Unova)**.
+**Oshawott** (#0501 — *Sea Otter Pokémon*, tiếng Nhật: *Mijumaru* (ミジュマル)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

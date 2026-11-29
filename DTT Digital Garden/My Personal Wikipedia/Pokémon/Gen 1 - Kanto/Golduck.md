@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0055"
   - "0055"
-  - "ゴルダック"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +14,7 @@ tags:
 ![Golduck](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/55.png)
 
 ## 💡 Nội dung
-**Golduck** (#0055 — *Duck Pokémon*, tiếng Nhật: ゴルダック) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen I (Kanto)**.
+**Golduck** (#0055 — *Duck Pokémon*, tiếng Nhật: *Golduck* (ゴルダック)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

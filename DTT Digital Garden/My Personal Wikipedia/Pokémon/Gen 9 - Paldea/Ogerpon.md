@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#1017"
   - "1017"
-  - "オーガポン"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +15,7 @@ tags:
 ![Ogerpon](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1017.png)
 
 ## 💡 Nội dung
-**Ogerpon** (#1017 — *Mask Pokémon*, tiếng Nhật: オーガポン) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Ogerpon** (#1017 — *Mask Pokémon*, tiếng Nhật: *Ogerpon* (オーガポン)) là một Pokémon hệ **Grass (Cỏ)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

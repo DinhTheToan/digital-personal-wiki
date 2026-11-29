@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0215"
   - "0215"
-  - "ニューラ"
+  - "Nyula"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +16,7 @@ tags:
 ![Sneasel](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/215.png)
 
 ## 💡 Nội dung
-**Sneasel** (#0215 — *Sharp Claw Pokémon*, tiếng Nhật: ニューラ) là một Pokémon hệ **Dark (Bóng Tối) / Ice (Băng)**, được giới thiệu ở **Gen II (Johto)**.
+**Sneasel** (#0215 — *Sharp Claw Pokémon*, tiếng Nhật: *Nyula* (ニューラ)) là một Pokémon hệ **Dark (Bóng Tối) / Ice (Băng)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

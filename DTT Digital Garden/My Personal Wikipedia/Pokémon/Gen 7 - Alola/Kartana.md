@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0798"
   - "0798"
-  - "カミツルギ"
+  - "Kamiturugi"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +16,7 @@ tags:
 ![Kartana](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/798.png)
 
 ## 💡 Nội dung
-**Kartana** (#0798 — *Drawn Sword Pokémon*, tiếng Nhật: カミツルギ) là một Pokémon hệ **Grass (Cỏ) / Steel (Thép)**, được giới thiệu ở **Gen VII (Alola)**.
+**Kartana** (#0798 — *Drawn Sword Pokémon*, tiếng Nhật: *Kamiturugi* (カミツルギ)) là một Pokémon hệ **Grass (Cỏ) / Steel (Thép)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0233"
   - "0233"
-  - "ポリゴン２"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -15,7 +14,7 @@ tags:
 ![Porygon2](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/233.png)
 
 ## 💡 Nội dung
-**Porygon2** (#0233 — *Virtual Pokémon*, tiếng Nhật: ポリゴン２) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen II (Johto)**.
+**Porygon2** (#0233 — *Virtual Pokémon*, tiếng Nhật: *Porygon2* (ポリゴン２)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

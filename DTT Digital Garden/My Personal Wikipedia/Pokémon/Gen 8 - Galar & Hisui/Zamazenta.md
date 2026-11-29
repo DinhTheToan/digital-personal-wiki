@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0889"
   - "0889"
-  - "ザマゼンタ"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -16,7 +15,7 @@ tags:
 ![Zamazenta](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/889.png)
 
 ## 💡 Nội dung
-**Zamazenta** (#0889 — *Warrior Pokémon*, tiếng Nhật: ザマゼンタ) là một Pokémon hệ **Fighting (Giác Đấu)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Zamazenta** (#0889 — *Warrior Pokémon*, tiếng Nhật: *Zamazenta* (ザマゼンタ)) là một Pokémon hệ **Fighting (Giác Đấu)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

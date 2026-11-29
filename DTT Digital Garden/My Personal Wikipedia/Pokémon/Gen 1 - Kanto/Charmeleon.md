@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0005"
   - "0005"
-  - "リザード"
+  - "Lizardo"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Charmeleon](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/5.png)
 
 ## 💡 Nội dung
-**Charmeleon** (#0005 — *Flame Pokémon*, tiếng Nhật: リザード) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen I (Kanto)**.
+**Charmeleon** (#0005 — *Flame Pokémon*, tiếng Nhật: *Lizardo* (リザード)) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0774"
   - "0774"
-  - "メテノ"
+  - "Meteno"
 tags:
   - pokemon
   - pokemon/gen-7
@@ -16,7 +16,7 @@ tags:
 ![Minior](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/774.png)
 
 ## 💡 Nội dung
-**Minior** (#0774 — *Meteor Pokémon*, tiếng Nhật: メテノ) là một Pokémon hệ **Rock (Đá) / Flying (Bay)**, được giới thiệu ở **Gen VII (Alola)**.
+**Minior** (#0774 — *Meteor Pokémon*, tiếng Nhật: *Meteno* (メテノ)) là một Pokémon hệ **Rock (Đá) / Flying (Bay)**, được giới thiệu ở **Gen VII (Alola)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

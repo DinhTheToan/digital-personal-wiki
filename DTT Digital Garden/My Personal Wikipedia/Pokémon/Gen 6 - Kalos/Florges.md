@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0671"
   - "0671"
-  - "フラージェス"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -15,7 +14,7 @@ tags:
 ![Florges](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/671.png)
 
 ## 💡 Nội dung
-**Florges** (#0671 — *Garden Pokémon*, tiếng Nhật: フラージェス) là một Pokémon hệ **Fairy (Tiên)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Florges** (#0671 — *Garden Pokémon*, tiếng Nhật: *Florges* (フラージェス)) là một Pokémon hệ **Fairy (Tiên)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

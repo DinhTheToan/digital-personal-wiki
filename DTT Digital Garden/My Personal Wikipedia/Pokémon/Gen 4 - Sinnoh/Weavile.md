@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0461"
   - "0461"
-  - "マニューラ"
+  - "Manyula"
 tags:
   - pokemon
   - pokemon/gen-4
@@ -16,7 +16,7 @@ tags:
 ![Weavile](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/461.png)
 
 ## 💡 Nội dung
-**Weavile** (#0461 — *Sharp Claw Pokémon*, tiếng Nhật: マニューラ) là một Pokémon hệ **Dark (Bóng Tối) / Ice (Băng)**, được giới thiệu ở **Gen IV (Sinnoh)**.
+**Weavile** (#0461 — *Sharp Claw Pokémon*, tiếng Nhật: *Manyula* (マニューラ)) là một Pokémon hệ **Dark (Bóng Tối) / Ice (Băng)**, được giới thiệu ở **Gen IV (Sinnoh)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0654"
   - "0654"
-  - "テールナー"
+  - "Tairenar"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -15,7 +15,7 @@ tags:
 ![Braixen](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/654.png)
 
 ## 💡 Nội dung
-**Braixen** (#0654 — *Fox Pokémon*, tiếng Nhật: テールナー) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Braixen** (#0654 — *Fox Pokémon*, tiếng Nhật: *Tairenar* (テールナー)) là một Pokémon hệ **Fire (Lửa)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

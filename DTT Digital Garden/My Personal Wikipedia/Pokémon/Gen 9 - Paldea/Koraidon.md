@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#1007"
   - "1007"
-  - "コライドン"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -17,7 +16,7 @@ tags:
 ![Koraidon](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1007.png)
 
 ## 💡 Nội dung
-**Koraidon** (#1007 — *Paradox Pokémon*, tiếng Nhật: コライドン) là một Pokémon hệ **Fighting (Giác Đấu) / Dragon (Rồng)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Koraidon** (#1007 — *Paradox Pokémon*, tiếng Nhật: *Koraidon* (コライドン)) là một Pokémon hệ **Fighting (Giác Đấu) / Dragon (Rồng)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0821"
   - "0821"
-  - "ココガラ"
+  - "Kokogara"
 tags:
   - pokemon
   - pokemon/gen-8
@@ -15,7 +15,7 @@ tags:
 ![Rookidee](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/821.png)
 
 ## 💡 Nội dung
-**Rookidee** (#0821 — *Tiny Bird Pokémon*, tiếng Nhật: ココガラ) là một Pokémon hệ **Flying (Bay)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
+**Rookidee** (#0821 — *Tiny Bird Pokémon*, tiếng Nhật: *Kokogara* (ココガラ)) là một Pokémon hệ **Flying (Bay)**, được giới thiệu ở **Gen VIII (Galar & Hisui)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

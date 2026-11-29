@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0519"
   - "0519"
-  - "マメパト"
+  - "Mamepato"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Pidove](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/519.png)
 
 ## 💡 Nội dung
-**Pidove** (#0519 — *Tiny Pigeon Pokémon*, tiếng Nhật: マメパト) là một Pokémon hệ **Normal (Thường) / Flying (Bay)**, được giới thiệu ở **Gen V (Unova)**.
+**Pidove** (#0519 — *Tiny Pigeon Pokémon*, tiếng Nhật: *Mamepato* (マメパト)) là một Pokémon hệ **Normal (Thường) / Flying (Bay)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

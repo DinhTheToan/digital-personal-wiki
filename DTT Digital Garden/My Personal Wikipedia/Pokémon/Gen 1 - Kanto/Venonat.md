@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0048"
   - "0048"
-  - "コンパン"
+  - "Kongpang"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -16,7 +16,7 @@ tags:
 ![Venonat](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/48.png)
 
 ## 💡 Nội dung
-**Venonat** (#0048 — *Insect Pokémon*, tiếng Nhật: コンパン) là một Pokémon hệ **Bug (Côn Trùng) / Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
+**Venonat** (#0048 — *Insect Pokémon*, tiếng Nhật: *Kongpang* (コンパン)) là một Pokémon hệ **Bug (Côn Trùng) / Poison (Độc)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

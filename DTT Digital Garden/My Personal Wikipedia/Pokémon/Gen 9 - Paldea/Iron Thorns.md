@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0995"
   - "0995"
-  - "テツノイバラ"
+  - "Tetsunoibara"
 tags:
   - pokemon
   - pokemon/gen-9
@@ -16,7 +16,7 @@ tags:
 ![Iron Thorns](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/995.png)
 
 ## 💡 Nội dung
-**Iron Thorns** (#0995 — *Paradox Pokémon*, tiếng Nhật: テツノイバラ) là một Pokémon hệ **Rock (Đá) / Electric (Điện)**, được giới thiệu ở **Gen IX (Paldea)**.
+**Iron Thorns** (#0995 — *Paradox Pokémon*, tiếng Nhật: *Tetsunoibara* (テツノイバラ)) là một Pokémon hệ **Rock (Đá) / Electric (Điện)**, được giới thiệu ở **Gen IX (Paldea)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

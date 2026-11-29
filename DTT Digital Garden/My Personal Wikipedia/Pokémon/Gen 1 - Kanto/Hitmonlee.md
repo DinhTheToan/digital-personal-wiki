@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0106"
   - "0106"
-  - "サワムラー"
+  - "Sawamular"
 tags:
   - pokemon
   - pokemon/gen-1
@@ -15,7 +15,7 @@ tags:
 ![Hitmonlee](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/106.png)
 
 ## 💡 Nội dung
-**Hitmonlee** (#0106 — *Kicking Pokémon*, tiếng Nhật: サワムラー) là một Pokémon hệ **Fighting (Giác Đấu)**, được giới thiệu ở **Gen I (Kanto)**.
+**Hitmonlee** (#0106 — *Kicking Pokémon*, tiếng Nhật: *Sawamular* (サワムラー)) là một Pokémon hệ **Fighting (Giác Đấu)**, được giới thiệu ở **Gen I (Kanto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

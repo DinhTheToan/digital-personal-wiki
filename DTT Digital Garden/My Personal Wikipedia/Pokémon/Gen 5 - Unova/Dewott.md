@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0502"
   - "0502"
-  - "フタチマル"
+  - "Futachimaru"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -15,7 +15,7 @@ tags:
 ![Dewott](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/502.png)
 
 ## 💡 Nội dung
-**Dewott** (#0502 — *Discipline Pokémon*, tiếng Nhật: フタチマル) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen V (Unova)**.
+**Dewott** (#0502 — *Discipline Pokémon*, tiếng Nhật: *Futachimaru* (フタチマル)) là một Pokémon hệ **Water (Nước)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

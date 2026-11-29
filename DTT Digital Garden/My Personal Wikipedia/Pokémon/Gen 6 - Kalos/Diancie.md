@@ -5,7 +5,6 @@ chủ_đề: Pokémon
 aliases:
   - "#0719"
   - "0719"
-  - "ディアンシー"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -17,7 +16,7 @@ tags:
 ![Diancie](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/719.png)
 
 ## 💡 Nội dung
-**Diancie** (#0719 — *Jewel Pokémon*, tiếng Nhật: ディアンシー) là một Pokémon hệ **Rock (Đá) / Fairy (Tiên)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Diancie** (#0719 — *Jewel Pokémon*, tiếng Nhật: *Diancie* (ディアンシー)) là một Pokémon hệ **Rock (Đá) / Fairy (Tiên)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0684"
   - "0684"
-  - "ペロッパフ"
+  - "Peroppafu"
 tags:
   - pokemon
   - pokemon/gen-6
@@ -15,7 +15,7 @@ tags:
 ![Swirlix](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/684.png)
 
 ## 💡 Nội dung
-**Swirlix** (#0684 — *Cotton Candy Pokémon*, tiếng Nhật: ペロッパフ) là một Pokémon hệ **Fairy (Tiên)**, được giới thiệu ở **Gen VI (Kalos)**.
+**Swirlix** (#0684 — *Cotton Candy Pokémon*, tiếng Nhật: *Peroppafu* (ペロッパフ)) là một Pokémon hệ **Fairy (Tiên)**, được giới thiệu ở **Gen VI (Kalos)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

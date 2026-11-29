@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0184"
   - "0184"
-  - "マリルリ"
+  - "Marilli"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +16,7 @@ tags:
 ![Azumarill](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/184.png)
 
 ## 💡 Nội dung
-**Azumarill** (#0184 — *Aqua Rabbit Pokémon*, tiếng Nhật: マリルリ) là một Pokémon hệ **Water (Nước) / Fairy (Tiên)**, được giới thiệu ở **Gen II (Johto)**.
+**Azumarill** (#0184 — *Aqua Rabbit Pokémon*, tiếng Nhật: *Marilli* (マリルリ)) là một Pokémon hệ **Water (Nước) / Fairy (Tiên)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

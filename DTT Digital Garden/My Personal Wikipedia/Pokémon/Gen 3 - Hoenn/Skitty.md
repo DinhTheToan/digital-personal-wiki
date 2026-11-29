@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0300"
   - "0300"
-  - "エネコ"
+  - "Eneco"
 tags:
   - pokemon
   - pokemon/gen-3
@@ -15,7 +15,7 @@ tags:
 ![Skitty](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/300.png)
 
 ## 💡 Nội dung
-**Skitty** (#0300 — *Kitten Pokémon*, tiếng Nhật: エネコ) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen III (Hoenn)**.
+**Skitty** (#0300 — *Kitten Pokémon*, tiếng Nhật: *Eneco* (エネコ)) là một Pokémon hệ **Normal (Thường)**, được giới thiệu ở **Gen III (Hoenn)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

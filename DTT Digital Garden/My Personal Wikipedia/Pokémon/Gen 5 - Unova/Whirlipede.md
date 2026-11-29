@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0544"
   - "0544"
-  - "ホイーガ"
+  - "Wheega"
 tags:
   - pokemon
   - pokemon/gen-5
@@ -16,7 +16,7 @@ tags:
 ![Whirlipede](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/544.png)
 
 ## 💡 Nội dung
-**Whirlipede** (#0544 — *Curlipede Pokémon*, tiếng Nhật: ホイーガ) là một Pokémon hệ **Bug (Côn Trùng) / Poison (Độc)**, được giới thiệu ở **Gen V (Unova)**.
+**Whirlipede** (#0544 — *Curlipede Pokémon*, tiếng Nhật: *Wheega* (ホイーガ)) là một Pokémon hệ **Bug (Côn Trùng) / Poison (Độc)**, được giới thiệu ở **Gen V (Unova)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |

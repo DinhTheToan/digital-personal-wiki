@@ -5,7 +5,7 @@ chủ_đề: Pokémon
 aliases:
   - "#0227"
   - "0227"
-  - "エアームド"
+  - "Airmd"
 tags:
   - pokemon
   - pokemon/gen-2
@@ -16,7 +16,7 @@ tags:
 ![Skarmory](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/227.png)
 
 ## 💡 Nội dung
-**Skarmory** (#0227 — *Armor Bird Pokémon*, tiếng Nhật: エアームド) là một Pokémon hệ **Steel (Thép) / Flying (Bay)**, được giới thiệu ở **Gen II (Johto)**.
+**Skarmory** (#0227 — *Armor Bird Pokémon*, tiếng Nhật: *Airmd* (エアームド)) là một Pokémon hệ **Steel (Thép) / Flying (Bay)**, được giới thiệu ở **Gen II (Johto)**.
 
 ### 📋 Thông tin cơ bản
 | Thuộc tính | Chi tiết |
