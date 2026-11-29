@@ -54,6 +54,7 @@ const galleryFromPath = () => {
   if (location.pathname.startsWith('/topics/')) return { tag: decodeURIComponent(location.pathname.slice(8)) };
   return null;
 };
+const recentFromPath = () => location.pathname === '/recent' || location.pathname === '/recent/';
 let backPath = '/'; // nơi quay về khi đóng bài đọc
 
 export default function App() {
@@ -62,6 +63,7 @@ export default function App() {
   const [query, setQuery] = useState(() => new URLSearchParams(location.search).get('q') || '');
   const [open, setOpen] = useState(noteFromPath);
   const [gallery, setGallery] = useState(galleryFromPath);
+  const [recent, setRecent] = useState(recentFromPath);
   const [theme, setTheme] = useState(() => localStorage.getItem('theme') || 'light');
 
   useEffect(() => {
@@ -81,6 +83,7 @@ export default function App() {
   const syncFromLocation = useCallback(() => {
     setOpen(noteFromPath());
     setGallery(galleryFromPath());
+    setRecent(recentFromPath());
   }, []);
   useEffect(() => {
     addEventListener('popstate', syncFromLocation);
@@ -101,17 +104,20 @@ export default function App() {
   const closeNote = useCallback(() => go(backPath || '/'), [go]);
   const openGallery = useCallback((tag) => go(tag ? '/topics/' + tag.split('/').map(encodeURIComponent).join('/') : '/topics'), [go]);
   const closeGallery = useCallback(() => go(query ? '/?q=' + encodeURIComponent(query) : '/'), [go, query]);
+  const openRecent = useCallback(() => go('/recent'), [go]);
+  const closeRecent = useCallback(() => go(query ? '/?q=' + encodeURIComponent(query) : '/'), [go, query]);
 
   useEffect(() => {
     const f = (e) => {
       if (e.key !== 'Escape') return;
       if (open) closeNote();
       else if (gallery) gallery.tag ? openGallery(gallery.tag.includes('/') ? gallery.tag.slice(0, gallery.tag.lastIndexOf('/')) : null) : closeGallery();
+      else if (recent) closeRecent();
       else setQuery('');
     };
     addEventListener('keydown', f);
     return () => removeEventListener('keydown', f);
-  }, [open, gallery, closeNote, openGallery, closeGallery]);
+  }, [open, gallery, recent, closeNote, openGallery, closeGallery, closeRecent]);
 
   const matches = useMemo(() => {
     if (!notes || !mini || !query.trim()) return null;
@@ -136,21 +142,23 @@ export default function App() {
     <>
       <Canvas notes={notes} matches={matches} onOpen={openNote} dim={!!current} query={query} quotes={quotes} />
       {gallery && <Gallery notes={notes} tag={gallery.tag} onTag={openGallery} onOpen={openNote} labels={labels} activity={activity} />}
+      {recent && <Recent notes={notes} onOpen={openNote} onClose={closeRecent} />}
       <Chrome
         notes={notes} query={query} setQuery={setQuery} count={matches?.size}
-        inGallery={!!gallery}
+        inGallery={!!gallery} inRecent={recent}
         theme={theme}
         onToggleTheme={() => setTheme((t) => (t === 'dark' ? 'light' : 'dark'))}
         onRandom={openRandom}
         onTopics={() => (gallery ? closeGallery() : openGallery(null))}
-        onHome={() => { if (gallery) closeGallery(); window.dispatchEvent(new Event('cam-reset')); }}
+        onRecent={() => (recent ? closeRecent() : openRecent())}
+        onHome={() => { if (gallery) closeGallery(); if (recent) closeRecent(); window.dispatchEvent(new Event('cam-reset')); }}
       />
       {current && <Reader note={current} notes={notes} onClose={closeNote} onOpen={openNote} theme={theme} />}
     </>
   );
 }
 
-function Chrome({ notes, query, setQuery, count, inGallery, theme, onToggleTheme, onRandom, onTopics, onHome }) {
+function Chrome({ notes, query, setQuery, count, inGallery, inRecent, theme, onToggleTheme, onRandom, onTopics, onRecent, onHome }) {
   return (
     <>
       <button className="brand" onClick={onHome}>
@@ -161,12 +169,15 @@ function Chrome({ notes, query, setQuery, count, inGallery, theme, onToggleTheme
         <button className="icon-btn" onClick={onToggleTheme} title={theme === 'dark' ? 'Chế độ sáng' : 'Chế độ đọc đêm'}>
           {theme === 'dark' ? '☀' : '◐'}
         </button>
+        <button className={'topics-btn' + (inRecent ? ' on' : '')} onClick={onRecent}>
+          {inRecent ? 'CANVAS ×' : 'RECENT'}
+        </button>
         <button className={'topics-btn' + (inGallery ? ' on' : '')} onClick={onTopics}>
           {inGallery ? 'CANVAS ×' : 'TOPICS'}
         </button>
         <span className="notes-count">NOTES ({pad3(notes.length)})</span>
       </div>
-      {!inGallery && <div className="dock">
+      {!inGallery && !inRecent && <div className="dock">
         <label className="pill">
           <span className="badge">SEARCH</span>
           <input type="search" placeholder="bất cứ điều gì…" value={query} onChange={(e) => setQuery(e.target.value)} />
@@ -177,7 +188,7 @@ function Chrome({ notes, query, setQuery, count, inGallery, theme, onToggleTheme
           )}
         </label>
       </div>}
-      {query && !inGallery && <div className="meta br">ESC ĐỂ XÓA</div>}
+      {query && !inGallery && !inRecent && <div className="meta br">ESC ĐỂ XÓA</div>}
     </>
   );
 }
@@ -300,6 +311,96 @@ function Gallery({ notes, tag, onTag, onOpen, labels, activity }) {
               </button>
             )}
           </>
+        )}
+      </div>
+    </div>
+  );
+}
+
+function Recent({ notes, onOpen, onClose }) {
+  const [limit, setLimit] = useState(48);
+
+  const groups = useMemo(() => {
+    const now = new Date();
+    const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    const yesterday = new Date(today); yesterday.setDate(today.getDate() - 1);
+    const weekAgo = new Date(today); weekAgo.setDate(today.getDate() - 7);
+    const monthAgo = new Date(today); monthAgo.setDate(today.getDate() - 30);
+
+    const sorted = [...notes].sort((a, b) => new Date(b.updated || b.date) - new Date(a.updated || a.date));
+
+    const buckets = { today: [], yesterday: [], week: [], month: [], older: [] };
+    for (const n of sorted) {
+      const d = new Date(n.updated || n.date);
+      if (d >= today) buckets.today.push(n);
+      else if (d >= yesterday) buckets.yesterday.push(n);
+      else if (d >= weekAgo) buckets.week.push(n);
+      else if (d >= monthAgo) buckets.month.push(n);
+      else buckets.older.push(n);
+    }
+    const out = [];
+    if (buckets.today.length) out.push({ label: '📅 Hôm nay', notes: buckets.today });
+    if (buckets.yesterday.length) out.push({ label: '📅 Hôm qua', notes: buckets.yesterday });
+    if (buckets.week.length) out.push({ label: '📅 Tuần này', notes: buckets.week });
+    if (buckets.month.length) out.push({ label: '📅 Tháng này', notes: buckets.month });
+    if (buckets.older.length) out.push({ label: '📅 Trước đó', notes: buckets.older });
+    return out;
+  }, [notes]);
+
+  const total = notes.length;
+  let shown = 0;
+
+  return (
+    <div className="gallery">
+      <div className="gal-inner">
+        <div className="crumbs meta">
+          <button onClick={onClose}>CANVAS</button>
+          <span>/</span>
+          <button>GẦN ĐÂY</button>
+        </div>
+        <h1 className="gal-title">Cập nhật gần đây</h1>
+        <p className="recent-desc meta">Các note được tạo mới hoặc chỉnh sửa gần đây nhất.</p>
+
+        {groups.map((g) => {
+          if (shown >= limit) return null;
+          const remaining = limit - shown;
+          const slice = g.notes.slice(0, remaining);
+          shown += slice.length;
+          return (
+            <div key={g.label} className="recent-group">
+              <div className="meta recent-label">{g.label} ({g.notes.length})</div>
+              <div className="recent-list">
+                {slice.map((n) => {
+                  const created = new Date(n.created);
+                  const updated = new Date(n.updated || n.date);
+                  const isNew = n.created && n.updated && n.created.slice(0, 10) === (n.updated || n.date).slice(0, 10);
+                  return (
+                    <button key={n.id} className="recent-item" onClick={() => onOpen(n.slug)}>
+                      <div className="recent-thumb">
+                        {n.thumb ? <img src={n.thumb} alt="" /> : <span className="recent-no-img">{pad3(n.id)}</span>}
+                      </div>
+                      <div className="recent-info">
+                        <b>{n.title}</b>
+                        <span className="recent-time">
+                          {isNew ? '🆕 Mới tạo' : '✏️ Cập nhật'}{' '}
+                          {updated.toLocaleDateString('vi-VN')} lúc {updated.toLocaleTimeString('vi-VN', { hour: '2-digit', minute: '2-digit' })}
+                        </span>
+                        {n.status && STATUS_META[n.status] && (
+                          <span className="status-badge sm">{STATUS_META[n.status].icon} {STATUS_META[n.status].label}</span>
+                        )}
+                      </div>
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+          );
+        })}
+
+        {shown < total && (
+          <button className="load-more" onClick={() => setLimit((l) => l + 48)}>
+            Xem thêm ({total - shown} note còn lại)
+          </button>
         )}
       </div>
     </div>

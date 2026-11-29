@@ -283,3 +283,19 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .hljs-title, .hljs-function { color: #8ecae6; }
 .load-more { display: block; margin: 28px auto 8px; background: var(--panel); border: 0.5px solid var(--ink-20); padding: 10px 22px; border-radius: 4px; font-size: 13px; font-weight: 500; }
 .load-more:hover { background: var(--accent); color: var(--accent-ink); border-color: transparent; }
+
+
+/* recent updates */
+.recent-desc { margin: -8px 0 24px; }
+.recent-group { margin-bottom: 28px; }
+.recent-label { font-size: 14px; font-weight: 600; margin-bottom: 10px; }
+.recent-list { display: flex; flex-direction: column; gap: 6px; }
+.recent-item { display: flex; align-items: center; gap: 14px; text-align: left; background: var(--panel); border: 0.5px solid var(--ink-20); border-radius: 6px; padding: 10px 14px; transition: transform 0.15s, box-shadow 0.15s; }
+.recent-item:hover { transform: translateY(-1px); box-shadow: 0 4px 14px rgba(0,0,0,0.08); }
+.recent-thumb { width: 52px; height: 52px; border-radius: 4px; overflow: hidden; flex-shrink: 0; background: var(--tint); display: flex; align-items: center; justify-content: center; }
+.recent-thumb img { width: 100%; height: 100%; object-fit: cover; }
+.recent-no-img { font-size: 13px; font-weight: 700; color: var(--ink-40); }
+.recent-info { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.recent-info b { font-size: 15px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.recent-time { font-size: 12px; color: var(--ink-60); }
+.status-badge.sm { font-size: 11px; padding: 1px 6px; }
