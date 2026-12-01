@@ -11,7 +11,52 @@ trạng_thái: seed
 
 ## 💡 Nội dung
 ### Xuất thân
+Ông sinh năm 1241, con của vua Trần Thái Tông và Thuận Thiên công chúa, là anh em của Trần Hoản (vua Trần Thánh Tông).
 
+Lúc mới sinh ông lên cơn kinh giật suýt chết. Vua cha đặt chiếc áo của thượng hoàng và thanh gươm báu rồi bảo nếu sống lại sẽ ban cho. Nhưng sau khi Trần Quang Khải sống lại vua chỉ giao cho chiếc áo
+### Bối cảnh Đại Việt bấy giờ
+### Sự nghiệp
+Ông có học thức, hiểu nhiều tiếng nói của các dân tộc trên đất Việt và ngoại ngữ
+
+1258, vua Trần Thái Tông nhường ngôi cho Trần Thánh Tông, vua Thánh Tông phong cho Trần Quang Khải làm Chiêu Minh đại vương, ông lấy Phụng Dương công chúa.
+
+1261, được phong Thái úy và trấn giữ Nghệ An.
+
+1271, được phong Tướng Quốc Thái úy, chức này chỉ dưới vua.
+### Hòa giải mâu thuẫn với Trần Quốc Tuấn
+Trong nhà Trần có mâu thuẫn giữa nhánh của Trần Liễu và vua Trần Thái Tông, vì vậy mà Trần Quốc Tuấn và Trần Quang Khải cũng không ưa nhau
+
+Năm 1281, nhà Nguyên sai Sài Thung đi sứ sang Đại Việt, vua sai Quang Khải đến tiếp đón. Sài Thung ngạo mạn, hắn về phòng ở mà Trần Quang Khải mời ra dự tiệc mà hắn nhất quyết cứng đầu không chấp nhận. Chỉ đến khi Trần Quốc Tuấn giả dạng làm nhà sư phương Bắc đi thẳng vào phòng hắn thì hắn mới chịu đứng dậy tiếp đón, người hầu của Sài Thung lấy tên chọc vào đầu ông đến chảy máu nhưng Trần Quốc Tuấn vẫn không thay đổi sắc mặt => Chuyện này khó mà không để lại gì trong lòng cả hai người
+
+Cuối 1281, Quang Khải được phong làm Thượng tướng Thái sư. Còn 1282 thì Trần Quốc Tuấn được phong làm Quốc công Tiết chế, đứng trên cả người em họ Trần Quang Khải.
+
+Ở một thời điểm trước khi giặc tới, một hôm nọ, Trần Quốc Tuấn mời Trần Quang Khải sang thuyền chơi. Trần Quốc Tuấn trực tiếp tắm cho Trần Quang Khải
+
+"Hôm nay được tắm cho Thượng tướng"
+
+"Hôm nay được Quốc công tắm cho"
+
+Từ đó tình nghĩa cả hai càng gắn kết. Cả hai người bỏ qua hiềm khích để đứng chung 1 thuyền giúp sức cho vua.
+### Tham gia kháng chiến chống quân Nguyên và chiến thắng Chương Dương
+1285, Thăng Long thất thủ, hai vua Trần phải rút khỏi kinh thành. 
+
+1/2/1285, Trần Kiện đầu hàng quân Toa Độ. Trần Ích Tắc cũng hàng giặc, những người trong hoàng tộc đều hàng giặc bỏ đi để lại Trần Quang Khải.
+
+Vào tới Nghệ An, ông chia quân đánh kìm chân giặc, khiến lương thực cạn dần. Làm cho Toa Đô và Ô Mã Nhi phải hội quân với Thoát Hoan ở Thăng Long bằng đường biển. 4/1285, quân ta đánh bại quân Nguyên ở trận Hàm Tử với sự lãnh đạo của Trần Nhật Duật.
+
+10/5/1285, Trần Quang Khải, Trần Quốc Toản,... đánh bại giặc ở kinh thành và Chương Dương. Thoát Hoan và tàn quân rút chạy. Quân Nguyên khi ấy đóng ở Thăng Long còn thuyền chiến thì ở Chương Dương. Ông dẫn quân theo đường biển từ Thanh Hóa đánh giặc vào tận Thăng Long, ông phục kích giặc rồi đánh đuổi giặc chạy ra phía Bắc. Chiến thắng này làm thế trận đổi chiều. 20/5, quân ta đại phá giặc ở Tây Kết, chém đầu Toa Đô. Cùng lúc đó Trần Quốc Tuấn đánh bại Thoát Hoan ở Vạn Kiếp, Thoát Hoan phải trốn vào ống đồng để trốn.
+
+6/6, hai vua Trần trở về kinh. Ông có làm một đoạn thơ:
+
+"Đoạt sáo Chương Dương độ
+
+Cầm hồ Hàm Tử quan
+
+Thái bình tu trí lực
+
+Vạn cổ thử gian sang"
+
+1287, quân Nguyên kéo sang lần thứ 3 rồi đại bại ở sông Bạch Đằng năm sau đó. Tuy nhiên vai trò của ông không được ghi rõ.
 
 ## 📚 Nguồn
 [TBVN #06: Trần Quang Khải - Vị hoàng tử tài ba văn võ song toàn - YouTube](https://www.youtube.com/watch?v=Drq3dXmlBso)
