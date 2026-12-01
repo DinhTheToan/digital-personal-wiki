@@ -15,6 +15,9 @@ trạng_thái: seed
 
 Lúc mới sinh ông lên cơn kinh giật suýt chết. Vua cha đặt chiếc áo của thượng hoàng và thanh gươm báu rồi bảo nếu sống lại sẽ ban cho. Nhưng sau khi Trần Quang Khải sống lại vua chỉ giao cho chiếc áo
 ### Bối cảnh Đại Việt bấy giờ
+1225 nhà Trần thay nhà Lý, vua Trần Thái Tông (Trần Cảnh) lên ngôi do sự sắp xếp của Trần Thủ Độ.
+
+Nhà Trần có quy tắc là quyền lực phải nằm trong tay nhà Trần, các tể tướng phải chọn trong nhà Trần => Gây ra mâu thuẫn gia tộc (VD nhánh của Trần Liễu và Trần Thái Tông), con trai Trần Liễu là Trần Quốc Tuấn còn Trần Quang Khải là con của vua Trần Thái Tông.
 ### Sự nghiệp
 Ông có học thức, hiểu nhiều tiếng nói của các dân tộc trên đất Việt và ngoại ngữ
 
@@ -57,7 +60,12 @@ Thái bình tu trí lực
 Vạn cổ thử gian sang"
 
 1287, quân Nguyên kéo sang lần thứ 3 rồi đại bại ở sông Bạch Đằng năm sau đó. Tuy nhiên vai trò của ông không được ghi rõ.
+### Cuối đời
+Ông về thái ấp ở phủ Thiên Trường (Ninh Bình ngày nay).
 
+1291, Phụng Dương công chúa qua đời. Quang Khải đã cho dựng tấm bia ghi lại công đức của vợ.
+
+1294, Trần Quang Khải qua đời, thọ 54 tuổi.
 ## 📚 Nguồn
 [TBVN #06: Trần Quang Khải - Vị hoàng tử tài ba văn võ song toàn - YouTube](https://www.youtube.com/watch?v=Drq3dXmlBso)
 
