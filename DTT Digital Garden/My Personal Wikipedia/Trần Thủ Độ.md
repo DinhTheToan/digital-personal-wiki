@@ -2,10 +2,11 @@
 ngày_tạo:
   "{ date }":
 trạng_thái: seed
-chủ_đề:
+chủ_đề: Lịch sử
 aliases:
 tags:
-image:
+  - lich-su/nhan-vat
+image: /covers/tranthudo.jpg
 ---
 
 	
