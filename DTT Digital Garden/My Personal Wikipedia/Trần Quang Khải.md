@@ -21,15 +21,10 @@ Năm 1261, được phong Thái úy và trấn giữ Nghệ An.
 Năm 1271, được phong Tướng Quốc Thái úy, chức này chỉ dưới vua.
 ### Hòa giải mâu thuẫn với Trần Quốc Tuấn
 Trong nhà Trần có mâu thuẫn giữa nhánh của Trần Liễu và vua Trần Thái Tông, vì vậy mà Trần Quốc Tuấn và Trần Quang Khải cũng không ưa nhau.
-Năm 1281, nhà Nguyên sai Sài Thung đi sứ sang Đại Việt, vua sai Quang Khải đến tiếp đón. Sài Thung ngạo mạn, hắn về phòng ở mà Trần Quang Khải mời ra dự tiệc mà hắn nhất quyết cứng đầu không chấp nhận. Chỉ đến khi Trần Quốc Tuấn giả dạng làm nhà sư phương Bắc đi thẳng vào phòng hắn thì hắn mới chịu đứng dậy tiếp đón, người hầu của Sài Thung lấy tên chọc vào đầu ông đến chảy máu nhưng Trần Quốc Tuấn vẫn không thay đổi sắc mặt => Chuyện này khó mà không để lại gì trong lòng cả hai người
-Cuối 1281, Quang Khải được phong làm Thượng tướng Thái sư. Còn 1282 thì Trần Quốc Tuấn được phong làm Quốc công Tiết chế, đứng trên cả người em họ Trần Quang Khải.
-
-Ở một thời điểm trước khi giặc tới, một hôm nọ, Trần Quốc Tuấn mời Trần Quang Khải sang thuyền chơi. Trần Quốc Tuấn trực tiếp tắm cho Trần Quang Khải
-
-"Hôm nay được tắm cho Thượng tướng"
-
-"Hôm nay được Quốc công tắm cho"
-
+Năm 1281, nhà Nguyên sai Sài Thung đi sứ sang Đại Việt, vua sai Quang Khải đến tiếp đón. Sài Thung ngạo mạn, hắn về phòng ở mà Trần Quang Khải mời ra dự tiệc mà hắn nhất quyết cứng đầu không chấp nhận. Chỉ đến khi Trần Quốc Tuấn giả dạng làm nhà sư phương Bắc đi thẳng vào phòng hắn thì hắn mới chịu đứng dậy tiếp đón, người hầu của Sài Thung lấy tên chọc vào đầu ông đến chảy máu nhưng Trần Quốc Tuấn vẫn không thay đổi sắc mặt, tuy chính sử không ghi chép gì sau đó nhưng chuyện này khó mà không để lại gì trong lòng cả hai.
+Cuối năm 1281, Quang Khải được phong làm Thượng tướng Thái sư. Đến năm 1282 thì Trần Quốc Tuấn được phong làm Quốc công Tiết chế, đứng trên cả người em họ Trần Quang Khải. Ở một thời điểm trước khi giặc tới, một hôm nọ, Trần Quốc Tuấn mời Trần Quang Khải sang thuyền chơi. Trần Quốc Tuấn trực tiếp tắm cho Trần Quang Khải
+Trần Quốc Tuấn nói: "Hôm nay được tắm cho Thượng tướng"
+Trần Quang Khải đáp lại: "Hôm nay được Quốc công tắm cho"
 Từ đó tình nghĩa cả hai càng gắn kết. Cả hai người bỏ qua hiềm khích để đứng chung 1 thuyền giúp sức cho vua.
 ### Tham gia kháng chiến chống quân Nguyên và chiến thắng Chương Dương
 1285, Thăng Long thất thủ, hai vua Trần phải rút khỏi kinh thành. 
