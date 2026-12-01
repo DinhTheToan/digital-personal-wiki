@@ -1,6 +1,5 @@
 ---
-ngày_tạo:
-  "{ date:YYYY-MM-DD }":
+ngày_tạo: 2026-12-01
 chủ_đề: Lịch sử
 aliases:
   - Chiêu Minh Đại vương
