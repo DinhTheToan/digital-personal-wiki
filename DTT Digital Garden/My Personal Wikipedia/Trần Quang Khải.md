@@ -10,7 +10,8 @@ trạng_thái: seed
 ---
 
 ## 💡 Nội dung
-Trần Quang Khải 
+### Xuất thân
+
 
 ## 📚 Nguồn
 [TBVN #06: Trần Quang Khải - Vị hoàng tử tài ba văn võ song toàn - YouTube](https://www.youtube.com/watch?v=Drq3dXmlBso)
