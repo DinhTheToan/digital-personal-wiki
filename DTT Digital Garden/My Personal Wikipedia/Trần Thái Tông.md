@@ -6,7 +6,7 @@ chủ_đề: Lịch sử
 aliases:
 tags:
   - lich-su/nhan-vat
-image:
+image: "/covers/tran-thai-tong-cover-1796142310908.jpg"
 ---
 
 ## 💡 Nội dung
