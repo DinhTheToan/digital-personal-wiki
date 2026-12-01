@@ -28,25 +28,17 @@ Trần Quang Khải đáp lại: "Hôm nay được Quốc công tắm cho"
 Từ đó tình nghĩa cả hai càng gắn kết. Cả hai người bỏ qua hiềm khích để đứng chung 1 thuyền giúp sức cho vua.
 ### Tham gia kháng chiến chống quân Nguyên và chiến thắng Chương Dương
 Năm 1285, Thăng Long thất thủ, hai vua Trần phải rút khỏi kinh thành. Ngày 1/2/1285, Trần Kiện đầu hàng quân Toa Độ. Trần Ích Tắc cũng hàng giặc, những người trong hoàng tộc đều hàng giặc bỏ đi để lại Trần Quang Khải ở lại cùng nhà Trần chống giặc. Vào tới Nghệ An, ông chia quân đánh kìm chân giặc, khiến lương thực cạn dần. Làm cho Toa Đô và Ô Mã Nhi phải hội quân với Thoát Hoan ở Thăng Long bằng đường biển. 4/1285, quân ta đánh bại quân Nguyên ở trận Hàm Tử với sự lãnh đạo của Trần Nhật Duật.
-Tháng 10/5/1285, Trần Quang Khải, Trần Quốc Toản,... đánh bại giặc ở kinh thành và Chương Dương. Thoát Hoan và tàn quân rút chạy. Quân Nguyên khi ấy đóng ở Thăng Long còn thuyền chiến thì ở Chương Dương. Ông dẫn quân theo đường biển từ Thanh Hóa đánh giặc vào tận Thăng Long, ông phục kích giặc rồi đánh đuổi giặc chạy ra phía Bắc. Chiến thắng này làm thế trận đổi chiều. 20/5, quân ta đại phá giặc ở Tây Kết, chém đầu Toa Đô. Cùng lúc đó Trần Quốc Tuấn đánh bại Thoát Hoan ở Vạn Kiếp, Thoát Hoan phải trốn vào ống đồng để trốn.
-
-6/6, hai vua Trần trở về kinh. Ông có làm một đoạn thơ:
-
-"Đoạt sáo Chương Dương độ
-
+Tháng 10/5/1285, Trần Quang Khải, Trần Quốc Toản và các tướng lĩnh khác đánh bại giặc ở kinh thành và Chương Dương, Thoát Hoan và tàn quân rút chạy. Quân Nguyên khi ấy đóng ở Thăng Long còn thuyền chiến thì ở Chương Dương. Ông dẫn quân theo đường biển từ Thanh Hóa đánh giặc vào tận Thăng Long, ông phục kích giặc rồi đánh đuổi giặc chạy ra phía Bắc. Chiến thắng này làm thế trận đổi chiều. 20/5, quân ta đại phá giặc ở Tây Kết, chém đầu Toa Đô. Cùng lúc đó Trần Quốc Tuấn đánh bại Thoát Hoan ở Vạn Kiếp, Thoát Hoan phải trốn vào ống đồng để trốn.
+Ngày 6/6/1285, hai vua Trần trở về kinh. Ông có làm một đoạn thơ:
+*"Đoạt sáo Chương Dương độ
 Cầm hồ Hàm Tử quan
-
 Thái bình tu trí lực
-
-Vạn cổ thử gian sang"
-
-1287, quân Nguyên kéo sang lần thứ 3 rồi đại bại ở sông Bạch Đằng năm sau đó. Tuy nhiên vai trò của ông không được ghi rõ.
+Vạn cổ thử gian sang"*
+Năm 1287, quân Nguyên kéo sang lần thứ 3 rồi đại bại ở sông Bạch Đằng năm sau đó. Tuy nhiên vai trò của ông không được ghi rõ.
 ### Cuối đời
-Ông về thái ấp ở phủ Thiên Trường (Ninh Bình ngày nay).
+Ông về thái ấp ở phủ Thiên Trường (Ninh Bình ngày nay). 1291, Phụng Dương công chúa qua đời. Quang Khải đã cho dựng tấm bia ghi lại công đức của vợ. 1294, Trần Quang Khải qua đời, thọ 54 tuổi.
+### Nhận xét của người viết
 
-1291, Phụng Dương công chúa qua đời. Quang Khải đã cho dựng tấm bia ghi lại công đức của vợ.
-
-1294, Trần Quang Khải qua đời, thọ 54 tuổi.
 ## 📚 Nguồn
 [TBVN #06: Trần Quang Khải - Vị hoàng tử tài ba văn võ song toàn - YouTube](https://www.youtube.com/watch?v=Drq3dXmlBso)
 
