@@ -11,7 +11,7 @@ trạng_thái: seed
 
 ## 💡 Nội dung
 ### Xuất thân
-Ông sinh năm 1241, con của vua Trần Thái Tông và Thuận Thiên công chúa, là anh em của Trần Hoản (vua Trần Thánh Tông).
+Ông sinh năm 1241, con của vua Trần Thái Tông và Thuận Thiên công chúa, là anh em của Trần Hoản, người sau này trở thành vua Trần Thánh Tông.
 
 Lúc mới sinh ông lên cơn kinh giật suýt chết. Vua cha đặt chiếc áo của thượng hoàng và thanh gươm báu rồi bảo nếu sống lại sẽ ban cho. Nhưng sau khi Trần Quang Khải sống lại vua chỉ giao cho chiếc áo
 ### Bối cảnh Đại Việt bấy giờ
