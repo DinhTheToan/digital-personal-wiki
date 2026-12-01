@@ -38,7 +38,7 @@ Năm 1287, quân Nguyên kéo sang lần thứ 3 rồi đại bại ở sông B�
 ### Cuối đời
 Ông về thái ấp ở phủ Thiên Trường (Ninh Bình ngày nay). 1291, Phụng Dương công chúa qua đời. Quang Khải đã cho dựng tấm bia ghi lại công đức của vợ. 1294, Trần Quang Khải qua đời, thọ 54 tuổi.
 ### Nhận xét của người viết
-Nhà Trần giữ được cơ ngơi và lãnh thổ trước sự xâm lược của quân Nguyên hùng mạnh phần lớn là nhờ vào những con người kiệt xuất của nhà Trần như Trần Quang Khải và Trần Quốc Tuấn. Mặc dù gia tộc của Trần Quang Khải có hiềm khích với gia tộc của Trần Quốc Tuấn, nhưng khi Trần Quốc Tuấn chủ động làm hòa, ông vẫn vui vẻ đón nhận, đó là nghĩa cử của một người trụ cột của nước nhà, b
+Nhà Trần giữ được cơ ngơi và lãnh thổ trước sự xâm lược của quân Nguyên hùng mạnh phần lớn là nhờ vào những con người kiệt xuất của nhà Trần như Trần Quang Khải và Trần Quốc Tuấn. Mặc dù gia tộc của Trần Quang Khải có hiềm khích với gia tộc của Trần Quốc Tuấn, nhưng khi Trần Quốc Tuấn chủ động làm hòa, ông vẫn vui vẻ đón nhận, đó là nghĩa cử của một người trụ cột của nước nhà, bỏ qua những hiềm khích của gia tộc để cùng sát cánh với Trần Quốc Tuấn để bảo vệ đất nước. Kể cả khi Trần Quốc Tuấn được phong chức tước cao hơn mình, ông vẫn không tỏ ra bất mãn mà vẫn hoàn thành xuất sắc nhiệm vụ của mình.
 ## 📚 Nguồn
 [TBVN #06: Trần Quang Khải - Vị hoàng tử tài ba văn võ song toàn - YouTube](https://www.youtube.com/watch?v=Drq3dXmlBso)
 
