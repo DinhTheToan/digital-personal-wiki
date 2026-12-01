@@ -11,7 +11,7 @@ trạng_thái: evergreen
 
 ## 💡 Nội dung
 ### Xuất thân
-Ông sinh năm 1241, con của vua [[Trần Thái Tông]] và Thuận Thiên công chúa, là anh em của Trần Hoản, người sau này trở thành vua Trần Thánh Tông. Theo Đại Việt sử ký toàn thư, lúc mới sinh ông lên cơn kinh giật suýt chết. Vua cha đặt chiếc áo của thượng hoàng và thanh gươm báu rồi bảo nếu sống lại sẽ ban cho. Nhưng sau khi Trần Quang Khải sống lại vua chỉ giao cho chiếc áo của thượng hoàng và lấy lại thanh gươm. 
+Ông sinh năm 1241, con của vua [[Trần Thái Tông]] và Thuận Thiên công chúa, là anh em của Trần Hoảng, người sau này trở thành vua Trần Thánh Tông. Theo Đại Việt sử ký toàn thư, lúc mới sinh ông lên cơn kinh giật suýt chết. Vua cha đặt chiếc áo của thượng hoàng và thanh gươm báu rồi bảo nếu sống lại sẽ ban cho. Nhưng sau khi Trần Quang Khải sống lại vua chỉ giao cho chiếc áo của thượng hoàng và lấy lại thanh gươm. 
 ### Bối cảnh Đại Việt bấy giờ
 1225 nhà Trần thay nhà Lý, vua [[Trần Thái Tông]] (Trần Cảnh) lên ngôi do sự sắp xếp của [[Trần Thủ Độ]]. Nhà Trần có quy tắc là quyền lực phải nằm trong tay nhà Trần, các tể tướng phải chọn trong nhà Trần. Chính nguyên tắc này đã gây ra không ít mâu thuẫn trong gia tộc mà đặc biệt là nhánh của Trần Liễu và [[Trần Thái Tông]], con trai Trần Liễu là [[Trần Hưng Đạo|Trần Quốc Tuấn]] còn Trần Quang Khải là con của vua [[Trần Thái Tông]].
 ### Sự nghiệp
