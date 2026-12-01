@@ -11,16 +11,16 @@ trạng_thái: seed
 
 ## 💡 Nội dung
 ### Xuất thân
-Ông sinh năm 1241, con của vua [[Trần Thái Tông] và Thuận Thiên công chúa, là anh em của Trần Hoản, người sau này trở thành vua Trần Thánh Tông. Theo Đại Việt sử ký toàn thư, lúc mới sinh ông lên cơn kinh giật suýt chết. Vua cha đặt chiếc áo của thượng hoàng và thanh gươm báu rồi bảo nếu sống lại sẽ ban cho. Nhưng sau khi Trần Quang Khải sống lại vua chỉ giao cho chiếc áo của thượng hoàng và lấy lại thanh gươm. 
+Ông sinh năm 1241, con của vua [[Trần Thái Tông]] và Thuận Thiên công chúa, là anh em của Trần Hoản, người sau này trở thành vua Trần Thánh Tông. Theo Đại Việt sử ký toàn thư, lúc mới sinh ông lên cơn kinh giật suýt chết. Vua cha đặt chiếc áo của thượng hoàng và thanh gươm báu rồi bảo nếu sống lại sẽ ban cho. Nhưng sau khi Trần Quang Khải sống lại vua chỉ giao cho chiếc áo của thượng hoàng và lấy lại thanh gươm. 
 ### Bối cảnh Đại Việt bấy giờ
-1225 nhà Trần thay nhà Lý, vua Trần Thái Tông (Trần Cảnh) lên ngôi do sự sắp xếp của [[Trần Thủ Độ]]. Nhà Trần có quy tắc là quyền lực phải nằm trong tay nhà Trần, các tể tướng phải chọn trong nhà Trần. Chính nguyên tắc này đã gây ra không ít mâu thuẫn trong gia tộc mà đặc biệt là nhánh của Trần Liễu và Trần Thái Tông, con trai Trần Liễu là [[Trần Hưng Đạo|Trần Quốc Tuấn]] còn Trần Quang Khải là con của vua Trần Thái Tông.
+1225 nhà Trần thay nhà Lý, vua [[Trần Thái Tông]] (Trần Cảnh) lên ngôi do sự sắp xếp của [[Trần Thủ Độ]]. Nhà Trần có quy tắc là quyền lực phải nằm trong tay nhà Trần, các tể tướng phải chọn trong nhà Trần. Chính nguyên tắc này đã gây ra không ít mâu thuẫn trong gia tộc mà đặc biệt là nhánh của Trần Liễu và [[Trần Thái Tông]], con trai Trần Liễu là [[Trần Hưng Đạo|Trần Quốc Tuấn]] còn Trần Quang Khải là con của vua [[Trần Thái Tông]].
 ### Sự nghiệp
 Ông có học thức, hiểu nhiều tiếng nói của các dân tộc trên đất Việt và ngoại ngữ. Vì vậy mà ông được nhà Trần trọng dụng giao cho các nhiệm vụ ngoại giao với sứ thần phương Bắc hay đối đáp với các dân tộc trên Đại Việt.
-Năm 1258, vua Trần Thái Tông nhường ngôi cho Trần Thánh Tông, vua Thánh Tông sau đó phong cho Trần Quang Khải làm Chiêu Minh đại vương, ông lấy Phụng Dương công chúa.
+Năm 1258, vua [[Trần Thái Tông]] nhường ngôi cho Trần Thánh Tông, vua Thánh Tông sau đó phong cho Trần Quang Khải làm Chiêu Minh đại vương, ông lấy Phụng Dương công chúa.
 Năm 1261, được phong Thái úy và trấn giữ Nghệ An.
 Năm 1271, được phong Tướng Quốc Thái úy, chức này chỉ dưới vua.
 ### Hòa giải mâu thuẫn với Trần Quốc Tuấn
-Trong nhà Trần có mâu thuẫn giữa nhánh của Trần Liễu và vua Trần Thái Tông, vì vậy mà [[Trần Hưng Đạo|Trần Quốc Tuấn]] và Trần Quang Khải cũng không ưa nhau.
+Trong nhà Trần có mâu thuẫn giữa nhánh của Trần Liễu và vua [[Trần Thái Tông]], vì vậy mà [[Trần Hưng Đạo|Trần Quốc Tuấn]] và Trần Quang Khải cũng không ưa nhau.
 Năm 1281, nhà Nguyên sai Sài Thung đi sứ sang Đại Việt, vua sai Quang Khải đến tiếp đón. Sài Thung ngạo mạn, hắn về phòng ở mà Trần Quang Khải mời ra dự tiệc mà hắn nhất quyết cứng đầu không chấp nhận. Chỉ đến khi [[Trần Hưng Đạo|Trần Quốc Tuấn]] giả dạng làm nhà sư phương Bắc đi thẳng vào phòng hắn thì hắn mới chịu đứng dậy tiếp đón, người hầu của Sài Thung lấy tên chọc vào đầu ông đến chảy máu nhưng [[Trần Hưng Đạo|Trần Quốc Tuấn]] vẫn không thay đổi sắc mặt, tuy chính sử không ghi chép gì sau đó nhưng chuyện này khó mà không để lại gì trong lòng cả hai.
 Cuối năm 1281, Quang Khải được phong làm Thượng tướng Thái sư. Đến năm 1282 thì [[Trần Hưng Đạo|Trần Quốc Tuấn]] được phong làm Quốc công Tiết chế, đứng trên cả người em họ Trần Quang Khải. Ở một thời điểm trước khi giặc tới, một hôm nọ, [[Trần Hưng Đạo|Trần Quốc Tuấn]] mời Trần Quang Khải sang thuyền chơi. [[Trần Hưng Đạo|Trần Quốc Tuấn]] trực tiếp tắm cho Trần Quang Khải
 [[Trần Hưng Đạo|Trần Quốc Tuấn]] nói: "Hôm nay được tắm cho Thượng tướng"
