@@ -44,3 +44,5 @@ Nhà Trần giữ được cơ ngơi và lãnh thổ trước sự xâm lược 
 
 ## 🔗 Bài viết liên quan
 - [[Trần Hưng Đạo]]
+- [[Trần Thủ Độ]]
+- [[Trần Thái Tông]]
