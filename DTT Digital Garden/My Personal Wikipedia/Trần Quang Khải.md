@@ -6,7 +6,7 @@ aliases:
 tags:
   - lich-su/nhan-vat
 image: /covers/tran-quang-khai-cover-1795794394158.jpg
-trạng_thái: evergreen
+trạng_thái: seed
 ---
 
 ## 💡 Nội dung
